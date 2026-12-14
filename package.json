@@ -11,7 +11,7 @@
   "name": "uc-gundamos",
   "private": true,
   "scripts": {
-    "build": "node scripts/build2.mjs --version v24 --out dist/uc-worldos-v24-2026-12-14.html",
+    "build": "node scripts/build2.mjs --version v25 --out dist/uc-worldos-v25-2026-12-14.html",
     "build:check-v21": "node scripts/build.mjs --version v21 --out /tmp/rebuilt-v21.html",
     "build:legacy": "node scripts/build.mjs --version v22 --out dist/uc-worldos-v22-2026-12-14.html",
     "carve": "node scripts/carve-engine.mjs",
@@ -22,5 +22,5 @@
     "typecheck:engine": "tsc -p tsconfig.engine.json",
     "validate": "python3 tools/validate_data.py"
   },
-  "version": "24.0.0"
+  "version": "25.0.0"
 }

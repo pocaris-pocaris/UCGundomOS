@@ -1,0 +1,14 @@
+import puppeteer from 'puppeteer';
+const [,, htmlPath, savePath] = process.argv;
+const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] });
+const page = await browser.newPage();
+const errors = [];
+page.on('pageerror', e => errors.push(e.message.slice(0,150)));
+await page.goto('file://' + htmlPath, { waitUntil: 'networkidle0', timeout: 60000 });
+await new Promise(r=>setTimeout(r,2500));
+const input = await page.$('input[type="file"]');
+await input.uploadFile(savePath);
+await new Promise(r=>setTimeout(r,5000));
+const t = await page.evaluate(() => document.body.innerText);
+console.log('life screen:', /この人生 \d+か月目/.test(t), '| ops panel:', t.includes('スキル・所持品・特務'), '| errors:', JSON.stringify(errors));
+await browser.close();

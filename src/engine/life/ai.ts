@@ -37,6 +37,8 @@ function v24InitFields(L: any): void {
   if (!L) return;
   if (L.aiLog === void 0) L.aiLog = [];
   if (L.aiPolicy === void 0) L.aiPolicy = "career";
+  if (L.aiFull === void 0) L.aiFull = false;
+  if (L.aiCore === void 0) L.aiCore = false;
   if (L.peers === void 0) L.peers = null;
   if (L.peerRank === void 0) L.peerRank = null;
   if (L.rivalId === void 0) L.rivalId = null;
@@ -198,7 +200,7 @@ function v24PickFront(e: any, directive: any): { key: string; front: any } | nul
   return { key: `${f.fromId}|${f.toId}`, front: f };
 }
 
-/** 浪人が仕官すべき勢力（現在地の支配勢力、なければ最強勢力）。 */
+/** 除隊者が任官すべき勢力（現在地の支配勢力、なければ最強勢力）。 */
 function v24BestFactionToJoin(e: any): string | null {
   const L = e.life;
   const owner = e.territories[L.locationId]?.owner;
@@ -253,7 +255,7 @@ function v24Advise(e: any, policy?: string): V24Advice | null {
     if (fatigue >= 72 || L.health <= 32) add(P === "ace" ? 70 : 85, "rest", null, "休養する", `疲労${Math.round(fatigue)}・健康${Math.round(L.health)}。倒れては元も子もない。`);
     if (L.ronin) {
       const best = v24BestFactionToJoin(e);
-      if (best) add(P === "free" ? 40 : 92, "enlist", best, "仕官する", "浪人のままでは司令も月給もない。仕官して地歩を築く。");
+      if (best) add(P === "free" ? 40 : 92, "enlist", best, "任官する", "除隊者のままでは司令も月給もない。任官して地歩を築く。");
     }
     if (!L.ronin && L.rank < 7) {
       const thr = P1[L.rank + 1];
@@ -277,6 +279,12 @@ function v24Advise(e: any, policy?: string): V24Advice | null {
     if (ppl.length) {
       const tgt = ppl.find((p: any) => (L.relations[p.id] ?? 0) < 70) ?? ppl[0];
       add(P === "free" ? 72 : 52, "social", tgt.id, "人脈を広げる", `${tgt.name}との関係を深める。人脈は乱世の通貨だ。`);
+    }
+    if (L.ops?.stage === "ready") {
+      add(93, "assass-exec", null, "暗殺を実行する", "潜入準備は整った。標的を仕留める好機だ。");
+    } else if (!L.ops && P === "free") {
+      const tg = v25AssassTargets(e).filter((x: any) => x.ok).sort((a: any, b: any) => b.chance - a.chance)[0];
+      if (tg) add(58, "assass-prep", tg.targetId, "潜入準備を始める", `自由人の道は裏側にも通じる。${tg.name}への潜入（成功見込み約${tg.chance}%）を検討する価値がある。`);
     }
     const st = Or(e);
     let wi = 0;
@@ -309,6 +317,8 @@ function v24ExecAdvice(e: any, rec: V24Advice): string {
     case "equip": return AA(e);
     case "confinement": return eg(e, rec.arg);
     case "enlist": return PA(e, rec.arg);
+    case "assass-prep": return v25StartPrep(e, rec.arg);
+    case "assass-exec": return v25ExecuteAssass(e);
     default: return "その行動は実行できない。";
   }
 }
@@ -324,13 +334,78 @@ function v24AiBlocked(e: any): string | null {
   if (!L) return "人生モードではない。";
   if (L.status === "dead" || L.status === "retired" || L.status === "ended")
     return "人生が一区切りを迎えたためAI代行を自動停止した。後継者の選択はあなたに委ねられる。";
-  if (L.pendingFate) return "運命の選択（重大分岐）のためAI代行を自動停止した。選択はあなた自身に委ねられる。";
-  if (L.pendingReturn) return "帰還の進路選択（重大分岐）のためAI代行を自動停止した。";
-  if (L.pendingPersonal) return "個人的な出来事への対応のためAI代行を自動停止した。";
-  if (e.successionPending) return "後継勢力の選択のためAI代行を自動停止した。";
+  const core = !!L.aiCore;
+  if (L.pendingFate) return core ? null : "運命の選択（重大分岐）のためAI代行を自動停止した。選択はあなた自身に委ねられる。";
+  if (L.pendingReturn) return core ? null : "帰還の進路選択（重大分岐）のためAI代行を自動停止した。";
+  if (L.pendingPersonal) return L.aiFull ? null : "個人的な出来事への対応のためAI代行を自動停止した。";
+  if (e.successionPending) return core ? null : "後継勢力の選択のためAI代行を自動停止した。";
   const inv = to(e);
-  if (inv && inv.level !== "news") return "歴史イベントへの関与（重大分岐）のためAI代行を自動停止した。";
+  if (inv && inv.level !== "news") return core ? null : "歴史イベントへの関与（重大分岐）のためAI代行を自動停止した。";
   return null;
+}
+
+/** 個人的な出来事へのAIの選択（方針別）。完全委任ONのときだけ使う。 */
+function v25PickPersonalChoice(e: any, ev: any): string {
+  const L = e.life;
+  const P = (L.aiPolicy || "career") as V24AiPolicy;
+  const table: Record<string, Record<V24AiPolicy, string>> = {
+    old_friend: { career: "train", ace: "train", free: "drink" },
+    scout: { career: "refuse", ace: "listen", free: "listen" },
+    mentor: { career: "propose", ace: "steady", free: "steady" },
+    rival: { career: "respect", ace: "compete", free: "respect" },
+    accident: { career: "rest", ace: "rest", free: "rest" },
+    illness: { career: "rest", ace: "rest", free: "rest" },
+    rescue: { career: "save", ace: "save", free: "leave" },
+    family: { career: "work", ace: "work", free: "together" },
+    honor: { career: "accept", ace: "accept", free: "accept" },
+    purge: { career: "plead", ace: "plead", free: "flee" },
+  };
+  const want = table[ev.id]?.[P];
+  if (want && ev.choices.some((c: any) => c.id === want)) return want;
+  return ev.choices[0]?.id;
+}
+
+/**
+ * 完全委任の解決層：委任範囲内の未決分岐をAIが1件処理する。処理したら true。
+ * 個人的な出来事は aiFull、運命・帰還・歴史・後継の根幹分岐は aiCore が必要。
+ */
+function v25AiResolvePending(e: any): boolean {
+  const L = e.life;
+  if (!L) return false;
+  if (L.pendingPersonal && L.aiFull) {
+    const ev = L.pendingPersonal;
+    const choice = v25PickPersonalChoice(e, ev);
+    const th = `AI代行（完全委任）：個人的な出来事「${ev.title}」で「${ev.choices.find((c: any) => c.id === choice)?.label ?? choice}」を選んだ（${V24_POLICY_LABELS[(L.aiPolicy || "career") as V24AiPolicy]}の方針）。`;
+    ag(e, choice);
+    v24Log(e, th);
+    return true;
+  }
+  if (!L.aiCore) return false;
+  if (L.pendingFate) {
+    const P = (L.aiPolicy || "career") as V24AiPolicy;
+    const fate = P === "free" ? "hide" : "rejoin";
+    const th = `AI代行（完全委任・根幹）：運命の選択で「${fate === "hide" ? "潜伏" : "合流して復帰"}」を選んだ（${V24_POLICY_LABELS[P]}の方針）。`;
+    K0(e, fate); v24Log(e, th);
+    return true;
+  }
+  if (L.pendingReturn) {
+    const P = (L.aiPolicy || "career") as V24AiPolicy;
+    const th = `AI代行（完全委任・根幹）：帰還の進路で「${P === "free" ? "除隊者として再出発" : "古巣へ復帰"}」を選んだ。`;
+    J0(e, P === "free" ? "ronin" : "rejoin"); v24Log(e, th);
+    return true;
+  }
+  if (e.successionPending) {
+    const th = "AI代行（完全委任・根幹）：後継勢力への引き継ぎを自動で受け入れた。";
+    Y4(e); v24Log(e, th);
+    return true;
+  }
+  const inv = to(e);
+  if (inv && inv.level !== "news") {
+    const ev = Di.find((d: any) => d.id === inv.eventId);
+    if (inv.level === "decider" && ev) { _f(e, ev.choices[0].id); v24Log(e, `AI代行（完全委任・根幹）：歴史イベント「${ev.title}」の決断を代行した。`); return true; }
+    if (inv.level === "participant") { ed(e, "duty"); v24Log(e, "AI代行（完全委任・根幹）：歴史イベントで任務を全うした。"); return true; }
+  }
+  return false;
 }
 
 /**
@@ -342,6 +417,7 @@ function v24AiActions(e: any): string[] {
   const thoughts: string[] = [];
   if (!L) return thoughts;
   za(e);
+  for (let g = 0; g < 3; g++) { if (!v25AiResolvePending(e)) break; }
   for (const d of [...SA(e)]) {
     if (d.status === "offered") {
       H1(e, d.id, true);
@@ -365,6 +441,7 @@ function v24AiActions(e: any): string[] {
 
 /** AI代行の1か月ステップ（行動フェイズ＋月送り）。重大分岐では停止して返す。 */
 function v24AiStep(e: any): { stopped: boolean; reason: string; summary: string } {
+  for (let g = 0; g < 3; g++) { if (!v25AiResolvePending(e)) break; }
   const blocked = v24AiBlocked(e);
   if (blocked) return { stopped: true, reason: blocked, summary: blocked };
   const thoughts = v24AiActions(e);

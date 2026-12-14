@@ -3,7 +3,7 @@
 // - data 文のうち外部化対象の宣言子は、初期化子を __UC_DATA__.<key> 参照へ差し替える。
 //   __UC_DATA__ は data/ のJSONから組み立てて同一スクリプトの先頭に注入する。
 // - engine は src/engine/*.ts を TypeScript トランスパイルして連結する（= TSが正）。
-//   node scripts/build2.mjs --version v23 --out dist/uc-worldos-v23-2026-12-14.html
+//   node scripts/build2.mjs --version v24 --out dist/uc-worldos-v23-2026-12-14.html
 import ts from 'typescript';
 import fs from 'fs';
 import path from 'path';
@@ -77,7 +77,7 @@ sf2.statements.forEach((st, i) => {
 });
 
 // ---------- エンジンTSをトランスパイル ----------
-const ENGINE_ORDER = ['core', 'factions', 'battle', 'pilots', 'events', 'works', 'life', 'life/ai', 'audit'];
+const ENGINE_ORDER = ['core', 'factions', 'battle', 'pilots', 'events', 'works', 'life', 'life/ai', 'life/skills', 'audit'];
 const engineJs = ENGINE_ORDER.map(mod => {
   const src = fs.readFileSync(path.join(root, `src/engine/${mod}.ts`), 'utf8');
   const out = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None }, fileName: `${mod}.ts` });
