@@ -22,7 +22,7 @@ def check(cond, msg):
 people   = load_glob("people/*.json")
 ms       = load_glob("ms/*.json")
 factions = load("factions.json")
-events   = load_glob("events/*.json")
+events   = load_glob("events/events-*.json")  # order.json（Di本来の配列順）は対象外
 bases    = load("bases.json")
 works_i  = load("works-index.json")
 works    = load("works.json")

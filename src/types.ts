@@ -14,6 +14,9 @@ export interface Person {
   loyalty: number;
   ambition: number;
   note: string;
+  branch?: string;  // 別枝（別設定）専用人物の枝名
+  gqOnly?: boolean; // ジークアクス世界専用人物
+  gqTo?: number;    // ジークアクス世界での退場年（to の差し替え）
 }
 
 /** モビルスーツ等の機体。 */
@@ -66,7 +69,7 @@ export interface Base {
   zone: string;
   region?: string;
   pop: number; ind: number; res: number; food: number; energy: number;
-  gravity: number; fort: number;
+  gravity: string; fort: number;
   desc: string;
 }
 
@@ -84,7 +87,7 @@ export interface GameEvent {
   prio?: number;
   work: string;
   worldline?: string;
-  branch?: string;
+  branch?: boolean; // 分岐イベントか
   desc: string;
   choices: EventChoice[];
 }
@@ -158,14 +161,56 @@ export interface SaveFile {
   state: SaveState;
 }
 
+/** ゲーム状態内の人物状態（Ql が生成し Ka が遅延初期化する）。 */
+export interface PilotState {
+  alive: boolean;
+  faction: string; // Faction.id または "neutral"
+  fatigue: number;
+  loyalty: number;
+  status: string; // 現役 / 未登場 / 故人／引退 / ジークアクス世界のみ / 別枝のみ 等
+  [key: string]: any;
+}
+
+/** ゲーム状態内の勢力状態。 */
+export interface FactionState {
+  funds: number; resources: number; support: number; order: number;
+  techBasic: number; techMs: number; techMa: number;
+  nt: number; psy: number; research: number; intel: number;
+  propaganda: number; diplomacy: number; corruption: number;
+  condemnation: number; env: number; ai: number; supply: number; tax: number;
+  alive: boolean;
+  researched: string[]; // Tech.id[]
+  produced: Record<string, number>; // MobileSuit.id -> 機数
+  [key: string]: any;
+}
+
+/** ゲーム状態内の拠点状態。 */
+export interface TerritoryState {
+  owner: string; // Faction.id または "neutral"
+  garrison: number; dev: number; order: number; support: number;
+  damage: number; minovsky: number; fortBonus: number;
+  [key: string]: any;
+}
+
 export interface SaveState {
   year: number;
   month: number;
   turn: number;
   scenarioId: string;
   player: string;
-  pilots: Record<string, unknown>;
-  factions: Record<string, unknown>;
-  life?: Record<string, unknown> | null;
-  [key: string]: unknown;
+  pilots: Record<string, PilotState>;
+  factions: Record<string, FactionState>;
+  territories?: Record<string, TerritoryState>;
+  pilotRides?: Record<string, any>; // 人物ID -> {current, history}
+  pilotTimeline?: Record<string, any[]>; // 人物ID -> 人物年表エントリ
+  factionLeaders?: Record<string, string>; // 勢力ID -> 指導者の人物名
+  chronicle?: any[];
+  log?: any[];
+  flags: Record<string, any>; // 分岐フラグ（stealProb, bondMachuNyaan 等）
+  firedEvents: string[]; // 発火済みイベントID
+  pendingEvent: string | null;
+  queue?: any[];
+  aiQueues: Record<string, any[]>; // 勢力ID -> AI生産キュー
+  life?: any; // 人生モード状態（人生モード開始後に生成）
+  [key: string]: any;
 }

@@ -1,0 +1,98 @@
+[
+ {
+  "find": "function Ql(e,t,n=79){",
+  "module": "core",
+  "note": "ゲーム生成関数の契約型。戻り値を SaveState として公開し、監査/人生モード側の推論を正す",
+  "replace": "function Ql(e: string, t: string, n = 79): SaveState {"
+ },
+ {
+  "find": "let i=Gu(e),a={...b1,...i.owners},r={};",
+  "module": "core",
+  "note": "Ql内の勢力状態マップに型注釈",
+  "replace": "let i=Gu(e),a={...b1,...i.owners},r: Record<string, FactionState> = {};"
+ },
+ {
+  "find": "let o={};for(let c of Jn)",
+  "module": "core",
+  "note": "Ql内の拠点状態マップに型注釈",
+  "replace": "let o: Record<string, TerritoryState> = {};for(let c of Jn)"
+ },
+ {
+  "find": "let s={};for(let c of at)",
+  "module": "core",
+  "note": "Ql内の人物状態マップに型注釈",
+  "replace": "let s: Record<string, PilotState> = {};for(let c of at)"
+ },
+ {
+  "find": "let l={version:1,scenarioId:e,player:t",
+  "module": "core",
+  "note": "Qlが組み立てるゲーム状態そのものに SaveState 注釈",
+  "replace": "let l: SaveState = {version:1,scenarioId:e,player:t"
+ },
+ {
+  "find": "function Jl(e,t){",
+  "module": "core",
+  "note": "月進行関数の入力契約",
+  "replace": "function Jl(e: SaveState, t?: any) {"
+ },
+ {
+  "find": "function W0(e,t,n)",
+  "module": "events",
+  "note": "引数任意化: W0 の末尾引数を任意に（元JSの任意引数呼び出しに合わせる）",
+  "replace": "function W0(e,t,n?)"
+ },
+ {
+  "find": "function en(e,t)",
+  "module": "life",
+  "note": "引数任意化: en の末尾引数を任意に（元JSの任意引数呼び出しに合わせる）",
+  "replace": "function en(e,t?)"
+ },
+ {
+  "find": "function XU(e,t)",
+  "module": "life",
+  "note": "引数任意化: XU の末尾引数を任意に（元JSの任意引数呼び出しに合わせる）",
+  "replace": "function XU(e,t?)"
+ },
+ {
+  "module": "core",
+  "find": "function B4(e){",
+  "replace": "function B4(e: SaveState) {",
+  "note": "B4（孤児パイロット検査）の入力契約"
+ },
+ {
+  "module": "life",
+  "find": "if(!n.gqOnly&&t.worldline===\"gquuuuuux\"&&n.from<79);return",
+  "replace": "if(!n.gqOnly&&t.worldline===\"gquuuuuux\"&&n.from<79){}return",
+  "note": "空のif本体を {} に（意味は同一、TS1313回避）"
+ },
+ {
+  "module": "core",
+  "find": "for(let[l,c,u]of s){let h=e.pilots[l];",
+  "replace": "for(let[l,c,u]of s as [string, number, number][]){let h=e.pilots[l];",
+  "note": "Jl内タプル配列の推論アーティファクトへのキャスト（挙動不変）"
+ },
+ {
+  "module": "events",
+  "find": "includes(d)?U(g[d]+y):d===\"nt\"?U(g[d]+y,0,20):U(g[d]+y,-1e5,1e5)",
+  "replace": "includes(d)?U((g[d] as number)+(y as number)):d===\"nt\"?U((g[d] as number)+(y as number),0,20):U((g[d] as number)+(y as number),-1e5,1e5)",
+  "note": "zr内インデックスアクセスの推論アーティファクトへのキャスト（挙動不変）"
+ },
+ {
+  "module": "factions",
+  "find": "Object.values(n.produced).reduce((g,S)=>g+S,0)",
+  "replace": "Object.values(n.produced as Record<string, number>).reduce((g,S)=>g+S,0)",
+  "note": "Object.values(any)の推論アーティファクトへのキャスト（挙動不変）"
+ },
+ {
+  "module": "factions",
+  "find": "return a+(s?Za(s)*Math.min(o,12):0)",
+  "replace": "return a+(s?Za(s)*Math.min(o as number,12):0)",
+  "note": "Object.entries(any)の推論アーティファクトへのキャスト（挙動不変）"
+ },
+ {
+  "module": "works",
+  "find": "for(let[a,r]of Object.entries({...p3,...O3,...a4,...A4}))",
+  "replace": "for(let[a,r]of Object.entries({...p3,...O3,...a4,...A4}) as [string, any][])",
+  "note": "Object.entries(any)の推論アーティファクトへのキャスト（挙動不変）"
+ }
+]

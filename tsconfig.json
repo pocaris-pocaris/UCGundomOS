@@ -1,13 +1,1 @@
-{
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "ESNext",
-    "moduleResolution": "bundler",
-    "resolveJsonModule": true,
-    "strict": true,
-    "noEmit": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
-  },
-  "include": ["src/**/*"]
-}
+{"compilerOptions":{"forceConsistentCasingInFileNames":true,"module":"ESNext","moduleResolution":"bundler","noEmit":true,"resolveJsonModule":true,"skipLibCheck":true,"strict":true,"target":"ES2022"},"exclude":["src/engine/core.ts","src/engine/factions.ts","src/engine/battle.ts","src/engine/pilots.ts","src/engine/events.ts","src/engine/works.ts","src/engine/life.ts","src/engine/audit.ts","src/engine/globals.d.ts"],"include":["src/types.ts","src/data/**/*","src/ui/index.ts","src/audit/index.ts","src/engine/index.ts"]}
