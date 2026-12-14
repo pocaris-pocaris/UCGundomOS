@@ -1,0 +1,2542 @@
+{
+ "amuro": [
+  {
+   "name": "RX-78-2 ガンダム",
+   "year": 79,
+   "month": 9,
+   "msId": "gundam",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "ディジェ",
+   "year": 87,
+   "month": 11,
+   "factions": [
+    "fed",
+    "aeug"
+   ]
+  },
+  {
+   "name": "リ・ガズィ",
+   "year": 93,
+   "month": 2,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "νガンダム",
+   "year": 93,
+   "month": 3,
+   "msId": "nu",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "Hi-νガンダム",
+   "year": 93,
+   "month": 3,
+   "msId": "hi_nu",
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchBelt"
+  }
+ ],
+ "char": [
+  {
+   "name": "シャア専用ザクII",
+   "year": 79,
+   "month": 1,
+   "msId": "zaku_char",
+   "factions": [
+    "zeon"
+   ]
+  },
+  {
+   "name": "シャア専用ゲルググ",
+   "year": 79,
+   "month": 12,
+   "msId": "gelgoog",
+   "factions": [
+    "zeon"
+   ]
+  },
+  {
+   "name": "サザビー",
+   "year": 93,
+   "month": 2,
+   "msId": "sazabi",
+   "factions": [
+    "axis"
+   ]
+  },
+  {
+   "name": "ナイチンゲール",
+   "year": 93,
+   "month": 3,
+   "msId": "nightingale",
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchBelt"
+  }
+ ],
+ "quattro": [
+  {
+   "name": "リック・ディアス",
+   "year": 87,
+   "month": 3,
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "百式",
+   "year": 87,
+   "month": 7,
+   "msId": "hyakushiki",
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "零式（MSZ-000）",
+   "year": 87,
+   "month": 8,
+   "msId": "zero_shiki",
+   "factions": [
+    "aeug"
+   ],
+   "flag": "branchDefine"
+  }
+ ],
+ "sayla": [
+  {
+   "name": "Gファイター",
+   "year": 79,
+   "month": 10,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "Gアーマー",
+   "year": 79,
+   "month": 12,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "bright": [
+  {
+   "name": "ホワイトベース（艦長）",
+   "year": 79,
+   "month": 9,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "ラー・カイラム（艦長）",
+   "year": 93,
+   "month": 1,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "gihren": [
+  {
+   "name": "ジオン総帥府（司令部）",
+   "year": 79,
+   "month": 1
+  }
+ ],
+ "kycilia": [
+  {
+   "name": "突撃機動軍司令部",
+   "year": 79,
+   "month": 1
+  },
+  {
+   "name": "ジオン本国政府（キシリア派）",
+   "year": 85,
+   "month": 3,
+   "factions": [
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "dozle": [
+  {
+   "name": "宇宙攻撃軍司令部",
+   "year": 79,
+   "month": 1
+  },
+  {
+   "name": "ビグ・ザム",
+   "year": 79,
+   "month": 12,
+   "msId": "bigzam",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "garma": [
+  {
+   "name": "ガウ攻撃空母（司令）",
+   "year": 79,
+   "month": 9,
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "ramba": [
+  {
+   "name": "グフ",
+   "year": 79,
+   "month": 9,
+   "msId": "gouf",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "mquve": [
+  {
+   "name": "ギャン",
+   "year": 79,
+   "month": 11,
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "lalah": [
+  {
+   "name": "エルメス",
+   "year": 79,
+   "month": 12,
+   "msId": "elmes",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "revil": [
+  {
+   "name": "連邦軍総司令部",
+   "year": 79,
+   "month": 1
+  }
+ ],
+ "kai": [
+  {
+   "name": "ガンキャノン",
+   "year": 79,
+   "month": 9,
+   "msId": "guncannon",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "sleggar": [
+  {
+   "name": "Gファイター",
+   "year": 79,
+   "month": 11,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "shiro": [
+  {
+   "name": "陸戦型ガンダム",
+   "year": 79,
+   "month": 10,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "陸戦型ガンダムEz8",
+   "year": 79,
+   "month": 12,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "aina": [
+  {
+   "name": "アプサラスII",
+   "year": 79,
+   "month": 11,
+   "factions": [
+    "zeon"
+   ]
+  },
+  {
+   "name": "アプサラスIII",
+   "year": 79,
+   "month": 12,
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "bernie": [
+  {
+   "name": "ザクII改",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku2",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "kou": [
+  {
+   "name": "ガンダム試作1号機",
+   "year": 83,
+   "month": 10,
+   "msId": "gp01",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "GP01Fb フルバーニアン",
+   "year": 83,
+   "month": 11,
+   "msId": "gp01",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "ガンダム試作3号機デンドロビウム",
+   "year": 83,
+   "month": 11,
+   "msId": "gp03",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "gato": [
+  {
+   "name": "ゲルググ（ソロモンの悪夢）",
+   "year": 79,
+   "month": 12,
+   "msId": "gelgoog",
+   "factions": [
+    "zeon",
+    "delaz"
+   ]
+  },
+  {
+   "name": "ガンダム試作2号機",
+   "year": 83,
+   "month": 10,
+   "msId": "gp02",
+   "factions": [
+    "delaz"
+   ]
+  }
+ ],
+ "cima": [
+  {
+   "name": "ゲルググM",
+   "year": 83,
+   "month": 10,
+   "msId": "gelgoog",
+   "factions": [
+    "delaz"
+   ]
+  },
+  {
+   "name": "ガーベラ・テトラ",
+   "year": 83,
+   "month": 11,
+   "msId": "gpo_b",
+   "factions": [
+    "delaz"
+   ]
+  }
+ ],
+ "kamille": [
+  {
+   "name": "ガンダムMk-II",
+   "year": 87,
+   "month": 3,
+   "msId": "mk2",
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "リック・ディアス",
+   "year": 87,
+   "month": 5,
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "Zガンダム",
+   "year": 87,
+   "month": 7,
+   "msId": "zeta",
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "jerid": [
+  {
+   "name": "ハイザック",
+   "year": 87,
+   "month": 3,
+   "factions": [
+    "titans"
+   ]
+  },
+  {
+   "name": "マラサイ",
+   "year": 87,
+   "month": 7,
+   "factions": [
+    "titans"
+   ]
+  },
+  {
+   "name": "バイアラン",
+   "year": 87,
+   "month": 11,
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "scirocco": [
+  {
+   "name": "メッサーラ",
+   "year": 87,
+   "month": 3,
+   "factions": [
+    "titans"
+   ]
+  },
+  {
+   "name": "ジ・O",
+   "year": 88,
+   "month": 2,
+   "msId": "theo",
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "haman": [
+  {
+   "name": "キュベレイ",
+   "year": 86,
+   "month": 1,
+   "msId": "qbeley",
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "judau": [
+  {
+   "name": "Zガンダム",
+   "year": 88,
+   "month": 3,
+   "msId": "zeta",
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "ZZガンダム",
+   "year": 88,
+   "month": 5,
+   "msId": "zz",
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "ple": [
+  {
+   "name": "キュベレイMk-II",
+   "year": 88,
+   "month": 8,
+   "msId": "qbeley",
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "glemy": [
+  {
+   "name": "バウ",
+   "year": 88,
+   "month": 9,
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "hathaway": [
+  {
+   "name": "リ・ガズィ（同乗）",
+   "year": 93,
+   "month": 3,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "Ξガンダム",
+   "year": 105,
+   "month": 1,
+   "msId": "xi",
+   "factions": [
+    "mafty"
+   ]
+  }
+ ],
+ "ques": [
+  {
+   "name": "ヤクト・ドーガ",
+   "year": 93,
+   "month": 2,
+   "factions": [
+    "axis"
+   ]
+  },
+  {
+   "name": "α・アジール",
+   "year": 93,
+   "month": 3,
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "banagher": [
+  {
+   "name": "ユニコーンガンダム",
+   "year": 96,
+   "month": 5,
+   "msId": "unicorn",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "frontal": [
+  {
+   "name": "シナンジュ",
+   "year": 96,
+   "month": 5,
+   "msId": "sinanju",
+   "factions": [
+    "sleeves"
+   ]
+  }
+ ],
+ "mineva": [
+  {
+   "name": "袖付き旗艦（象徴）",
+   "year": 96,
+   "month": 5,
+   "factions": [
+    "sleeves",
+    "axis"
+   ]
+  }
+ ],
+ "riddhe": [
+  {
+   "name": "デルタプラス",
+   "year": 96,
+   "month": 5,
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "バンシィ・ノルン",
+   "year": 96,
+   "month": 6,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "jona": [
+  {
+   "name": "ナラティブガンダム",
+   "year": 97,
+   "month": 1,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "seabook": [
+  {
+   "name": "ガンダムF91",
+   "year": 123,
+   "month": 3,
+   "msId": "f91",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "クロスボーン・ガンダムX1",
+   "year": 133,
+   "month": 1,
+   "msId": "x1",
+   "factions": [
+    "fed",
+    "crossbone"
+   ]
+  }
+ ],
+ "cecily": [
+  {
+   "name": "ビギナ・ギナ",
+   "year": 123,
+   "month": 3,
+   "factions": [
+    "crossbone"
+   ]
+  },
+  {
+   "name": "クロスボーン・ガンダムX1改",
+   "year": 133,
+   "month": 1,
+   "msId": "x1",
+   "factions": [
+    "crossbone"
+   ]
+  }
+ ],
+ "uso": [
+  {
+   "name": "Vガンダム",
+   "year": 153,
+   "month": 1,
+   "factions": [
+    "league"
+   ]
+  },
+  {
+   "name": "V2ガンダム",
+   "year": 153,
+   "month": 9,
+   "msId": "v2",
+   "factions": [
+    "league"
+   ]
+  }
+ ],
+ "katejina": [
+  {
+   "name": "リグ・シャッコー",
+   "year": 153,
+   "month": 3,
+   "factions": [
+    "zanscare"
+   ]
+  },
+  {
+   "name": "ゴトラタン",
+   "year": 153,
+   "month": 10,
+   "msId": "gottrlatan",
+   "factions": [
+    "zanscare"
+   ]
+  }
+ ],
+ "machu": [
+  {
+   "name": "軍警ザク",
+   "year": 85,
+   "month": 1,
+   "msId": "police_zaku",
+   "factions": [
+    "clan"
+   ],
+   "worldline": "gquuuuuux"
+  },
+  {
+   "name": "GQuuuuuuX（ジークアクス）",
+   "year": 85,
+   "month": 2,
+   "msId": "gquuuuuux",
+   "factions": [
+    "clan"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "nyaa": [
+  {
+   "name": "GQuuuuuuX（ジークアクス）（代役搭乗）",
+   "year": 85,
+   "month": 4,
+   "msId": "gquuuuuux",
+   "factions": [
+    "clan"
+   ],
+   "worldline": "gquuuuuux"
+  },
+  {
+   "name": "ジフレド",
+   "year": 85,
+   "month": 7,
+   "msId": "gfred",
+   "factions": [
+    "clan",
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "shuji": [
+  {
+   "name": "赤いガンダム",
+   "year": 85,
+   "month": 3,
+   "msId": "redgundam",
+   "factions": [
+    "clan",
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "challia": [
+  {
+   "name": "ブラウ・ブロ",
+   "year": 79,
+   "month": 12,
+   "factions": [
+    "zeon"
+   ]
+  },
+  {
+   "name": "キケロガ",
+   "year": 85,
+   "month": 3,
+   "msId": "kikeroga",
+   "factions": [
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "exabe": [
+  {
+   "name": "ギャン（GQ）",
+   "year": 85,
+   "month": 3,
+   "msId": "gyan_gq",
+   "factions": [
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "komori": [
+  {
+   "name": "ソドン（副長）",
+   "year": 85,
+   "month": 3,
+   "factions": [
+    "zeon"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "ankee": [
+  {
+   "name": "ポメラニアンズ本部（指揮）",
+   "year": 85,
+   "month": 2,
+   "factions": [
+    "clan"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "haro": [
+  {
+   "name": "ハロ（サポート）",
+   "year": 85,
+   "month": 2,
+   "factions": [
+    "clan"
+   ],
+   "worldline": "gquuuuuux"
+  }
+ ],
+ "bert": [
+  {
+   "name": "ラー・カイラム（同乗）",
+   "year": 93,
+   "month": 2,
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchBelt"
+  }
+ ],
+ "grabe": [
+  {
+   "name": "サイコ・ドーガ",
+   "year": 93,
+   "month": 2,
+   "msId": "psycho_doga",
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchBelt"
+  }
+ ],
+ "mesta": [
+  {
+   "name": "レウルーラ（副官）",
+   "year": 93,
+   "month": 2,
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchBelt"
+  }
+ ],
+ "sumire": [
+  {
+   "name": "リック・ディアス（設計）",
+   "year": 84,
+   "month": 1,
+   "factions": [
+    "aeug",
+    "axis"
+   ],
+   "flag": "branchCda"
+  }
+ ],
+ "natalie": [
+  {
+   "name": "アクシズ（民間）",
+   "year": 82,
+   "month": 1,
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchCda"
+  }
+ ],
+ "cunningham": [
+  {
+   "name": "ジェダ",
+   "year": 92,
+   "month": 6,
+   "msId": "jeda",
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchHi"
+  }
+ ],
+ "leroy": [
+  {
+   "name": "ザクII（狙撃）",
+   "year": 79,
+   "month": 10,
+   "msId": "zaku2",
+   "factions": [
+    "zeon"
+   ],
+   "flag": "branchTomino"
+  }
+ ],
+ "def": [
+  {
+   "name": "ガンダムF90 1号機",
+   "year": 120,
+   "month": 3,
+   "msId": "f90",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "bosch": [
+  {
+   "name": "ガンダムF90 2号機（火星仕様）",
+   "year": 120,
+   "month": 6,
+   "msId": "f90_2",
+   "factions": [
+    "olds"
+   ]
+  }
+ ],
+ "liv": [
+  {
+   "name": "ガンダムF90 2号機",
+   "year": 112,
+   "month": 1,
+   "msId": "f90_2",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "tobia": [
+  {
+   "name": "クロスボーン・ガンダムX1",
+   "year": 133,
+   "month": 1,
+   "msId": "x1",
+   "factions": [
+    "crossbone"
+   ]
+  },
+  {
+   "name": "クロスボーン・ガンダムX1フルクロス",
+   "year": 136,
+   "month": 6,
+   "msId": "x1_fc",
+   "factions": [
+    "crossbone"
+   ]
+  },
+  {
+   "name": "クロスボーン・ガンダムX-11",
+   "year": 169,
+   "month": 6,
+   "msId": "x11",
+   "factions": [
+    "jupiter",
+    "crossbone"
+   ]
+  }
+ ],
+ "europa": [
+  {
+   "name": "木星船団（亡命）",
+   "year": 136,
+   "month": 1,
+   "factions": [
+    "jupiter"
+   ]
+  }
+ ],
+ "harrison": [
+  {
+   "name": "ハリソン専用F91",
+   "year": 133,
+   "month": 1,
+   "msId": "f91",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "font": [
+  {
+   "name": "ゴーストガンダム（X-0）",
+   "year": 153,
+   "month": 3,
+   "msId": "ghost_g",
+   "factions": [
+    "jupiter"
+   ]
+  }
+ ],
+ "ash": [
+  {
+   "name": "アンカーV2",
+   "year": 169,
+   "month": 1,
+   "msId": "anchor_v2",
+   "factions": [
+    "muteki"
+   ]
+  }
+ ],
+ "leo": [
+  {
+   "name": "無敵運送（同行）",
+   "year": 169,
+   "month": 1,
+   "factions": [
+    "muteki"
+   ]
+  }
+ ],
+ "iohime": [
+  {
+   "name": "クロスボーン・ガンダムX-12",
+   "year": 169,
+   "month": 3,
+   "factions": [
+    "jupiter"
+   ]
+  }
+ ],
+ "yutta": [
+  {
+   "name": "バルギル",
+   "year": 92,
+   "month": 3,
+   "msId": "varguil",
+   "factions": [
+    "moonclan"
+   ]
+  },
+  {
+   "name": "ムーンガンダム",
+   "year": 92,
+   "month": 6,
+   "msId": "moon_g",
+   "factions": [
+    "moonclan"
+   ]
+  }
+ ],
+ "agos": [
+  {
+   "name": "ダグ・ドール",
+   "year": 92,
+   "month": 3,
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "ryus": [
+  {
+   "name": "グワーシャ（指揮）",
+   "year": 92,
+   "month": 3,
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "io": [
+  {
+   "name": "フルアーマー・ガンダム",
+   "year": 79,
+   "month": 12,
+   "msId": "fa_gundam",
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchThunder"
+  },
+  {
+   "name": "アトラスガンダム",
+   "year": 80,
+   "month": 7,
+   "msId": "atlas",
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchThunder"
+  }
+ ],
+ "daryl": [
+  {
+   "name": "サイコ・ザク",
+   "year": 79,
+   "month": 12,
+   "msId": "psycho_zaku",
+   "factions": [
+    "zeon",
+    "nanyang"
+   ],
+   "flag": "branchThunder"
+  }
+ ],
+ "levan": [
+  {
+   "name": "リグ・タール（指揮）",
+   "year": 80,
+   "month": 1,
+   "factions": [
+    "nanyang"
+   ],
+   "flag": "branchThunder"
+  }
+ ],
+ "ryo": [
+  {
+   "name": "Sガンダム",
+   "year": 88,
+   "month": 2,
+   "msId": "s_gundam",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "Ex-Sガンダム",
+   "year": 88,
+   "month": 5,
+   "msId": "ex_s",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "alice": [
+  {
+   "name": "Ex-Sガンダム（AI）",
+   "year": 88,
+   "month": 2,
+   "msId": "ex_s",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "brave": [
+  {
+   "name": "ペズン要塞（指揮）",
+   "year": 88,
+   "month": 2,
+   "factions": [
+    "newdesides"
+   ]
+  }
+ ],
+ "ariel": [
+  {
+   "name": "ガンダムTR-1 ヘイズル",
+   "year": 84,
+   "month": 3,
+   "msId": "hazel",
+   "factions": [
+    "titans"
+   ]
+  },
+  {
+   "name": "ガンダムTR-6 ウーンドウォート",
+   "year": 87,
+   "month": 6,
+   "msId": "tr6",
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "van": [
+  {
+   "name": "ガンダム［ケストレル］",
+   "year": 86,
+   "month": 1,
+   "msId": "kestrel",
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "danica": [
+  {
+   "name": "ジム改［ワグテイル］",
+   "year": 85,
+   "month": 6,
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "ernest": [
+  {
+   "name": "ガブスレイ［フギン］",
+   "year": 86,
+   "month": 1,
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "yu": [
+  {
+   "name": "ブルーディスティニー1号機",
+   "year": 79,
+   "month": 11,
+   "msId": "blue1",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "nimbus": [
+  {
+   "name": "イフリート改",
+   "year": 79,
+   "month": 10,
+   "msId": "efreet",
+   "factions": [
+    "zeon"
+   ]
+  },
+  {
+   "name": "ブルーディスティニー2号機",
+   "year": 79,
+   "month": 12,
+   "msId": "blue2",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "marion": [
+  {
+   "name": "ブルーディスティニー（精神）",
+   "year": 79,
+   "month": 11,
+   "msId": "blue1",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "cecilia": [
+  {
+   "name": "ゲルググ（ワルキューレ仕様）",
+   "year": 79,
+   "month": 12,
+   "msId": "walkure_gelgoog",
+   "factions": [
+    "walkure"
+   ],
+   "flag": "branchAssassinate"
+  }
+ ],
+ "fred": [
+  {
+   "name": "ペイルライダー",
+   "year": 79,
+   "month": 10,
+   "msId": "pale_rider",
+   "factions": [
+    "slave",
+    "fed"
+   ]
+  }
+ ],
+ "vincent": [
+  {
+   "name": "ペイルライダー（マルコシアス）",
+   "year": 79,
+   "month": 10,
+   "msId": "pale_rider",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "chase": [
+  {
+   "name": "レッドライダー",
+   "year": 79,
+   "month": 9,
+   "msId": "red_rider",
+   "factions": [
+    "aggressor",
+    "fed"
+   ]
+  }
+ ],
+ "oliver": [
+  {
+   "name": "ザクII F2型（デラーズ）",
+   "year": 83,
+   "month": 10,
+   "msId": "delaz_zaku",
+   "factions": [
+    "delaz",
+    "zeon"
+   ]
+  }
+ ],
+ "asuna": [
+  {
+   "name": "ジム・クゥエル（訓練仕様）",
+   "year": 86,
+   "month": 6,
+   "msId": "ecole_gm",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "elicia": [
+  {
+   "name": "ジム・クゥエル（訓練仕様）",
+   "year": 86,
+   "month": 6,
+   "msId": "ecole_gm",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "mashiro": [
+  {
+   "name": "グリモア",
+   "year": 89,
+   "month": 6,
+   "msId": "grimoire",
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchValpurgis"
+  }
+ ],
+ "sirocco2": [
+  {
+   "name": "オーヴェロン",
+   "year": 89,
+   "month": 6,
+   "msId": "oberon",
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchValpurgis"
+  }
+ ],
+ "johnny": [
+  {
+   "name": "ゲルググ（ジョニー・ライデン専用）",
+   "year": 90,
+   "month": 6,
+   "msId": "johnny_gelgoog",
+   "factions": [
+    "fss"
+   ]
+  }
+ ],
+ "remnant_captain": [
+  {
+   "name": "ギラ・ドーガ（残党仕様）",
+   "year": 93,
+   "month": 6,
+   "msId": "remnant_giradoga",
+   "factions": [
+    "remnant"
+   ]
+  }
+ ],
+ "zeerover_captain": [
+  {
+   "name": "アンカー（ゼーロイバー仕様）",
+   "year": 171,
+   "month": 3,
+   "msId": "zeerover_anchor",
+   "factions": [
+    "zeerover"
+   ]
+  }
+ ],
+ "aflam": [
+  {
+   "name": "ガイア・ギア（α）",
+   "year": 171,
+   "month": 12,
+   "msId": "gaia_gear_ms",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "eiji": [
+  {
+   "name": "アムロの遺産（RX-78-2）",
+   "year": 172,
+   "month": 1,
+   "msId": "legacy_gundam",
+   "factions": [
+    "fed",
+    "ex"
+   ],
+   "flag": "branchRing"
+  }
+ ],
+ "yuria": [
+  {
+   "name": "リング・コロニー（同行）",
+   "year": 172,
+   "month": 1,
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchRing"
+  }
+ ],
+ "glen": [
+  {
+   "name": "髑髏モビルスーツ（指揮官仕様）",
+   "year": 172,
+   "month": 1,
+   "msId": "skull_ms",
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchRing"
+  }
+ ],
+ "beauty": [
+  {
+   "name": "アンハウム（国連戦争博物館）",
+   "year": 172,
+   "month": 1,
+   "factions": [
+    "fed"
+   ],
+   "flag": "branchRing"
+  }
+ ],
+ "yuri": [
+  {
+   "name": "左利き用ザクII（ピンク）",
+   "year": 79,
+   "month": 9,
+   "msId": "zaku2"
+  },
+  {
+   "name": "EMS-10Leヅダ・レプス",
+   "year": 79,
+   "month": 12,
+   "msId": "zudah_leps"
+  }
+ ],
+ "serida": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 9,
+   "msId": "zaku2"
+  },
+  {
+   "name": "NT専用機（型式不明）",
+   "year": 79,
+   "month": 12,
+   "msId": "serida_nt"
+  }
+ ],
+ "simon": [
+  {
+   "name": "ジム",
+   "year": 79,
+   "month": 10,
+   "msId": "gm"
+  },
+  {
+   "name": "FA-78Bフルアーマーガンダム",
+   "year": 79,
+   "month": 12,
+   "msId": "fa78b"
+  }
+ ],
+ "master_layer": [
+  {
+   "name": "ジム（レイヤー機）",
+   "year": 79,
+   "month": 9,
+   "msId": "gm"
+  },
+  {
+   "name": "ジム・スナイパーII",
+   "year": 79,
+   "month": 12,
+   "msId": "gm_sniper2"
+  }
+ ],
+ "vish": [
+  {
+   "name": "グフ（ヴィッシュ機）",
+   "year": 79,
+   "month": 9,
+   "msId": "gouf"
+  },
+  {
+   "name": "陸戦型ゲルググ",
+   "year": 79,
+   "month": 12,
+   "msId": "gelgoog_land"
+  }
+ ],
+ "ford": [
+  {
+   "name": "ガンダム5号機",
+   "year": 79,
+   "month": 11,
+   "msId": "gundam5"
+  }
+ ],
+ "ruce": [
+  {
+   "name": "ガンダム4号機",
+   "year": 79,
+   "month": 11,
+   "msId": "gundam4"
+  }
+ ],
+ "mallet": [
+  {
+   "name": "アクト・ザク（マレット機）",
+   "year": 79,
+   "month": 11,
+   "msId": "act_zaku"
+  }
+ ],
+ "matt_healy": [
+  {
+   "name": "ジム",
+   "year": 79,
+   "month": 9,
+   "msId": "gm"
+  },
+  {
+   "name": "陸戦型ガンダム（ヒーリー機）",
+   "year": 79,
+   "month": 11,
+   "msId": "gundam_ground"
+  }
+ ],
+ "ken_bederstadt": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 9,
+   "msId": "zaku2"
+  },
+  {
+   "name": "ゲルググ（ケン機）",
+   "year": 79,
+   "month": 12,
+   "msId": "gelgoog"
+  }
+ ],
+ "garrett": [
+  {
+   "name": "ザクI（ゲラート機）",
+   "year": 79,
+   "month": 9,
+   "msId": "zaku1"
+  }
+ ],
+ "alma": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 9,
+   "msId": "zaku2"
+  },
+  {
+   "name": "ティターニア",
+   "year": 79,
+   "month": 11,
+   "msId": "titania"
+  }
+ ],
+ "mia": [
+  {
+   "name": "イフリート・イェーガー",
+   "year": 79,
+   "month": 10,
+   "msId": "efreet_jaeger"
+  }
+ ],
+ "lilith": [
+  {
+   "name": "ガンダム・ピクシー",
+   "year": 79,
+   "month": 10,
+   "msId": "gundam_pixy"
+  }
+ ],
+ "peche": [
+  {
+   "name": "サイコミュ試験用ザク",
+   "year": 79,
+   "month": 11,
+   "msId": "psy_zaku"
+  },
+  {
+   "name": "エンゲージ・ゼロ",
+   "year": 83,
+   "month": 6,
+   "msId": "engage_zero"
+  },
+  {
+   "name": "量産型キュベレイ",
+   "year": 88,
+   "month": 4,
+   "msId": "qubeley_mp",
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "ashley": [
+  {
+   "name": "ブラウ・ブロ",
+   "year": 79,
+   "month": 11,
+   "msId": "brawrello"
+  }
+ ],
+ "ivar": [
+  {
+   "name": "ガンダムF90Nウルスラグナ",
+   "year": 121,
+   "month": 6,
+   "msId": "f90n"
+  }
+ ],
+ "leon_platel": [
+  {
+   "name": "マーズガンダム",
+   "year": 121,
+   "month": 6,
+   "msId": "mars_gundam"
+  }
+ ],
+ "brea": [
+  {
+   "name": "ガンダム・デルタカイ",
+   "year": 94,
+   "month": 6,
+   "msId": "delta_kai"
+  }
+ ],
+ "ing": [
+  {
+   "name": "量産型ΖΖガンダム",
+   "year": 94,
+   "month": 6,
+   "msId": "zz_mp"
+  },
+  {
+   "name": "ガンダム・デルタカイ",
+   "year": 94,
+   "month": 9,
+   "msId": "delta_kai"
+  }
+ ],
+ "pico": [
+  {
+   "name": "デルタプラス",
+   "year": 94,
+   "month": 6,
+   "msId": "delta_plus"
+  }
+ ],
+ "sun_place": [
+  {
+   "name": "ガンダムGファースト",
+   "year": 96,
+   "month": 7,
+   "msId": "g_first"
+  }
+ ],
+ "zenaide": [
+  {
+   "name": "ザナドゥ",
+   "year": 96,
+   "month": 8,
+   "msId": "zanadu"
+  }
+ ],
+ "carlos": [
+  {
+   "name": "プロト・スタークジェガン",
+   "year": 96,
+   "month": 5,
+   "msId": "proto_stark_jegan"
+  }
+ ],
+ "darry": [
+  {
+   "name": "Dガンダム・ファースト",
+   "year": 90,
+   "month": 5,
+   "msId": "d_gundam"
+  },
+  {
+   "name": "Dガンダム・サード",
+   "year": 90,
+   "month": 7,
+   "msId": "d_gundam"
+  }
+ ],
+ "jeddah": [
+  {
+   "name": "ヤクト・ドーガ（ジェダ機）",
+   "year": 90,
+   "month": 6,
+   "msId": "jagd_doga"
+  }
+ ],
+ "keith": [
+  {
+   "name": "タイラント・ソード",
+   "year": 86,
+   "month": 6,
+   "msId": "tyrant_sword",
+   "flag": "branchTyrant"
+  },
+  {
+   "name": "タイラント・ソード改アグレス",
+   "year": 87,
+   "month": 3,
+   "msId": "tyrant_agres",
+   "flag": "branchTyrant"
+  }
+ ],
+ "ryouga": [
+  {
+   "name": "Gの影忍",
+   "year": 79,
+   "month": 12,
+   "msId": "g_kagenin",
+   "flag": "branchKagenin"
+  }
+ ],
+ "tarouza": [
+  {
+   "name": "傀儡（クグツ）",
+   "year": 88,
+   "month": 6,
+   "msId": "kugutsu",
+   "flag": "branchKagenin"
+  }
+ ],
+ "shiva": [
+  {
+   "name": "ガンダム・デフォーマティタ",
+   "year": 88,
+   "month": 7,
+   "msId": "deformatita"
+  },
+  {
+   "name": "アームド・マテリアル（骨子）",
+   "year": 173,
+   "month": 1,
+   "msId": "armed_material",
+   "flag": "branchMadWang"
+  }
+ ],
+ "phaeton": [
+  {
+   "name": "リック・ディアス",
+   "year": 88,
+   "month": 6,
+   "msId": "rick_dias"
+  },
+  {
+   "name": "ドライセン（フェアトン機）",
+   "year": 88,
+   "month": 10,
+   "msId": "dreissen"
+  }
+ ],
+ "kei_kirishima": [
+  {
+   "name": "ΖII",
+   "year": 88,
+   "month": 8,
+   "msId": "zeta2"
+  }
+ ],
+ "ralph": [
+  {
+   "name": "試作型ΖΖガンダムBX型",
+   "year": 88,
+   "month": 1,
+   "msId": "proto_zz_bx"
+  }
+ ],
+ "janice": [
+  {
+   "name": "試作型ΖΖガンダムBX型（複座）",
+   "year": 88,
+   "month": 1,
+   "msId": "proto_zz_bx"
+  }
+ ],
+ "ralph_zabka": [
+  {
+   "name": "ガンダムRR（リレイジ）",
+   "year": 79,
+   "month": 12,
+   "msId": "gundam_rr"
+  }
+ ],
+ "marobi": [
+  {
+   "name": "ジムRR（レッズ）",
+   "year": 79,
+   "month": 12,
+   "msId": "gm_rr"
+  }
+ ],
+ "wolfgang": [
+  {
+   "name": "漆黒ザクII",
+   "year": 79,
+   "month": 11,
+   "msId": "zaku2_black"
+  },
+  {
+   "name": "ヅダ",
+   "year": 79,
+   "month": 12,
+   "msId": "zudah_hunter"
+  }
+ ],
+ "greg_douglas": [
+  {
+   "name": "ジム",
+   "year": 79,
+   "month": 12,
+   "msId": "gm"
+  }
+ ],
+ "naomi_kudo": [
+  {
+   "name": "陸戦型ガンダム（大型シールド）",
+   "year": 79,
+   "month": 11,
+   "msId": "gundam_ground_shield"
+  }
+ ],
+ "joy_crossford": [
+  {
+   "name": "AX-C10ガンダムR型（赤バッチ）",
+   "year": 81,
+   "month": 6,
+   "msId": "gundam_r"
+  }
+ ],
+ "kanan": [
+  {
+   "name": "NR-32インテグラーレ",
+   "year": 81,
+   "month": 6,
+   "msId": "integrale"
+  }
+ ],
+ "lasset": [
+  {
+   "name": "ウェアヴォルフ",
+   "year": 87,
+   "month": 9,
+   "msId": "warewolf_ms"
+  }
+ ],
+ "reto_sea": [
+  {
+   "name": "ペイルライダーD II",
+   "year": 87,
+   "month": 9,
+   "msId": "pale_rider_d2"
+  }
+ ],
+ "kurato_nix": [
+  {
+   "name": "ギャン改",
+   "year": 87,
+   "month": 9,
+   "msId": "gyan_kai"
+  }
+ ],
+ "ittou": [
+  {
+   "name": "ストライカー・カスタム",
+   "year": 84,
+   "month": 4,
+   "msId": "striker_custom"
+  },
+  {
+   "name": "フルアーマー・ストライカー・カスタム『KATANA』",
+   "year": 84,
+   "month": 9,
+   "msId": "katana_ms"
+  }
+ ],
+ "kanesada": [
+  {
+   "name": "ガンダム試作2号機シン・フェデラル仕様",
+   "year": 84,
+   "month": 9,
+   "msId": "gp02_shin"
+  }
+ ],
+ "richard_grayson": [
+  {
+   "name": "ドルメル",
+   "year": 84,
+   "month": 5,
+   "msId": "dolmel"
+  },
+  {
+   "name": "ドルメル・ドゥーエ",
+   "year": 84,
+   "month": 9,
+   "msId": "dolmel_due"
+  }
+ ],
+ "suchi_oconnell": [
+  {
+   "name": "ブルーディスティニー・Ω",
+   "year": 84,
+   "month": 6,
+   "msId": "blue_omega"
+  }
+ ],
+ "yakob": [
+  {
+   "name": "グフ飛行試験型",
+   "year": 79,
+   "month": 11,
+   "msId": "gouf_flight"
+  }
+ ],
+ "hang_wolif": [
+  {
+   "name": "FX-705 RX-78重装改実験型",
+   "year": 83,
+   "month": 9,
+   "msId": "fx705"
+  }
+ ],
+ "flanagan_boone": [
+  {
+   "name": "ザク・マリンタイプ",
+   "year": 79,
+   "month": 10,
+   "msId": "zaku_marine"
+  }
+ ],
+ "sakua_renou": [
+  {
+   "name": "ザク・マリンタイプ（奪取）",
+   "year": 79,
+   "month": 11,
+   "msId": "zaku_marine"
+  }
+ ],
+ "frederick_brown": [
+  {
+   "name": "ザクII（黄色い肩）",
+   "year": 79,
+   "month": 1,
+   "msId": "zaku2"
+  },
+  {
+   "name": "ドム",
+   "year": 79,
+   "month": 11,
+   "msId": "dom"
+  },
+  {
+   "name": "ゲルググ",
+   "year": 79,
+   "month": 12,
+   "msId": "gelgoog"
+  }
+ ],
+ "haunzman": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 1,
+   "msId": "zaku2"
+  },
+  {
+   "name": "ドム",
+   "year": 79,
+   "month": 11,
+   "msId": "dom"
+  }
+ ],
+ "alexandro_hemme": [
+  {
+   "name": "QCX-76Aヨルムンガンド",
+   "year": 79,
+   "month": 1,
+   "msId": "jormungand"
+  }
+ ],
+ "emma_reich": [
+  {
+   "name": "ゲム・カモフ",
+   "year": 79,
+   "month": 9,
+   "msId": "gem_kamouf"
+  }
+ ],
+ "jean_luc_duval": [
+  {
+   "name": "EMS-10ヅダ",
+   "year": 79,
+   "month": 10,
+   "msId": "zudah_603"
+  }
+ ],
+ "nils": [
+  {
+   "name": "MS-05BザクI",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku1"
+  }
+ ],
+ "angelina_chekhov": [
+  {
+   "name": "リック・ドム",
+   "year": 79,
+   "month": 12,
+   "msId": "rickdom_gq"
+  }
+ ],
+ "siphon_simon": [
+  {
+   "name": "MS-06E強行偵察型ザク",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku_recon"
+  }
+ ],
+ "zero_murasame": [
+  {
+   "name": "プロト・ゼロ専用機（型式は資料不足）",
+   "year": 79,
+   "month": 12,
+   "msId": "proto_zero_ms"
+  }
+ ],
+ "leila_raymond": [
+  {
+   "name": "NT-001（型式は資料不足）",
+   "year": 79,
+   "month": 12,
+   "msId": "nt001_ms"
+  }
+ ],
+ "tem_ray": [
+  {
+   "name": "ガンダム（フル装備）",
+   "year": 87,
+   "month": 8,
+   "msId": "gundam_full_tem",
+   "factions": [
+    "temray_army"
+   ],
+   "flag": "branchTemRayArmy"
+  }
+ ],
+ "emma_sheen": [
+  {
+   "name": "ガンダムMk-II",
+   "year": 87,
+   "month": 3,
+   "msId": "mk2"
+  }
+ ],
+ "kamuna": [
+  {
+   "name": "プロトタイプジャベリン（老カムナ）",
+   "year": 123,
+   "month": 4,
+   "msId": "prototype_javelin"
+  }
+ ],
+ "shun_tachibana": [
+  {
+   "name": "金色ベルガ・ギロス",
+   "year": 123,
+   "month": 3,
+   "msId": "berga_giros_gold"
+  }
+ ],
+ "nana_tachibana": [
+  {
+   "name": "F90IIロングレンジ",
+   "year": 123,
+   "month": 4,
+   "msId": "f90_2_longrange"
+  }
+ ],
+ "yugue_couro": [
+  {
+   "name": "ジーライン",
+   "year": 81,
+   "month": 5,
+   "msId": "g_line"
+  },
+  {
+   "name": "ガンダム7号機",
+   "year": 81,
+   "month": 9,
+   "msId": "gundam7"
+  }
+ ],
+ "sherry_allison": [
+  {
+   "name": "ジーライン",
+   "year": 81,
+   "month": 5,
+   "msId": "g_line"
+  }
+ ],
+ "erik_branke": [
+  {
+   "name": "高機動型ゲルググ",
+   "year": 81,
+   "month": 9,
+   "msId": "gelgoog_hm"
+  }
+ ],
+ "bork_clai": [
+  {
+   "name": "ガンキャノン",
+   "year": 79,
+   "month": 10,
+   "msId": "guncannon"
+  },
+  {
+   "name": "ピクシー",
+   "year": 79,
+   "month": 10,
+   "msId": "pixy_bork"
+  }
+ ],
+ "henry_boone": [
+  {
+   "name": "イフリート",
+   "year": 79,
+   "month": 10,
+   "msId": "efreet"
+  }
+ ],
+ "kart_raswell": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 11,
+   "msId": "zaku2"
+  }
+ ],
+ "robin_bradshaw": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 11,
+   "msId": "zaku2"
+  }
+ ],
+ "john_quest": [
+  {
+   "name": "破壊を免れたMS（機種特定は資料不足）",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku_desert"
+  }
+ ],
+ "danjidan": [
+  {
+   "name": "ザクIII",
+   "year": 90,
+   "month": 5,
+   "msId": "zaku3"
+  }
+ ],
+ "yuma_kazama": [
+  {
+   "name": "ノクチュルヌ",
+   "year": 90,
+   "month": 5,
+   "msId": "nocturne"
+  }
+ ],
+ "yuka_kazama": [
+  {
+   "name": "リック・ディアス",
+   "year": 90,
+   "month": 5,
+   "msId": "rick_dias"
+  }
+ ],
+ "christina_mackenzie": [
+  {
+   "name": "ガンダムNT-1（奪取対象）",
+   "year": 79,
+   "month": 12,
+   "msId": "alex"
+  }
+ ],
+ "hermes_protagonist": [
+  {
+   "name": "ΖΖガンダム量産型（Vol.3）",
+   "year": 88,
+   "month": 9,
+   "msId": "zz_mp"
+  }
+ ],
+ "jack_baird": [
+  {
+   "name": "RX-78GP00ブロッサム",
+   "year": 82,
+   "month": 6,
+   "msId": "gp00"
+  }
+ ],
+ "kain_lagnard": [
+  {
+   "name": "ジムスナイパーII",
+   "year": 82,
+   "month": 9,
+   "msId": "gm_sniper2"
+  }
+ ],
+ "wings_hauser": [
+  {
+   "name": "シルバー・ヘイズ",
+   "year": 83,
+   "month": 4,
+   "msId": "silver_haze"
+  }
+ ],
+ "rogi_rinitram": [
+  {
+   "name": "モビルアーマーウムガルナ",
+   "year": 83,
+   "month": 6,
+   "msId": "umgarna"
+  }
+ ],
+ "defra_car": [
+  {
+   "name": "ガンダム試作3号機デンドロビウム",
+   "year": 83,
+   "month": 10,
+   "msId": "gp03"
+  }
+ ],
+ "hiden": [
+  {
+   "name": "RB-79ボール",
+   "year": 80,
+   "month": 2,
+   "msId": "ball_evolve"
+  }
+ ],
+ "jonathan_marasai": [
+  {
+   "name": "マラサイ",
+   "year": 87,
+   "month": 5,
+   "msId": "marasai_ms"
+  }
+ ],
+ "ple_clone_evolve": [
+  {
+   "name": "キュベレイMk-II",
+   "year": 89,
+   "month": 6,
+   "msId": "qubeley_mk2"
+  }
+ ],
+ "sherry_page": [
+  {
+   "name": "マラサイ（両肩スパイク）",
+   "year": 87,
+   "month": 6,
+   "msId": "marasai_spike",
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "yon_delphoi": [
+  {
+   "name": "ガンダム［グリンブルスティ］",
+   "year": 89,
+   "month": 3,
+   "msId": "grimblesti",
+   "factions": [
+    "delphoi"
+   ]
+  }
+ ],
+ "rita_bernard": [
+  {
+   "name": "フェネクス",
+   "year": 95,
+   "month": 12,
+   "msId": "phenex",
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "serena_karn": [
+  {
+   "name": "ディマーテル AMX-114",
+   "year": 89,
+   "month": 9,
+   "msId": "dimeter",
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "karen_zeerover": [
+  {
+   "name": "ゼーロイバー1 レッド・レイン",
+   "year": 171,
+   "month": 9,
+   "msId": "zeerover1",
+   "factions": [
+    "zeerover"
+   ]
+  }
+ ],
+ "atari_zeerover": [
+  {
+   "name": "ゼーロイバー2 ブルー・ウインド",
+   "year": 171,
+   "month": 9,
+   "msId": "zeerover2",
+   "factions": [
+    "zeerover"
+   ]
+  }
+ ],
+ "momo_zeerover": [
+  {
+   "name": "ゼーロイバー3 シルバー・スノー",
+   "year": 171,
+   "month": 9,
+   "msId": "zeerover3",
+   "factions": [
+    "zeerover"
+   ]
+  }
+ ],
+ "daichi_okita": [
+  {
+   "name": "FFX-9ガンダム・カバード",
+   "year": 79,
+   "month": 11,
+   "msId": "covered_gundam",
+   "factions": [
+    "nemesis"
+   ]
+  }
+ ],
+ "ironheart_pilot": [
+  {
+   "name": "ガンダムMk-III",
+   "year": 87,
+   "month": 6,
+   "msId": "mk3_ironheart",
+   "factions": [
+    "titans",
+    "aeug"
+   ]
+  }
+ ],
+ "allet_almage": [
+  {
+   "name": "トリスタン",
+   "year": 96,
+   "month": 9,
+   "msId": "tristan_ms",
+   "factions": [
+    "mastema"
+   ]
+  }
+ ],
+ "gerrat_schmeiser": [
+  {
+   "name": "ザクI（音響センサー増設）",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku1_acoustic",
+   "factions": [
+    "fenrir"
+   ]
+  }
+ ],
+ "claude_ghoul": [
+  {
+   "name": "陸戦型ゲルググ",
+   "year": 79,
+   "month": 10,
+   "msId": "ground_gelgoog_ghoul",
+   "factions": [
+    "ghoul"
+   ]
+  }
+ ],
+ "messa_met": [
+  {
+   "name": "ゾーリン・ソール",
+   "year": 172,
+   "month": 3,
+   "msId": "zorin_sol",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  },
+  {
+   "name": "ブロン・テクスター（鹵獲）",
+   "year": 172,
+   "month": 9,
+   "msId": "bron_tekster",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "ur_urian": [
+  {
+   "name": "ブロン・テクスター",
+   "year": 172,
+   "month": 3,
+   "msId": "bron_tekster",
+   "factions": [
+    "maha"
+   ],
+   "flag": "branchGaia"
+  },
+  {
+   "name": "ギッズ・ギース",
+   "year": 172,
+   "month": 9,
+   "msId": "gids_geese",
+   "factions": [
+    "maha"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "joe_suren": [
+  {
+   "name": "ゾーリン・ソール（左腕なし）",
+   "year": 172,
+   "month": 9,
+   "msId": "zorin_sol",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "benoit_rojack": [
+  {
+   "name": "ガイヤス",
+   "year": 172,
+   "month": 9,
+   "msId": "gaias",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "janwen_fu": [
+  {
+   "name": "ギッズ・ギース",
+   "year": 172,
+   "month": 7,
+   "msId": "gids_geese",
+   "factions": [
+    "hongkong_maha"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "ree_seias": [
+  {
+   "name": "ドハディ",
+   "year": 172,
+   "month": 3,
+   "msId": "dohadi",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "saes_consun": [
+  {
+   "name": "ドハディ",
+   "year": 172,
+   "month": 3,
+   "msId": "dohadi",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "keran_mead": [
+  {
+   "name": "ドハディ",
+   "year": 172,
+   "month": 3,
+   "msId": "dohadi",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ],
+ "lezam_stack": [
+  {
+   "name": "マン・マシーン",
+   "year": 172,
+   "month": 3,
+   "msId": "man_machine",
+   "factions": [
+    "metatron"
+   ],
+   "flag": "branchGaia"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+import puppeteer from 'puppeteer';
+const [,, htmlPath] = process.argv;
+const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox','--use-gl=swiftshader'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 390, height: 844 });
+await page.goto('file://' + htmlPath, { waitUntil: 'networkidle0', timeout: 60000 });
+await new Promise(r=>setTimeout(r, 3000));
+await page.evaluate(() => {
+  const els = [...document.querySelectorAll('button, [role=button]')];
+  const c = els.find(e => /勢力モード/.test(e.innerText||''));
+  if (c) c.click();
+});
+await new Promise(r=>setTimeout(r, 1500));
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await new Promise(r=>setTimeout(r, 800));
+const btns = await page.evaluate(() => [...document.querySelectorAll('button, [role=button], select')].map(e => (e.innerText||e.value||'').replace(/\n/g,' / ').slice(0,60)).filter(Boolean));
+console.log('BUTTONS:', JSON.stringify(btns.slice(0,40), null, 1));
+const heads = await page.evaluate(() => document.body.innerText.slice(0, 4000));
+console.log('TEXT:', heads.replace(/\n+/g,'\n').slice(0,2500));
+await browser.close();

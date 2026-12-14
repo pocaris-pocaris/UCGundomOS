@@ -1,0 +1,335 @@
+[
+ {
+  "id": "minovsky",
+  "name": "ミノフスキー物理学",
+  "year": 65,
+  "cost": 0,
+  "prereq": "",
+  "field": "基礎",
+  "desc": "ミノフスキー粒子散布でレーダー・誘導兵器を無力化しMS戦を生んだ。"
+ },
+ {
+  "id": "beam",
+  "name": "ビーム兵器（メガ粒子砲小型化）",
+  "year": 79,
+  "cost": 300,
+  "prereq": "minovsky",
+  "field": "兵装",
+  "desc": "MS携帯ビームライフル。装甲を貫く火力革命。"
+ },
+ {
+  "id": "lunatitanium",
+  "name": "ルナ・チタニウム合金",
+  "year": 79,
+  "cost": 350,
+  "prereq": "minovsky",
+  "field": "素材",
+  "desc": "ガンダムの装甲材。ザクマシンガンを弾く。"
+ },
+ {
+  "id": "psycommu",
+  "name": "サイコミュ",
+  "year": 79,
+  "cost": 600,
+  "prereq": "minovsky",
+  "field": "NT",
+  "desc": "NTの感応波でビット／ファンネルを操る。フラナガン機関。"
+ },
+ {
+  "id": "magnet",
+  "name": "マグネットコーティング",
+  "year": 80,
+  "cost": 400,
+  "prereq": "lunatitanium",
+  "field": "機動",
+  "desc": "関節摩擦を消しアムロの反応に機体を追随させる。"
+ },
+ {
+  "id": "movableframe",
+  "name": "ムーバブルフレーム",
+  "year": 83,
+  "cost": 550,
+  "prereq": "beam",
+  "field": "構造",
+  "desc": "全天周モニター＋リニアシートと共に第2世代MSを定義。"
+ },
+ {
+  "id": "biosensor",
+  "name": "バイオセンサー",
+  "year": 87,
+  "cost": 700,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "簡易サイコミュ。パイロットの意志が機体性能を押し上げる。"
+ },
+ {
+  "id": "transform",
+  "name": "可変MS機構",
+  "year": 87,
+  "cost": 600,
+  "prereq": "movableframe",
+  "field": "構造",
+  "desc": "ウェイブライダー等の高速巡航形態。"
+ },
+ {
+  "id": "ifield",
+  "name": "Iフィールド",
+  "year": 79,
+  "cost": 650,
+  "prereq": "beam",
+  "field": "防御",
+  "desc": "ビームを偏向する力場。ビグ・ザム、デンドロビウム。"
+ },
+ {
+  "id": "psychoframe",
+  "name": "サイコフレーム",
+  "year": 93,
+  "cost": 1000,
+  "prereq": "biosensor",
+  "field": "NT",
+  "desc": "金属粒子にサイコミュチップを封入。アクシズを押し戻す奇跡の素材。"
+ },
+ {
+  "id": "ntd",
+  "name": "NT-Dシステム",
+  "year": 96,
+  "cost": 1100,
+  "prereq": "psychoframe",
+  "field": "NT",
+  "desc": "NTを狩るためのデストロイモード。ユニコーンの角が割れる。"
+ },
+ {
+  "id": "minovskycraft",
+  "name": "ミノフスキークラフト",
+  "year": 105,
+  "cost": 900,
+  "prereq": "movableframe",
+  "field": "機動",
+  "desc": "MS単独の大気圏内飛行。Ξとペーネロペーの空戦。"
+ },
+ {
+  "id": "biocomputer",
+  "name": "バイオコンピュータ",
+  "year": 123,
+  "cost": 1050,
+  "prereq": "biosensor",
+  "field": "情報",
+  "desc": "戦闘データを直接脳へ。F91のMEPE（残像）を生む。"
+ },
+ {
+  "id": "vsbr",
+  "name": "VSBR",
+  "year": 123,
+  "cost": 950,
+  "prereq": "beam",
+  "field": "兵装",
+  "desc": "可変速ビームライフル。Iフィールドも貫く。"
+ },
+ {
+  "id": "wingsoflight",
+  "name": "光の翼（ミノフスキードライブ）",
+  "year": 153,
+  "cost": 1400,
+  "prereq": "minovskycraft",
+  "field": "機動",
+  "desc": "V2の推進と兵装を兼ねる光の翼。"
+ },
+ {
+  "id": "angeltech",
+  "name": "エンジェル・ハイロゥ（サイキッカー）",
+  "year": 153,
+  "cost": 1500,
+  "prereq": "psychoframe",
+  "field": "NT",
+  "desc": "増幅した感応波で人類を胎内回帰させる洗脳要塞。"
+ },
+ {
+  "id": "ai",
+  "name": "AI／自動化・無人MS",
+  "year": 96,
+  "cost": 800,
+  "prereq": "movableframe",
+  "field": "情報",
+  "desc": "生産と補給の自動化。人口減少時代の戦争形態。"
+ },
+ {
+  "id": "exam",
+  "name": "EXAMシステム",
+  "year": 79,
+  "cost": 700,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "ブルーディスティニー：NT少女マリオンの精神を取り込んだ対NTシステム。暴走と解放が分岐点。"
+ },
+ {
+  "id": "tbdevice",
+  "name": "サンダーボルト・デバイス（リユースP）",
+  "year": 80,
+  "cost": 850,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "サンダーボルト（Another U.C.）：四肢を失った兵士をMSと一体化させる戦略資源。所有勢力の研究とNTが伸びる。"
+ },
+ {
+  "id": "alice",
+  "name": "学習型AI「ALICE」",
+  "year": 88,
+  "cost": 900,
+  "prereq": "movableframe",
+  "field": "情報",
+  "desc": "センチネル：SガンダムのAI。戦闘で学び、感情と自己意識に近いものを獲得していく。"
+ },
+ {
+  "id": "zeknova",
+  "name": "ゼクノヴァ研究",
+  "year": 85,
+  "cost": 1200,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "ジークアクス世界のみ。サイコミュ暴走が空間を消す現象の解明。"
+ },
+ {
+  "id": "nitro",
+  "name": "ナイトロ・システム",
+  "year": 94,
+  "cost": 900,
+  "prereq": "biosensor",
+  "field": "NT",
+  "desc": "U.C.0094／0096：一般兵士でもNT能力を扱えるが精神を侵す。デルタカイとフェネクス争奪の核。"
+ },
+ {
+  "id": "segen",
+  "name": "SEジェネレーター（パラレル）",
+  "year": 86,
+  "cost": 1000,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "タイラント・ソード（パラレル分離）：正史にない技術体系。ネオファリアのソード系機動兵器を駆動する。"
+ },
+ {
+  "id": "bishop",
+  "name": "ビショップ計画",
+  "year": 82,
+  "cost": 800,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "U.C. ENGAGE：フラナガン機関からアナハイムへ続くNT／クローン研究の裏側。ペッシェの人生を貫く。"
+ },
+ {
+  "id": "muramasa",
+  "name": "妖刀ムラサメ（集団催眠サイコミュ）",
+  "year": 84,
+  "cost": 1100,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "カタナ：闘争本能そのものを抑えて戦争を根絶するサイコミュ装置。シン・フェデラルの世界改変計画の核。"
+ },
+ {
+  "id": "autoprog",
+  "name": "MS自動プログラミング",
+  "year": 83,
+  "cost": 800,
+  "prereq": "movableframe",
+  "field": "情報",
+  "desc": "プログラム=マスター（骨子のみ）：UAI社が月で開発し放棄した自動操縦／自動プログラミングシステム。戦時中の最終命令を抱えたまま再起動する。"
+ },
+ {
+  "id": "unmanned",
+  "name": "アナハイム無人兵団計画（骨子）",
+  "year": 81,
+  "cost": 900,
+  "prereq": "movableframe",
+  "field": "情報",
+  "desc": "サイゴン0081（骨子のみ・未単行本化・未完）：アナハイムの無人兵団計画。全体像はネット資料不足のため骨格だけを登録する。"
+ },
+ {
+  "id": "mass_ops",
+  "name": "大量殺戮作戦ドクトリン（アライメント連動）",
+  "year": 79,
+  "cost": 900,
+  "prereq": "beam",
+  "field": "戦略",
+  "desc": "ギレンの野望 アクシズの脅威：コロニー落とし再実行・ソーラ・レイ／コロニーレーザー発射・核使用はCHAOS寄りでのみ実行可能。実行でさらにアライメントが低下し暴動・加入キャラ変化を招く。"
+ },
+ {
+  "id": "active_intel",
+  "name": "能動諜報（調査／潜入／破壊／裏取引）",
+  "year": 80,
+  "cost": 800,
+  "prereq": "minovsky",
+  "field": "情報",
+  "desc": "新ギレンの野望：諜報能力を貯めて敵軍調査・敵地潜入（敵性技術EXP）・破壊工作（敵拠点防衛低下）・裏取引（敵兵器・稀にプラン購入）を選択実行する。警戒レベル上昇で成功率が低下する。"
+ },
+ {
+  "id": "enigma_control",
+  "name": "エニグマ（小隊制御システム・骨格）",
+  "year": 88,
+  "cost": 850,
+  "prereq": "biosensor",
+  "field": "情報",
+  "desc": "MOBILE SUIT GUNDAM ΖΖ（ゲームブック）Vol.3：1人で随伴2機を制御し小隊運用するシステム『エニグマ』。各巻梗概のみで詳細は現物必要のため骨格だけを登録する。"
+ },
+ {
+  "id": "diana_system",
+  "name": "ダイアナシステム（有機コンピューター）",
+  "year": 88,
+  "cost": 880,
+  "prereq": "biosensor",
+  "field": "情報",
+  "desc": "ソロモンエクスプレス2（条件付・未単行本化）：S2ガンダムの準サイコミュ＋有機コンピューター『ダイアナシステム』。音声会話可能でパイロットに秘匿なし。以降ALICE開発に伴い廃止されたとされる。"
+ },
+ {
+  "id": "f_alice_awaken",
+  "name": "ALICE完全覚醒",
+  "year": 88,
+  "cost": 950,
+  "prereq": "alice",
+  "field": "情報",
+  "desc": "センチネル：A・Bパーツが揃わないと機能しない学習型AI。ゾディ・アック戦で完全覚醒し操作を拒否、コクピットを強制排除してリョウらを救出する。燃え尽き後は学習型コンピューターに戻る。"
+ },
+ {
+  "id": "f_medicine",
+  "name": "メディシン（ハイ・コカイン）",
+  "year": 92,
+  "cost": 800,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "ムーンガンダム：ベタナール微量摂取で住民を「天然の強化人間」化する。アルツトの民が密輸で財政を維持し光族に秘匿する。"
+ },
+ {
+  "id": "f_exam_limiter",
+  "name": "EXAMリミッター仕様",
+  "year": 79,
+  "cost": 750,
+  "prereq": "exam",
+  "field": "NT",
+  "desc": "ブルーディスティニー：EXAMはNT感知で自動起動し機動性を大幅上昇させるがパイロット限界無視の機動を強制、適性なしは負荷で絶命、NT精神波で暴走し敵味方無差別。ユウ機はアルフが5分リミッター（超過で完全停止）。"
+ },
+ {
+  "id": "f_uchoku_scroll",
+  "name": "宇宙直列（巻物）",
+  "year": 93,
+  "cost": 1100,
+  "prereq": "psycommu",
+  "field": "NT",
+  "desc": "Gの影忍：シャアが報酬としてリョウガに渡した巻物。史実既定値では真空へ投じて葬られ発動しない。発動可否は読者決断の分岐。"
+ },
+ {
+  "id": "f_grandpas",
+  "name": "グランパス（戦闘用強化）",
+  "year": 171,
+  "cost": 1000,
+  "prereq": "biocomputer",
+  "field": "NT",
+  "desc": "X-11／ゼーロイバー：イオ（セレッサ・レルヒュンテ）がLOVE&PIECEでグランパステスト、ゼーロイバーで戦闘用グランパスに関与する。"
+ },
+ {
+  "id": "f_witness_chain",
+  "name": "証拠・証人保全網",
+  "year": 88,
+  "cost": 600,
+  "prereq": "movableframe",
+  "field": "情報",
+  "desc": "AOZ法廷編：死亡偽装したカール、監視下の月のオードリー、地球潜伏のゾラ、入院中のマーフィーら証人確保と命令文書提出が全罪状無罪を決める。"
+ }
+]

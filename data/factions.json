@@ -1,0 +1,1560 @@
+[
+ {
+  "id": "fed",
+  "name": "地球連邦政府／連邦軍",
+  "short": "連邦",
+  "color": "#4da3ff",
+  "ideology": "地球中心主義・官僚統治",
+  "leader": "レビル将軍→連邦議会",
+  "desc": "地球圏最大の国家。物量と工業力は圧倒的だが腐敗と地球至上主義がコロニーの反発を招く。",
+  "base": {
+   "funds": 9000,
+   "resources": 7000,
+   "support": 62,
+   "order": 66,
+   "tech": 4,
+   "nt": 1,
+   "intel": 55,
+   "corruption": 48
+  }
+ },
+ {
+  "id": "zeon",
+  "name": "ジオン公国",
+  "short": "ジオン",
+  "color": "#e5484d",
+  "ideology": "スペースノイド独立・ザビ家独裁",
+  "leader": "ギレン・ザビ",
+  "desc": "サイド3を本拠にMSを実用化し一年戦争を起こした。技術と士気は高いが国力・人口で劣る。",
+  "base": {
+   "funds": 5200,
+   "resources": 4600,
+   "support": 74,
+   "order": 70,
+   "tech": 6,
+   "nt": 4,
+   "intel": 62,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "titans",
+  "name": "ティターンズ",
+  "short": "ティターンズ",
+  "color": "#7c5cff",
+  "ideology": "地球至上主義・反スペースノイド弾圧",
+  "leader": "ジャミトフ・ハイマン",
+  "desc": "デラーズ紛争後に結成された連邦軍精鋭部隊。30バンチ事件など弾圧で支持を失っていく。",
+  "base": {
+   "funds": 6000,
+   "resources": 5000,
+   "support": 45,
+   "order": 58,
+   "tech": 8,
+   "nt": 5,
+   "intel": 70,
+   "corruption": 55
+  }
+ },
+ {
+  "id": "aeug",
+  "name": "エゥーゴ",
+  "short": "エゥーゴ",
+  "color": "#2dd4bf",
+  "ideology": "反ティターンズ・スペースノイド自治",
+  "leader": "ブレックス・フォーラ",
+  "desc": "連邦軍内の反ティターンズ派とアナハイムが結成。少数精鋭とNTパイロットが強み。",
+  "base": {
+   "funds": 3400,
+   "resources": 3000,
+   "support": 68,
+   "order": 64,
+   "tech": 8,
+   "nt": 7,
+   "intel": 58,
+   "corruption": 18
+  }
+ },
+ {
+  "id": "axis",
+  "name": "アクシズ／ネオ・ジオン",
+  "short": "ネオ・ジオン",
+  "color": "#f0762b",
+  "ideology": "ジオン再興・ザビ家血統",
+  "leader": "ハマーン・カーン／シャア",
+  "desc": "小惑星アクシズに逃れたジオン残党。キュベレイ等のNT専用機とザビ家の血統を旗印にする。",
+  "base": {
+   "funds": 3800,
+   "resources": 4200,
+   "support": 66,
+   "order": 62,
+   "tech": 9,
+   "nt": 8,
+   "intel": 60,
+   "corruption": 26
+  }
+ },
+ {
+  "id": "delaz",
+  "name": "デラーズ・フリート",
+  "short": "デラーズ",
+  "color": "#c22e4a",
+  "ideology": "ジオン再興・星の屑作戦",
+  "leader": "エギーユ・デラーズ",
+  "desc": "一年戦争残党の艦隊。GP02強奪とコロニー落としで連邦の腐敗を暴こうとする。",
+  "base": {
+   "funds": 2200,
+   "resources": 2600,
+   "support": 58,
+   "order": 60,
+   "tech": 7,
+   "nt": 2,
+   "intel": 66,
+   "corruption": 15
+  }
+ },
+ {
+  "id": "sleeves",
+  "name": "袖付き（ネオ・ジオン残党）",
+  "short": "袖付き",
+  "color": "#d43d6e",
+  "ideology": "ジオンの亡霊・ラプラスの箱奪取",
+  "leader": "フル・フロンタル",
+  "desc": "シャアの再来を称するフロンタル率いる残党。ユニコーンガンダムとラプラスの箱を追う。",
+  "base": {
+   "funds": 3000,
+   "resources": 3400,
+   "support": 60,
+   "order": 63,
+   "tech": 11,
+   "nt": 9,
+   "intel": 72,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "mafty",
+  "name": "マフティー",
+  "short": "マフティー",
+  "color": "#a3c14a",
+  "ideology": "地球環境・連邦高官暗殺",
+  "leader": "マフティー・ナビーユ・エリン",
+  "desc": "地球を私物化する連邦高官へのテロで人類の地球離脱を促す組織。",
+  "base": {
+   "funds": 1800,
+   "resources": 1500,
+   "support": 52,
+   "order": 55,
+   "tech": 11,
+   "nt": 6,
+   "intel": 78,
+   "corruption": 10
+  }
+ },
+ {
+  "id": "crossbone",
+  "name": "クロスボーン・バンガード",
+  "short": "バンガード",
+  "color": "#b8b0a0",
+  "ideology": "コスモ貴族主義",
+  "leader": "マイッツァー・ロナ",
+  "desc": "フロンティア・サイドを制圧しコスモ・バビロニア建国を宣言した貴族主義勢力。",
+  "base": {
+   "funds": 4200,
+   "resources": 3800,
+   "support": 57,
+   "order": 65,
+   "tech": 13,
+   "nt": 7,
+   "intel": 60,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "zanscare",
+  "name": "ザンスカール帝国",
+  "short": "ザンスカール",
+  "color": "#8e44ad",
+  "ideology": "マリア主義・母系社会",
+  "leader": "フォンセ・カガチ",
+  "desc": "サイド2に建国された帝国。エンジェル・ハイロゥのサイキッカーで地球圏を洗脳支配しようとする。",
+  "base": {
+   "funds": 5600,
+   "resources": 5200,
+   "support": 64,
+   "order": 68,
+   "tech": 15,
+   "nt": 10,
+   "intel": 64,
+   "corruption": 38
+  }
+ },
+ {
+  "id": "league",
+  "name": "リガ・ミリティア",
+  "short": "リガ",
+  "color": "#3fa7d6",
+  "ideology": "反ザンスカール民兵連合",
+  "leader": "ジン・ジャハナム",
+  "desc": "ザンスカールに抵抗する民兵組織。Vガンダムを運用し地球・宇宙でゲリラ戦を展開。",
+  "base": {
+   "funds": 2000,
+   "resources": 1900,
+   "support": 71,
+   "order": 59,
+   "tech": 15,
+   "nt": 8,
+   "intel": 57,
+   "corruption": 12
+  }
+ },
+ {
+  "id": "anaheim",
+  "name": "アナハイム・エレクトロニクス",
+  "short": "アナハイム",
+  "color": "#c9a227",
+  "ideology": "軍産複合体・両陣営へMS供給",
+  "leader": "メラニー・ヒュー・カーバイン",
+  "desc": "月面の巨大企業。連邦にもジオン残党にもMSを売り、戦争そのものを事業にする。",
+  "base": {
+   "funds": 8000,
+   "resources": 6000,
+   "support": 55,
+   "order": 72,
+   "tech": 12,
+   "nt": 8,
+   "intel": 80,
+   "corruption": 60
+  }
+ },
+ {
+  "id": "clan",
+  "name": "ポメラニアンズ／クラン連合（ジークアクス世界）",
+  "short": "クラン",
+  "color": "#ff5da2",
+  "ideology": "クランバトル・非合法MS競技／自由",
+  "leader": "アンキー（ポメラニアンズ）",
+  "desc": "ジオン勝利後の世界で非合法MS戦「クランバトル」に興じるクラン。マチュ・ニャアン・シュウジを擁するポメラニアンズが中心で、ジオン・連邦残党と三つ巴になる。",
+  "base": {
+   "funds": 1600,
+   "resources": 1400,
+   "support": 66,
+   "order": 44,
+   "tech": 8,
+   "nt": 6,
+   "intel": 52,
+   "corruption": 40
+  }
+ },
+ {
+  "id": "olds",
+  "name": "火星独立ジオン軍（オールズモビル）",
+  "short": "オールズモビル",
+  "color": "#c96a2e",
+  "ideology": "火星独立・最後のジオン残党",
+  "leader": "オールズモビル司令部",
+  "desc": "F90の時代、火星に残った最後のジオン残党。F90 2号機を奪取し、連邦第13実験船団と火星で激突する。",
+  "base": {
+   "funds": 2400,
+   "resources": 2800,
+   "support": 58,
+   "order": 60,
+   "tech": 12,
+   "nt": 4,
+   "intel": 64,
+   "corruption": 22
+  }
+ },
+ {
+  "id": "jupiter",
+  "name": "木星帝国→木星共和国（蛇の足／サーカス）",
+  "short": "木星",
+  "color": "#d9a441",
+  "ideology": "木星圏独立・資源独占／共和政への移行",
+  "leader": "ドゥガチ家→エウロペ・ドゥガチ",
+  "desc": "クロスボーン系譜の宿敵。神の雷計画とエンジェル・コール争奪の当事者で、鋼鉄の7人後は共和政へ移るがタカ派サーカス／オリンポスの下僕が残る。",
+  "base": {
+   "funds": 4600,
+   "resources": 5200,
+   "support": 52,
+   "order": 66,
+   "tech": 14,
+   "nt": 8,
+   "intel": 76,
+   "corruption": 42
+  }
+ },
+ {
+  "id": "newdesides",
+  "name": "ニューディサイズ",
+  "short": "ニューディサイズ",
+  "color": "#9db2c8",
+  "ideology": "地球至上主義・連邦軍教導団の反乱",
+  "leader": "ブレイブ・コッド",
+  "desc": "センチネル：UC0088、小惑星ペズンを占拠して反旗を翻した連邦軍将校団。エゥーゴ／ティターンズ／アクシズに次ぐ第三勢力として月面都市と結ぶ。",
+  "base": {
+   "funds": 2800,
+   "resources": 2600,
+   "support": 48,
+   "order": 64,
+   "tech": 10,
+   "nt": 3,
+   "intel": 68,
+   "corruption": 28
+  }
+ },
+ {
+  "id": "nanyang",
+  "name": "南洋同盟（Another U.C.）",
+  "short": "南洋同盟",
+  "color": "#3fae8a",
+  "ideology": "南洋の独立・リユース・サイコ・デバイス",
+  "leader": "レヴァン・フウ",
+  "desc": "サンダーボルト（Another U.C.）の勢力。サンダーボルト・デバイスを戦略資源として連邦・ジオンと渡り合い、宇宙進出とソーラ・レイ奪取を狙う。",
+  "base": {
+   "funds": 2200,
+   "resources": 2400,
+   "support": 70,
+   "order": 58,
+   "tech": 9,
+   "nt": 9,
+   "intel": 74,
+   "corruption": 18
+  }
+ },
+ {
+  "id": "muteki",
+  "name": "無敵運送（DUST）",
+  "short": "無敵運送",
+  "color": "#b0563a",
+  "ideology": "宇宙戦国時代の武装輸送団・難民脱出",
+  "leader": "アッシュ・キング",
+  "desc": "DUST：連邦が実効支配を失った宇宙戦国時代の武装輸送団。コロニーそのものを地球へ降下させるDUST計画を進める。",
+  "base": {
+   "funds": 1900,
+   "resources": 2100,
+   "support": 68,
+   "order": 50,
+   "tech": 10,
+   "nt": 5,
+   "intel": 60,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "moonclan",
+  "name": "光族（ムーン・ムーン）",
+  "short": "光族",
+  "color": "#c8b8e8",
+  "ideology": "機械文明の拒絶・月の民",
+  "leader": "サラサ・ムーン",
+  "desc": "ムーンガンダム：機械文明を拒む忘れられたコロニー「ムーン・ムーン」の民。ミネバとサイコプレートを巡る6派閥争奪の中心。",
+  "base": {
+   "funds": 1200,
+   "resources": 1300,
+   "support": 74,
+   "order": 66,
+   "tech": 6,
+   "nt": 10,
+   "intel": 48,
+   "corruption": 8
+  }
+ },
+ {
+  "id": "ex",
+  "name": "エクス（最後のコロニー）",
+  "short": "エクス",
+  "color": "#7a8a99",
+  "ideology": "武器狩りで隔離された人々の子孫・遺産奪取",
+  "leader": "エクス評議会",
+  "desc": "リング・オブ・ガンダム：ガイア・センチュリー300年代、最後のコロニー。アンハウム（国連戦争博物館）のリング・コロニーとアムロの遺産を巡り、再興した地球連邦軍と対峙する。",
+  "base": {
+   "funds": 2600,
+   "resources": 2400,
+   "support": 56,
+   "order": 62,
+   "tech": 16,
+   "nt": 6,
+   "intel": 82,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "walkure",
+  "name": "ワルキューレ（反ザビ派）",
+  "short": "ワルキューレ",
+  "color": "#b04a8a",
+  "ideology": "ギレン暗殺・ザビ家打倒クーデター",
+  "leader": "セシリア・アイリーン",
+  "desc": "ギレン暗殺計画：ジオン内部の反ザビ派。暗殺成功でザビ家打倒の枝が開く。",
+  "base": {
+   "funds": 1800,
+   "resources": 1600,
+   "support": 48,
+   "order": 55,
+   "tech": 7,
+   "nt": 4,
+   "intel": 88,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "slave",
+  "name": "スレイヴ・レイス",
+  "short": "スレイヴ・レイス",
+  "color": "#5a6b7a",
+  "ideology": "連邦軍懲罰部隊・EXAM系技術の影",
+  "leader": "フレッド・レーバー",
+  "desc": "ミッシングリンク：連邦軍の懲罰部隊。マルコシアス隊とペイルライダーを巡り暗闘する。",
+  "base": {
+   "funds": 1500,
+   "resources": 1700,
+   "support": 42,
+   "order": 58,
+   "tech": 8,
+   "nt": 6,
+   "intel": 74,
+   "corruption": 35
+  }
+ },
+ {
+  "id": "aggressor",
+  "name": "アグレッサー部隊（第23独立艦隊）",
+  "short": "アグレッサー",
+  "color": "#8a5a3a",
+  "ideology": "ジオン亡命兵による連邦独立部隊",
+  "leader": "チェイス・スカルガード",
+  "desc": "アグレッサー：亡命したジオン兵で編成された部隊。レッドライダーを駆る。",
+  "base": {
+   "funds": 1400,
+   "resources": 1500,
+   "support": 50,
+   "order": 60,
+   "tech": 7,
+   "nt": 3,
+   "intel": 68,
+   "corruption": 18
+  }
+ },
+ {
+  "id": "fss",
+  "name": "FSS（キマイラ隊）",
+  "short": "キマイラ隊",
+  "color": "#c23a3a",
+  "ideology": "ジオン残党の精鋭・逆襲のシャア前史",
+  "leader": "キマイラ隊司令",
+  "desc": "ジョニー・ライデンの帰還：キマイラ隊を核とする残党勢力。0090年代の暗闘を担う。",
+  "base": {
+   "funds": 2000,
+   "resources": 1900,
+   "support": 54,
+   "order": 62,
+   "tech": 9,
+   "nt": 4,
+   "intel": 80,
+   "corruption": 25
+  }
+ },
+ {
+  "id": "remnant",
+  "name": "レムナント（地上残留ネオ・ジオン残党）",
+  "short": "レムナント",
+  "color": "#7a4a6b",
+  "ideology": "地上に残留したネオ・ジオン残党の再興",
+  "leader": "「レムナント・ワン」隊長",
+  "desc": "ジオンの再興3部作：5thルナ奪還を狙う地上残留残党。",
+  "base": {
+   "funds": 1600,
+   "resources": 1800,
+   "support": 52,
+   "order": 57,
+   "tech": 9,
+   "nt": 5,
+   "intel": 72,
+   "corruption": 28
+  }
+ },
+ {
+  "id": "zeerover",
+  "name": "ゼーロイバー海賊",
+  "short": "ゼーロイバー",
+  "color": "#4a7a8a",
+  "ideology": "宇宙戦国時代の海賊勢力",
+  "leader": "司令（老人技師）",
+  "desc": "クロスボーン ゼーロイバー：藁の家（オリンポスの下僕残存基地）から逃亡した司令と老人技師（艦内118名／全体約500名）＋三姉妹が、俳優スリップ・ジョーダンをモローと誤認して結成した海賊。組織的繋がりはない。連載中3巻15話。",
+  "base": {
+   "funds": 1700,
+   "resources": 2000,
+   "support": 46,
+   "order": 50,
+   "tech": 12,
+   "nt": 4,
+   "intel": 70,
+   "corruption": 40
+  }
+ },
+ {
+  "id": "maha",
+  "name": "マハ",
+  "short": "マハ",
+  "color": "#6b8a4a",
+  "ideology": "地球連邦政府警察機構特捜第十三課・俗称「人狩り局」（逆移民・ガイア・エンペラー）",
+  "leader": "ビジャン・ダーゴル",
+  "desc": "ガイア・ギア（UC0203頃、全5巻）：マハは連邦秘密警察。秘密教義は大衆管理・特定人種排除・白人社会建設。ダーゴルはヨーロッパへの逆移民とガイア・エンペラー（ガイア帝国とも表記）建国を画策し、ヌーボ・パリで選別と強制労働を進めた。最終決戦で旗艦マハ・ゲイジスは撃沈されるが、ダーゴル本人の生死と組織全体の決着は未確認。",
+  "base": {
+   "funds": 2200,
+   "resources": 2100,
+   "support": 55,
+   "order": 60,
+   "tech": 18,
+   "nt": 8,
+   "intel": 76,
+   "corruption": 22
+  }
+ },
+ {
+  "id": "zee",
+  "name": "ズィー・ジオン・オーガニゼーション",
+  "short": "ズィー",
+  "color": "#3a4a6b",
+  "ideology": "最遠未来の独立組織（ネオ・ジオンと無関係と明言）",
+  "leader": "ズィー評議会",
+  "desc": "ガイア・ギア（UC0203頃）：ズィーはネオ・ジオンと無関係と作中で明言される。第2巻末に終息と「メタトロン」への改名が宣言され、旗艦は「三十一の二乗」から「マザー・メタトロン」へ。結末ではメタトロンは連邦吸収で解体される。",
+  "base": {
+   "funds": 3000,
+   "resources": 2800,
+   "support": 58,
+   "order": 66,
+   "tech": 19,
+   "nt": 6,
+   "intel": 82,
+   "corruption": 38
+  }
+ },
+ {
+  "id": "fenrir",
+  "name": "闇夜のフェンリル隊",
+  "short": "フェンリル隊",
+  "color": "#5a7a8a",
+  "ideology": "ジオン特殊部隊・地上転戦",
+  "leader": "ゲラート・シュマイザー",
+  "desc": "ジオニックフロント：キシリア指揮下とみられるジオン特殊部隊。降下作戦からアフリカ残存戦まで地上を転戦する。",
+  "base": {
+   "funds": 1300,
+   "resources": 1500,
+   "support": 52,
+   "order": 66,
+   "tech": 6,
+   "nt": 2,
+   "intel": 74,
+   "corruption": 16
+  }
+ },
+ {
+  "id": "noisy",
+  "name": "ノイジー・フェアリー隊",
+  "short": "ノイジー・フェアリー",
+  "color": "#c86a9a",
+  "ideology": "キシリア直属秘匿部隊",
+  "leader": "キリー・ギャレット",
+  "desc": "Code Fairy：北米ティルナノーグ拠点の秘匿部隊。アルマ・ミア・ヘレナの3機がウィッチハント／ブラックドッグ隊と戦う。",
+  "base": {
+   "funds": 1200,
+   "resources": 1300,
+   "support": 50,
+   "order": 62,
+   "tech": 7,
+   "nt": 6,
+   "intel": 78,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "nouvel",
+  "name": "ヌーベル・ジオン（クロスオーバーUCE）",
+  "short": "ヌーベル・ジオン",
+  "color": "#d43d5a",
+  "ideology": "シャア・ハマーン同盟（IF）",
+  "leader": "シャア・アズナブル（総帥）",
+  "desc": "U.C. ENGAGE クロスオーバーUCE（明確なIF）：シャアとハマーンが同盟し、シロッコらも合流した架空戦記の国家。正史列には混ぜない。",
+  "base": {
+   "funds": 5200,
+   "resources": 4800,
+   "support": 68,
+   "order": 64,
+   "tech": 10,
+   "nt": 10,
+   "intel": 80,
+   "corruption": 26
+  }
+ },
+ {
+  "id": "colored",
+  "name": "カラード",
+  "short": "カラード",
+  "color": "#a86a3a",
+  "ideology": "反連邦テロ組織（穏健派／主戦派）",
+  "leader": "エルデスコ・バイエ（穏健派）",
+  "desc": "ダブルフェイク：UC0090、スペースノイドの反連邦感情から生まれた組織。カラード事件は公式年表記載で概ね正史扱いとされる。",
+  "base": {
+   "funds": 1400,
+   "resources": 1300,
+   "support": 48,
+   "order": 50,
+   "tech": 8,
+   "nt": 3,
+   "intel": 72,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "neofalia",
+  "name": "ネオファリア（AE第13開発局）",
+  "short": "ネオファリア",
+  "color": "#6a8ac8",
+  "ideology": "SE計画（パラレル）",
+  "leader": "ネイナ・ラフィット・ファルム",
+  "desc": "タイラント・ソード：明確なパラレル世界のAE開発局。SEジェネレーターとネクスト・ワンの技術体系は正史に存在しないため分離して扱う。",
+  "base": {
+   "funds": 2600,
+   "resources": 2200,
+   "support": 46,
+   "order": 64,
+   "tech": 11,
+   "nt": 8,
+   "intel": 84,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "kagenin",
+  "name": "牙一族／MS忍者（Gの影忍）",
+  "short": "影忍",
+  "color": "#4a6b5a",
+  "ideology": "影のニュータイプ・忍者勢力（IF枠）",
+  "leader": "リョウガ",
+  "desc": "Gの影忍：MSパイロットの多くが忍者である外伝勢力。正史の影で暗躍していた前提そのものがIFのため分岐枠で扱う。",
+  "base": {
+   "funds": 1100,
+   "resources": 1200,
+   "support": 44,
+   "order": 70,
+   "tech": 9,
+   "nt": 9,
+   "intel": 92,
+   "corruption": 12
+  }
+ },
+ {
+  "id": "dansinein",
+  "name": "ダンシネイン（民間軍事企業）",
+  "short": "ダンシネイン",
+  "color": "#8a7a4a",
+  "ideology": "ブッホ傘下PMC・死神三銃士",
+  "leader": "ディヤウス",
+  "desc": "F90クラスター（連載中・暫定）：ブッホ・コンツェルン傘下の民間軍事企業。指揮系統・資金関係の全容はネット資料不足。",
+  "base": {
+   "funds": 2000,
+   "resources": 1800,
+   "support": 45,
+   "order": 58,
+   "tech": 13,
+   "nt": 4,
+   "intel": 76,
+   "corruption": 42
+  }
+ },
+ {
+  "id": "solarfed",
+  "name": "太陽系連邦（MAD WANG 1160）",
+  "short": "太陽系連邦",
+  "color": "#7a9ac8",
+  "ideology": "遠未来・銀河文明（骨子のみ）",
+  "leader": "太陽系連邦政府",
+  "desc": "強化人間物語 MAD WANG 1160：1160年の銀河文明。骨子のみ組み込み、遠未来別枠。年代表記自体に不整合がある。",
+  "base": {
+   "funds": 6000,
+   "resources": 5600,
+   "support": 58,
+   "order": 66,
+   "tech": 20,
+   "nt": 10,
+   "intel": 80,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "outerfed",
+  "name": "外宇宙連邦（MAD WANG 1160）",
+  "short": "外宇宙連邦",
+  "color": "#9a6ac8",
+  "ideology": "遠未来・外宇宙勢力（骨子のみ）",
+  "leader": "外宇宙連邦政府",
+  "desc": "強化人間物語 MAD WANG 1160：太陽系連邦と銀河を二分する勢力。コールドスリープのシヴァたちを回収する。骨子のみ。",
+  "base": {
+   "funds": 5800,
+   "resources": 5400,
+   "support": 56,
+   "order": 64,
+   "tech": 20,
+   "nt": 10,
+   "intel": 82,
+   "corruption": 32
+  }
+ },
+ {
+  "id": "ralph_team",
+  "name": "ラルフ隊（赤い三巨星）",
+  "short": "赤い三巨星",
+  "color": "#d43d3d",
+  "ideology": "連邦第17機械化混成部隊・南米敗走戦",
+  "leader": "ラルフ・ザブカ中尉",
+  "desc": "赤い三巨星：ジャブロー攻略戦失敗後の南米で、ジオン兵に『連邦の赤』と噂される赤塗りMS部隊。アジ・ダハーカの詳細はネット資料不足。",
+  "base": {
+   "funds": 1200,
+   "resources": 1400,
+   "support": 54,
+   "order": 64,
+   "tech": 6,
+   "nt": 2,
+   "intel": 60,
+   "corruption": 14
+  }
+ },
+ {
+  "id": "hunter",
+  "name": "狩人部隊（黒衣の狩人）",
+  "short": "狩人部隊",
+  "color": "#2a2f3a",
+  "ideology": "ジオン軌道上ジム狩り部隊",
+  "leader": "ウォルフガング少佐",
+  "desc": "黒衣の狩人：地球衛星軌道上でジムを狩るジオン部隊。爆弾満載の鹵獲チベ級によるグラナダ壊滅作戦と激突する。",
+  "base": {
+   "funds": 1100,
+   "resources": 1300,
+   "support": 52,
+   "order": 66,
+   "tech": 6,
+   "nt": 2,
+   "intel": 72,
+   "corruption": 12
+  }
+ },
+ {
+  "id": "hecate",
+  "name": "ティターンズ特務部隊ヘカーテ",
+  "short": "ヘカーテ",
+  "color": "#5a4a8a",
+  "ideology": "ティターンズ特務・新型MS極秘試験",
+  "leader": "リュコス・フレイバーグ中佐",
+  "desc": "ウェアヴォルフ（UC0087グリプス戦役）：暗礁宙域ゼブラゾーンで新型MSウェアヴォルフの極秘試験中に漂流し、艦内密室殺人に見舞われる。ペイルライダーD IIでミッシングリンクと接続。",
+  "base": {
+   "funds": 1500,
+   "resources": 1400,
+   "support": 46,
+   "order": 60,
+   "tech": 9,
+   "nt": 4,
+   "intel": 82,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "bgst",
+  "name": "BGST（対破壊工作特殊任務旅団）",
+  "short": "BGST",
+  "color": "#4a6b8a",
+  "ideology": "連邦軍特殊任務旅団・建て直し",
+  "leader": "イットウ・ツルギ中佐",
+  "desc": "カタナ（UC0084）：デラーズ紛争後に縮小する連邦軍の中で、謎の組織シン・フェデラルを追う特殊任務旅団。",
+  "base": {
+   "funds": 1700,
+   "resources": 1500,
+   "support": 52,
+   "order": 66,
+   "tech": 8,
+   "nt": 5,
+   "intel": 84,
+   "corruption": 16
+  }
+ },
+ {
+  "id": "shin_federal",
+  "name": "シン・フェデラル",
+  "short": "シン・フェデラル",
+  "color": "#8a3a6b",
+  "ideology": "連邦軍内軍閥・妖刀ムラサメによる戦争根絶",
+  "leader": "カネサダ・ツルギ",
+  "desc": "カタナ（UC0084）：サイコミュ装置『妖刀ムラサメ』で集団催眠をかけ闘争本能そのものを抑え、戦争を根絶しようとする連邦軍内政治結社。成功すれば世界改変級の分岐。",
+  "base": {
+   "funds": 2400,
+   "resources": 2100,
+   "support": 48,
+   "order": 62,
+   "tech": 10,
+   "nt": 9,
+   "intel": 88,
+   "corruption": 36
+  }
+ },
+ {
+  "id": "uai",
+  "name": "UAI社",
+  "short": "UAI社",
+  "color": "#6b7a4a",
+  "ideology": "民間企業・MS自動プログラミング開発元",
+  "leader": "M・オカベ（技術主任）",
+  "desc": "プログラム=マスター（UC0083・骨子のみ）：一年戦争中に月でMS自動操縦／自動プログラミングシステムを開発し放棄した企業。組織構造の詳細はネット資料不足。",
+  "base": {
+   "funds": 1800,
+   "resources": 1600,
+   "support": 50,
+   "order": 64,
+   "tech": 9,
+   "nt": 3,
+   "intel": 76,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "naga",
+  "name": "ナーガIII隊／マッド・アングラー隊",
+  "short": "マッド・アングラー隊",
+  "color": "#3a6b7a",
+  "ideology": "ジオン地球攻撃軍・潜水艦隊",
+  "leader": "フラナガン・ブーン大尉",
+  "desc": "フラナガン・ブーン戦記（連載中）：ガルマ麾下の潜水艦隊。ガンダムへの復讐と捕虜サクア・レノウの反乱が軸。結末は連載中のため保留。",
+  "base": {
+   "funds": 1300,
+   "resources": 1600,
+   "support": 54,
+   "order": 62,
+   "tech": 6,
+   "nt": 2,
+   "intel": 64,
+   "corruption": 18
+  }
+ },
+ {
+  "id": "test603",
+  "name": "第603技術試験隊",
+  "short": "第603試験隊",
+  "color": "#7a6a3a",
+  "ideology": "ジオン試作兵器の実戦評価",
+  "leader": "マルティン・プロホノウ（ヨーツンヘイム艦長）",
+  "desc": "MS IGLOO 603：試作兵器を実戦で運用・評価する部隊。戦果を挙げても正式採用されず消えていく兵器と担い手の記録。『採用したら』がIF分岐になる。",
+  "base": {
+   "funds": 1400,
+   "resources": 1800,
+   "support": 50,
+   "order": 64,
+   "tech": 8,
+   "nt": 2,
+   "intel": 70,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "academy",
+  "name": "ジオン公国幼年学校",
+  "short": "幼年学校",
+  "color": "#8a5a4a",
+  "ideology": "サイド3全寮制・次世代士官育成",
+  "leader": "レオニード・ラトキン（担任教官）",
+  "desc": "ジオン公国幼年学校：開戦直後に入学した少年たちの学園もの。前半のみ組み込み（単行本は既刊2巻で止まり、後半・結末・搭乗機はネット資料不足）。内政・人材イベントの受け皿。",
+  "base": {
+   "funds": 900,
+   "resources": 800,
+   "support": 62,
+   "order": 74,
+   "tech": 5,
+   "nt": 3,
+   "intel": 52,
+   "corruption": 10
+  }
+ },
+ {
+  "id": "luo",
+  "name": "ルオ商会",
+  "short": "ルオ商会",
+  "color": "#a88a3a",
+  "ideology": "月面商会・情報とサイコフレームの影",
+  "leader": "ステファニー・ルオ",
+  "desc": "ピューリッツァー（UC0094-95）：アムロ伝記の取材がサイコフレームを巡る動きへ広がる中で浮かぶ商会。軍事勢力ではなく情報・記憶を巡る構図の当事者。",
+  "base": {
+   "funds": 3200,
+   "resources": 2600,
+   "support": 56,
+   "order": 66,
+   "tech": 11,
+   "nt": 5,
+   "intel": 90,
+   "corruption": 44
+  }
+ },
+ {
+  "id": "seito_zeon",
+  "name": "正統ジオン（キシリア）",
+  "short": "正統ジオン",
+  "color": "#b04a8a",
+  "ideology": "ギレンのやり方を否定するキシリア政権（IF）",
+  "leader": "キシリア・ザビ",
+  "desc": "ギレンの野望：UC0079年10月、キシリアがギレンに反旗を翻しグラナダ＋東南アジアの賛同を得て宣戦するIF勢力。配下にNTが多く、エルランが寝返って所属する。",
+  "base": {
+   "funds": 2200,
+   "resources": 2000,
+   "support": 54,
+   "order": 64,
+   "tech": 8,
+   "nt": 8,
+   "intel": 88,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "shinsei_zeon",
+  "name": "新生ジオン（ガルマ＋ドズル）",
+  "short": "新生ジオン",
+  "color": "#4a8ab0",
+  "ideology": "戦争責任を取るザビ家末弟の蜂起（IF）",
+  "leader": "ガルマ・ザビ",
+  "desc": "ギレンの野望：UC0079年10月、ガルマが戦争責任を取るため蜂起しドズルが呼応するIF勢力。北米＋ソロモンを拠点に連邦とキャスバル・ネオ・ジオンの双方と対峙する。ビグ・ザム（ザビ家仕様）を開発できる。",
+  "base": {
+   "funds": 2000,
+   "resources": 2100,
+   "support": 60,
+   "order": 68,
+   "tech": 7,
+   "nt": 4,
+   "intel": 68,
+   "corruption": 18
+  }
+ },
+ {
+  "id": "casval_neo",
+  "name": "キャスバル・ネオ・ジオン",
+  "short": "キャスバル・ネオ・ジオン",
+  "color": "#d43d3d",
+  "ideology": "ダイクン遺児を名乗る早期シャア政権・NT理想（IF）",
+  "leader": "キャスバル・レム・ダイクン（シャア）",
+  "desc": "ギレンの野望：シャアが一年戦争中にダイクン遺児を名乗りザビ家に反旗を翻す早期ネオ・ジオン。NT理想の実現が目的で、連邦NT部隊の受け入れやキャスバル専用ガンダム開発が可能。",
+  "base": {
+   "funds": 2100,
+   "resources": 1900,
+   "support": 58,
+   "order": 62,
+   "tech": 9,
+   "nt": 10,
+   "intel": 82,
+   "corruption": 22
+  }
+ },
+ {
+  "id": "scirocco_titans",
+  "name": "シロッコ版ティターンズ",
+  "short": "シロッコ版ティターンズ",
+  "color": "#6b4a8a",
+  "ideology": "ジャミトフ暗殺後の実権掌握（IF）",
+  "leader": "パプテマス・シロッコ",
+  "desc": "ギレンの野望 ジオンの系譜／アクシズの脅威：UC0088年1月25日、シロッコがジャミトフを暗殺しティターンズの実権を掌握するIF勢力。",
+  "base": {
+   "funds": 2400,
+   "resources": 2100,
+   "support": 46,
+   "order": 64,
+   "tech": 11,
+   "nt": 9,
+   "intel": 86,
+   "corruption": 38
+  }
+ },
+ {
+  "id": "glemy_axis",
+  "name": "グレミー派アクシズ",
+  "short": "グレミー派",
+  "color": "#8a6b3a",
+  "ideology": "ハマーンへの反旗・ザビ家の血（IF）",
+  "leader": "グレミー・トト",
+  "desc": "ギレンの野望 アクシズの脅威：UC0088年、グレミーがハマーンへ反旗を翻し、ハマーン派／グレミー派／エゥーゴの三つ巴になるIF勢力。Law維持で反乱回避・共存EDも存在する。",
+  "base": {
+   "funds": 1900,
+   "resources": 1800,
+   "support": 50,
+   "order": 60,
+   "tech": 10,
+   "nt": 8,
+   "intel": 74,
+   "corruption": 32
+  }
+ },
+ {
+  "id": "temray_army",
+  "name": "テム・レイ軍",
+  "short": "テム・レイ軍",
+  "color": "#4a7a6b",
+  "ideology": "技術者連合による戦争終結（IF）",
+  "leader": "テム・レイ",
+  "desc": "ギレンの野望 アクシズの脅威V：酸素欠乏症から回復したテム・レイが戦争責任を自覚し、時代・勢力を越えた技術者たちで戦争を終わらせるため挙兵する完全オリジナル勢力。本拠グラナダ、敵はティターンズとアクシズ。",
+  "base": {
+   "funds": 2300,
+   "resources": 2000,
+   "support": 56,
+   "order": 66,
+   "tech": 12,
+   "nt": 6,
+   "intel": 80,
+   "corruption": 14
+  }
+ },
+ {
+  "id": "phantom_sweep",
+  "name": "ファントムスイープ隊",
+  "short": "ファントムスイープ隊",
+  "color": "#5a7a9a",
+  "ideology": "連邦・ジオン残党掃討の遊撃特務部隊",
+  "leader": "ユーグ・クーロ大尉",
+  "desc": "戦記 BATTLE FIELD RECORD U.C.0081：軍縮で局所的戦力不足に陥った連邦が結成した残党掃討部隊。UC0081空白期の主力で、0083への橋渡しになる。",
+  "base": {
+   "funds": 1500,
+   "resources": 1400,
+   "support": 56,
+   "order": 68,
+   "tech": 8,
+   "nt": 3,
+   "intel": 74,
+   "corruption": 14
+  }
+ },
+ {
+  "id": "invisible_knights",
+  "name": "インビジブル・ナイツ",
+  "short": "インビジブル・ナイツ",
+  "color": "#3a4a6b",
+  "ideology": "ジオン残党・極秘作戦『水天の涙』",
+  "leader": "エリク・ブランケ少佐",
+  "desc": "戦記0081：月面マスドライバーから大質量弾を地球主要施設へ発射し、連邦を威嚇してスペースノイド自治の交渉の席に着かせる『水天の涙』を実行しようとするジオン残党部隊。",
+  "base": {
+   "funds": 1400,
+   "resources": 1500,
+   "support": 52,
+   "order": 64,
+   "tech": 8,
+   "nt": 3,
+   "intel": 78,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "wolf_gar",
+  "name": "ウルフ・ガー隊",
+  "short": "ウルフ・ガー隊",
+  "color": "#7a5a3a",
+  "ideology": "ジオン第17特殊任務班・犯罪者中心",
+  "leader": "ヘンリー・ブーン大尉",
+  "desc": "CROSS DIMENSION 0079第2部：マ・クベが設立した犯罪者中心の特殊任務班。新型MSピクシー破壊の密命（成功報酬は隊員の犯罪歴抹消）を帯びる。",
+  "base": {
+   "funds": 1000,
+   "resources": 1100,
+   "support": 46,
+   "order": 54,
+   "tech": 6,
+   "nt": 2,
+   "intel": 70,
+   "corruption": 36
+  }
+ },
+ {
+  "id": "iron_scorpion",
+  "name": "鉄のサソリ",
+  "short": "鉄のサソリ",
+  "color": "#a86b2a",
+  "ideology": "ジオン特殊攻撃隊・アフリカ戦線",
+  "leader": "フレデリック・クランベリー大佐",
+  "desc": "ゲームブック 灼熱の追撃：味方であるジオン第18補給基地を襲撃し機密データのコンテナを奪った特殊攻撃隊。隊長クランベリーは実は愛国者で汚名を着ていたと感想で報告される。",
+  "base": {
+   "funds": 1100,
+   "resources": 1200,
+   "support": 50,
+   "order": 62,
+   "tech": 6,
+   "nt": 2,
+   "intel": 76,
+   "corruption": 24
+  }
+ },
+ {
+  "id": "shadows",
+  "name": "シャドウズ",
+  "short": "シャドウズ",
+  "color": "#2a3a4a",
+  "ideology": "連邦特殊部隊・戦災孤児中心",
+  "leader": "ルオンズ・ヤージ中将",
+  "desc": "ブレイジングシャドウ：サイド7で両親を失ったカイン・ラグナードら戦災孤児中心の連邦特殊部隊。創始者ヤージの裏切りが物語の転機になる。開始年は資料間で0082／0083と揺れる。",
+  "base": {
+   "funds": 1600,
+   "resources": 1400,
+   "support": 48,
+   "order": 64,
+   "tech": 8,
+   "nt": 4,
+   "intel": 82,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "shutendouji",
+  "name": "シュテンドウジ／マリア・シールド社",
+  "short": "シュテンドウジ",
+  "color": "#6b8a4a",
+  "ideology": "宇宙海賊→民間軍事会社",
+  "leader": "ウイングス・ハウザー",
+  "desc": "ブレイジングシャドウ：旧サイド4ロディニア宙域の宇宙海賊。カインを保護してファラクと全面対決し、後に民間軍事会社マリア・シールド社を設立する。",
+  "base": {
+   "funds": 1800,
+   "resources": 1600,
+   "support": 54,
+   "order": 60,
+   "tech": 8,
+   "nt": 5,
+   "intel": 72,
+   "corruption": 28
+  }
+ },
+ {
+  "id": "farak",
+  "name": "ファラク",
+  "short": "ファラク",
+  "color": "#8a3a3a",
+  "ideology": "ジオン残党・モビルアーマーウムガルナ",
+  "leader": "ロギ・リニトラム",
+  "desc": "ブレイジングシャドウ：シュテンドウジと全面対決するジオン残党。首魁ロギとモビルアーマーウムガルナが象徴。",
+  "base": {
+   "funds": 1500,
+   "resources": 1600,
+   "support": 48,
+   "order": 58,
+   "tech": 8,
+   "nt": 3,
+   "intel": 68,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "isekai_zeon",
+  "name": "転生キシリアのジオン（IF専用）",
+  "short": "転生キシリア",
+  "color": "#c05a9a",
+  "ideology": "正史改変を阻止しTV版正史へ戻すメタ分岐（IF専用）",
+  "leader": "東屋理絵＝キシリア・ザビ",
+  "desc": "異世界宇宙世紀：24歳OLが13歳のキシリアに転生し、歴史改変者を突き止めて正史へ戻すためザビ家を掌握していく。IF世界線専用シナリオとして扱い、正史本線には入れない。改変者の正体・結末はネット資料不足。",
+  "base": {
+   "funds": 2000,
+   "resources": 1900,
+   "support": 58,
+   "order": 66,
+   "tech": 9,
+   "nt": 5,
+   "intel": 84,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "nemesis",
+  "name": "ネメシス（ガンダム・カバード）",
+  "short": "ネメシス",
+  "color": "#5a4a7a",
+  "ideology": "謎の第三勢力・黒幕Qの目的は未確認",
+  "leader": "クリストファー・カーライル司令官",
+  "desc": "ガンダム・カバード ネメシスの天秤（TRPGリプレイ小説）：一年戦争中に連邦・ジオン双方と接触し、民間人ダイチ・オキタのFFX-9ガンダム・カバードを巡って両軍から追われる謎組織。黒幕Qの正体・ネメシスの目的・最終結末は未確認。",
+  "base": {
+   "funds": 1700,
+   "resources": 1500,
+   "support": 40,
+   "order": 62,
+   "tech": 9,
+   "nt": 7,
+   "intel": 90,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "ghoul",
+  "name": "グール隊（屍食鬼隊）",
+  "short": "グール隊",
+  "color": "#6b3a3a",
+  "ideology": "キシリア私兵・NT人体実験の落とし子",
+  "leader": "クロード中尉",
+  "desc": "Lost War Chronicles（小説＋サイドストーリーズ）：キシリアの私兵。NT人体実験で共感能力を失った若者たちで構成され、両軍への残虐行為と強制徴発を行う。ジェーン・コンティに隊長機を撃破され残党は連邦へ投降後、脱獄してアフリカ残党へ合流する。",
+  "base": {
+   "funds": 1200,
+   "resources": 1300,
+   "support": 30,
+   "order": 48,
+   "tech": 7,
+   "nt": 8,
+   "intel": 66,
+   "corruption": 45
+  }
+ },
+ {
+  "id": "renoh_team",
+  "name": "レノウ隊",
+  "short": "レノウ隊",
+  "color": "#3a6b5a",
+  "ideology": "どちらの正規軍にも属さない第三勢力",
+  "leader": "サクア・レノウ",
+  "desc": "フラナガン・ブーン戦記：捕虜から反転したサクア・レノウが率いる部隊。マッド・アングラー着底・ガウ乗員殺害・第7捕虜収容所制圧で弟ソレイユらを解放し、ガンダム鹵獲とマッド・アングラー奪還を画策する。連載中・結末未確認。",
+  "base": {
+   "funds": 1100,
+   "resources": 1200,
+   "support": 52,
+   "order": 54,
+   "tech": 6,
+   "nt": 4,
+   "intel": 70,
+   "corruption": 20
+  }
+ },
+ {
+  "id": "valp_clan",
+  "name": "クラン（ヴァルプルギス）",
+  "short": "クラン（ヴァルプルギス）",
+  "color": "#7a3a5a",
+  "ideology": "ジュピトリス生存者シロッコ派・サイコフレア「オルフェウス」",
+  "leader": "ハイファン",
+  "desc": "ヴァルプルギス：ジュピトリス生存者のシロッコ派組織。サイコフレア「オルフェウス」を擁し破壊・壊滅する。EVE側に登場する「嵐」は詳細未確認。",
+  "base": {
+   "funds": 1500,
+   "resources": 1400,
+   "support": 38,
+   "order": 56,
+   "tech": 11,
+   "nt": 9,
+   "intel": 82,
+   "corruption": 40
+  }
+ },
+ {
+  "id": "committee_ecole",
+  "name": "委員会（エコール）",
+  "short": "委員会",
+  "color": "#4a5a7a",
+  "ideology": "連邦・ティターンズ・軍需産業のNT研究陰謀",
+  "leader": "委員会（詳細未確認）",
+  "desc": "エコール・デュ・シエル：連邦・ティターンズ・軍需産業が絡むNT研究の陰謀主体。マリー海賊に研修艦隊襲撃を依頼しシン・バルナックらが死亡、アスナ脱走の発端になる。長期休載・結末未刊。",
+  "base": {
+   "funds": 2600,
+   "resources": 2200,
+   "support": 42,
+   "order": 66,
+   "tech": 10,
+   "nt": 8,
+   "intel": 88,
+   "corruption": 55
+  }
+ },
+ {
+  "id": "marie_pirates",
+  "name": "マリー海賊",
+  "short": "マリー海賊",
+  "color": "#8a5a3a",
+  "ideology": "委員会に雇われた海賊・後に少女たちを逃がす",
+  "leader": "マリー",
+  "desc": "エコール・デュ・シエル：委員会の依頼で研修艦隊を襲撃する海賊。第2部でマリーは死亡しアスナらを逃がす。",
+  "base": {
+   "funds": 1300,
+   "resources": 1400,
+   "support": 44,
+   "order": 46,
+   "tech": 8,
+   "nt": 5,
+   "intel": 68,
+   "corruption": 42
+  }
+ },
+ {
+  "id": "olympus_servants",
+  "name": "オリンポスの下僕",
+  "short": "オリンポスの下僕",
+  "color": "#7a6a2a",
+  "ideology": "木星共和国タカ派・ユピテル財団資金",
+  "leader": "モ・カール（表向き上院議員）",
+  "desc": "X-11：木星共和国のタカ派。大型MAシュヴァイン（EMA-11、バイオ脳）を擁する。残存秘匿基地「藁の家」等が後のゼーロイバー海賊の母体になる（組織的繋がり自体はない）。",
+  "base": {
+   "funds": 2100,
+   "resources": 2300,
+   "support": 46,
+   "order": 60,
+   "tech": 14,
+   "nt": 7,
+   "intel": 84,
+   "corruption": 48
+  }
+ },
+ {
+  "id": "unknown_pirates",
+  "name": "アンノウン（皆殺し海賊）",
+  "short": "アンノウン",
+  "color": "#3a3a4a",
+  "ideology": "皆殺し海賊・第4計画の影",
+  "leader": "アヌビ／スフィン",
+  "desc": "ゼーロイバー：黄金MS「30」の右腕を巡りゼーロイバーを巻き込む皆殺し海賊。ドゥガチ死後も進行すると噂される第4計画の全容は未確認。連載中・結末未刊。",
+  "base": {
+   "funds": 1600,
+   "resources": 1800,
+   "support": 34,
+   "order": 44,
+   "tech": 13,
+   "nt": 6,
+   "intel": 76,
+   "corruption": 52
+  }
+ },
+ {
+  "id": "gedo_shu",
+  "name": "外道衆（Gの影忍）",
+  "short": "外道衆",
+  "color": "#2a4a3a",
+  "ideology": "ハマーンが派遣した忍者集団（IF枠）",
+  "leader": "シムガ",
+  "desc": "Gの影忍 太陽系の秘宝：デギンの遺言「六つの紋章」を巡りハマーンが派遣した外道衆。財宝の正体はハレー彗星。各地の対戦相手・財宝の中身は未確認。",
+  "base": {
+   "funds": 1400,
+   "resources": 1300,
+   "support": 40,
+   "order": 52,
+   "tech": 9,
+   "nt": 8,
+   "intel": 92,
+   "corruption": 36
+  }
+ },
+ {
+  "id": "argent_keel",
+  "name": "アージェント・キール",
+  "short": "アージェント・キール",
+  "color": "#6a7a8a",
+  "ideology": "傭兵組織（判断材料不足）",
+  "leader": "（詳細未確認）",
+  "desc": "銀灰の幻影（展示映像）：UC0096、アージェント・キール傭兵とバビア／メイベル／アザミ暗殺対象、デルタザイン等の機体は確定だが分岐・結末は未確認のため判断材料不足として記録のみ。",
+  "base": {
+   "funds": 1500,
+   "resources": 1400,
+   "support": 48,
+   "order": 56,
+   "tech": 11,
+   "nt": 5,
+   "intel": 74,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "mastema",
+  "name": "マスティマ／バーナム",
+  "short": "マスティマ",
+  "color": "#5a3a4a",
+  "ideology": "袖付き残党の潜入調査対象",
+  "leader": "（詳細未確認）",
+  "desc": "Twilight AXIS 赤き残影：UC0096後半、マスティマ潜入調査。アルレット／ダントン／メーメット／クァンタン、トリスタン／ザクIII改／バイアラン・イゾルデ。年表投入可。小説・漫画との差分は未確認。",
+  "base": {
+   "funds": 1700,
+   "resources": 1600,
+   "support": 44,
+   "order": 58,
+   "tech": 11,
+   "nt": 7,
+   "intel": 80,
+   "corruption": 38
+  }
+ },
+ {
+  "id": "egum",
+  "name": "エグム",
+  "short": "エグム",
+  "color": "#3a7a6a",
+  "ideology": "エゥーゴ急進派過激派・ネオ・ジオン連動",
+  "leader": "（詳細未確認）",
+  "desc": "ハイ・ストリーマー：エゥーゴ急進派の過激派組織でネオ・ジオンと連動する。ゼダ・マンディラ、アリョーナ・ペィジらが関与。F90FFではエグム全滅→ヌーベルエグムへの合流過程も描かれる。",
+  "base": {
+   "funds": 1400,
+   "resources": 1300,
+   "support": 46,
+   "order": 50,
+   "tech": 10,
+   "nt": 6,
+   "intel": 84,
+   "corruption": 44
+  }
+ },
+ {
+  "id": "legacy_f90",
+  "name": "レガシィ（F90FF）",
+  "short": "レガシィ",
+  "color": "#8a3a3a",
+  "ideology": "オールズモビル命名の源流・フロンティアI蜂起",
+  "leader": "ライン・ドラグン総帥",
+  "desc": "F90ファステストフォーミュラ：UC0116初春フロンティアI蜂起でオールズモビルを名乗る勢力。NSP／共和国解放戦線／ヌーベルエグム／汎アフリカ等との合流過程が描かれる。",
+  "base": {
+   "funds": 1900,
+   "resources": 2000,
+   "support": 52,
+   "order": 58,
+   "tech": 12,
+   "nt": 5,
+   "intel": 72,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "delphoi",
+  "name": "デルフォイ隊（審判のメイス漫画版）",
+  "short": "デルフォイ隊",
+  "color": "#4a6a8a",
+  "ideology": "UC0089・ネオ・ジオン残党と激突",
+  "leader": "シラクサ・カタニア",
+  "desc": "機動戦士Ζガンダム外伝 審判のメイス（後発漫画、番外小説とは別物）：UC0089、ヨーンのガンダム［グリンブルスティ］を擁しジムIII・バーザムを配備、ネオ・ジオン残党と激突する。コミックス2巻+13話。",
+  "base": {
+   "funds": 1500,
+   "resources": 1400,
+   "support": 56,
+   "order": 62,
+   "tech": 10,
+   "nt": 5,
+   "intel": 66,
+   "corruption": 16
+  }
+ },
+ {
+  "id": "arutsu",
+  "name": "アルツト／メディシン（ムーン）",
+  "short": "アルツト",
+  "color": "#6a5a8a",
+  "ideology": "ハイ・コカイン「メディシン」密輸で財政維持",
+  "leader": "（詳細未確認）",
+  "desc": "ムーンガンダム：ムーン・ムーン住民はハイ・コカイン（ベタナール）微量摂取で「天然の強化人間」化している。アルツトの民が「メディシン」密輸で財政を維持し光族に秘匿する。連載中・結末未刊。",
+  "base": {
+   "funds": 1800,
+   "resources": 1500,
+   "support": 50,
+   "order": 54,
+   "tech": 8,
+   "nt": 9,
+   "intel": 78,
+   "corruption": 46
+  }
+ },
+ {
+  "id": "jupiter_phantom",
+  "name": "ジュピター・ファントム",
+  "short": "ジュピター・ファントム",
+  "color": "#a06a2a",
+  "ideology": "火星戦後オールズモビルを名乗り宣戦",
+  "leader": "（詳細未確認）",
+  "desc": "F90クラスター：火星戦後にオールズモビルを名乗り宣戦する勢力。第二次水天の涙作戦（月面マスドライバー占拠）の決着は未刊のため暫定登録。",
+  "base": {
+   "funds": 2000,
+   "resources": 2100,
+   "support": 50,
+   "order": 57,
+   "tech": 12,
+   "nt": 5,
+   "intel": 70,
+   "corruption": 28
+  }
+ },
+ {
+  "id": "pan_africa",
+  "name": "汎アフリカ開放同盟",
+  "short": "汎アフリカ",
+  "color": "#7a8a3a",
+  "ideology": "アフリカ解放を掲げる同盟",
+  "leader": "（詳細未確認）",
+  "desc": "F90クラスター／F90FFに登場する勢力。合流過程の詳細は一部未確認。",
+  "base": {
+   "funds": 1500,
+   "resources": 1600,
+   "support": 62,
+   "order": 55,
+   "tech": 10,
+   "nt": 4,
+   "intel": 64,
+   "corruption": 24
+  }
+ },
+ {
+  "id": "maha_cult",
+  "name": "マハ（コスモ・クルス教）",
+  "short": "マハ（クラスター）",
+  "color": "#5a7a4a",
+  "ideology": "コスモ・クルス教（ガイア・ギアのマハとは別組織）",
+  "leader": "リズメラ・レイモンド",
+  "desc": "F90クラスター：コスモ・クルス教を掲げるマハ。ガイア・ギア（UC0203）のマハとは別組織として区別する。連載中・結末未刊。",
+  "base": {
+   "funds": 1600,
+   "resources": 1500,
+   "support": 58,
+   "order": 52,
+   "tech": 11,
+   "nt": 7,
+   "intel": 76,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "metatron",
+  "name": "メタトロン",
+  "short": "メタトロン",
+  "color": "#c23a4a",
+  "ideology": "反連邦運動・マン・マシーン部隊（象徴アフランシ／実権パリッシュ）",
+  "leader": "アフランシ・シャア（象徴）／アザリア・パリッシュ提督（実権）",
+  "desc": "ガイア・ギア（UC0203頃、全5巻）：ズィー・ジオン・オーガニゼーション終息後に改名した反連邦組織。旗艦マザー・メタトロン。ヘラス開戦→地球降下→ヌーボ・パリ爆撃→最終決戦を経て、首脳部の裏切りにより地球連邦へ吸収される形で解体され、ガイア・ギア後継（β）計画は破棄される。",
+  "base": {
+   "funds": 2400,
+   "resources": 2200,
+   "support": 62,
+   "order": 58,
+   "tech": 19,
+   "nt": 9,
+   "intel": 78,
+   "corruption": 34
+  }
+ },
+ {
+  "id": "hongkong_maha",
+  "name": "ホンコン・マハ",
+  "short": "ホンコン・マハ",
+  "color": "#8a6a2a",
+  "ideology": "マハの香港支部・ギッズ・ギース部隊",
+  "leader": "ジャンウェン・フー",
+  "desc": "ガイア・ギア：ヌーボ・パリ爆撃後にダーゴル派マハへ合流した支部。Ψサイクル核融合炉搭載ギッズ・ギース部隊と艦コイリュー／コイターベイを擁する。最終決戦で部隊と艦を失うが、組織としての決着は未確認。",
+  "base": {
+   "funds": 1900,
+   "resources": 1800,
+   "support": 50,
+   "order": 62,
+   "tech": 19,
+   "nt": 7,
+   "intel": 74,
+   "corruption": 30
+  }
+ },
+ {
+  "id": "neutral",
+  "name": "中立コロニー／自治領",
+  "short": "中立",
+  "color": "#8a9a90",
+  "ideology": "自治・中立",
+  "leader": "各自治政府",
+  "desc": "どの陣営にも属さないコロニーや地域。外交と宣伝で取り込める。",
+  "base": {
+   "funds": 1500,
+   "resources": 1500,
+   "support": 60,
+   "order": 62,
+   "tech": 5,
+   "nt": 2,
+   "intel": 40,
+   "corruption": 25
+  }
+ }
+]

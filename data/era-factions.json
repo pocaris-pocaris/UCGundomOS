@@ -1,0 +1,299 @@
+[
+ {
+  "id": "newdesides",
+  "fromYear": 88
+ },
+ {
+  "id": "moonclan",
+  "fromYear": 92
+ },
+ {
+  "id": "olds",
+  "fromYear": 112
+ },
+ {
+  "id": "jupiter",
+  "fromYear": 133
+ },
+ {
+  "id": "muteki",
+  "fromYear": 169
+ },
+ {
+  "id": "nanyang",
+  "fromYear": 79,
+  "flag": "branchThunder"
+ },
+ {
+  "id": "slave",
+  "fromYear": 79
+ },
+ {
+  "id": "aggressor",
+  "fromYear": 79
+ },
+ {
+  "id": "walkure",
+  "fromYear": 79,
+  "flag": "branchAssassinate"
+ },
+ {
+  "id": "fss",
+  "fromYear": 90
+ },
+ {
+  "id": "remnant",
+  "fromYear": 93
+ },
+ {
+  "id": "zeerover",
+  "fromYear": 171
+ },
+ {
+  "id": "maha",
+  "fromYear": 171,
+  "flag": "branchGaia"
+ },
+ {
+  "id": "zee",
+  "fromYear": 171,
+  "flag": "branchGaia"
+ },
+ {
+  "id": "ex",
+  "fromYear": 172
+ },
+ {
+  "id": "fenrir",
+  "fromYear": 79
+ },
+ {
+  "id": "noisy",
+  "fromYear": 79
+ },
+ {
+  "id": "nouvel",
+  "fromYear": 88,
+  "flag": "branchUCE"
+ },
+ {
+  "id": "colored",
+  "fromYear": 90
+ },
+ {
+  "id": "neofalia",
+  "fromYear": 86,
+  "flag": "branchTyrant"
+ },
+ {
+  "id": "kagenin",
+  "fromYear": 92,
+  "flag": "branchKagenin"
+ },
+ {
+  "id": "dansinein",
+  "fromYear": 121
+ },
+ {
+  "id": "solarfed",
+  "fromYear": 171,
+  "flag": "branchMadWang"
+ },
+ {
+  "id": "outerfed",
+  "fromYear": 171,
+  "flag": "branchMadWang"
+ },
+ {
+  "id": "ralph_team",
+  "fromYear": 79
+ },
+ {
+  "id": "hunter",
+  "fromYear": 79
+ },
+ {
+  "id": "naga",
+  "fromYear": 79
+ },
+ {
+  "id": "test603",
+  "fromYear": 79
+ },
+ {
+  "id": "academy",
+  "fromYear": 79
+ },
+ {
+  "id": "uai",
+  "fromYear": 83
+ },
+ {
+  "id": "bgst",
+  "fromYear": 84
+ },
+ {
+  "id": "shin_federal",
+  "fromYear": 84
+ },
+ {
+  "id": "hecate",
+  "fromYear": 87
+ },
+ {
+  "id": "luo",
+  "fromYear": 94
+ },
+ {
+  "id": "seito_zeon",
+  "fromYear": 79,
+  "flag": "branchSeitoZeon"
+ },
+ {
+  "id": "shinsei_zeon",
+  "fromYear": 79,
+  "flag": "branchShinseiZeon"
+ },
+ {
+  "id": "casval_neo",
+  "fromYear": 79,
+  "flag": "branchCasvalNeo"
+ },
+ {
+  "id": "isekai_zeon",
+  "fromYear": 79,
+  "flag": "branchIsekaiKycilia"
+ },
+ {
+  "id": "wolf_gar",
+  "fromYear": 79
+ },
+ {
+  "id": "iron_scorpion",
+  "fromYear": 79
+ },
+ {
+  "id": "phantom_sweep",
+  "fromYear": 81
+ },
+ {
+  "id": "invisible_knights",
+  "fromYear": 81
+ },
+ {
+  "id": "shadows",
+  "fromYear": 82
+ },
+ {
+  "id": "shutendouji",
+  "fromYear": 83
+ },
+ {
+  "id": "farak",
+  "fromYear": 83
+ },
+ {
+  "id": "temray_army",
+  "fromYear": 87,
+  "flag": "branchTemRayArmy"
+ },
+ {
+  "id": "scirocco_titans",
+  "fromYear": 88,
+  "flag": "branchSciroccoTitans"
+ },
+ {
+  "id": "glemy_axis",
+  "fromYear": 88,
+  "flag": "branchGlemyAxis"
+ },
+ {
+  "id": "nemesis",
+  "fromYear": 79,
+  "flag": "branchNemesis"
+ },
+ {
+  "id": "ghoul",
+  "fromYear": 79,
+  "flag": "branchGhoul"
+ },
+ {
+  "id": "renoh_team",
+  "fromYear": 79,
+  "flag": "branchRenoh"
+ },
+ {
+  "id": "gedo_shu",
+  "fromYear": 92,
+  "flag": "branchKagenin"
+ },
+ {
+  "id": "committee_ecole",
+  "fromYear": 85
+ },
+ {
+  "id": "marie_pirates",
+  "fromYear": 85
+ },
+ {
+  "id": "valp_clan",
+  "fromYear": 89,
+  "flag": "branchValpurgis"
+ },
+ {
+  "id": "egum",
+  "fromYear": 92
+ },
+ {
+  "id": "delphoi",
+  "fromYear": 89
+ },
+ {
+  "id": "arutsu",
+  "fromYear": 92
+ },
+ {
+  "id": "mastema",
+  "fromYear": 96
+ },
+ {
+  "id": "argent_keel",
+  "fromYear": 96,
+  "flag": "branchArgent"
+ },
+ {
+  "id": "legacy_f90",
+  "fromYear": 116
+ },
+ {
+  "id": "jupiter_phantom",
+  "fromYear": 121
+ },
+ {
+  "id": "pan_africa",
+  "fromYear": 116
+ },
+ {
+  "id": "maha_cult",
+  "fromYear": 121
+ },
+ {
+  "id": "olympus_servants",
+  "fromYear": 169
+ },
+ {
+  "id": "unknown_pirates",
+  "fromYear": 171,
+  "flag": "branchUnknownPirates"
+ },
+ {
+  "id": "metatron",
+  "fromYear": 171,
+  "flag": "branchGaia"
+ },
+ {
+  "id": "hongkong_maha",
+  "fromYear": 172,
+  "flag": "branchGaia"
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "uc-gundamos",
+  "version": "22.0.0",
+  "description": "宇宙世紀 WorldOS シミュレータ — TypeScript + データJSON分割プロジェクト（単体HTMLビルド）",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs --version v22 --out dist/uc-worldos-v22-2026-12-14.html",
+    "build:check-v21": "node scripts/build.mjs --version v21 --out /tmp/rebuilt-v21.html",
+    "extract": "node scripts/extract.mjs ../your_files/uc-worldos/uc-worldos-v21-2026-12-14.html && node scripts/extract-data.mjs",
+    "validate": "python3 tools/validate_data.py",
+    "typecheck": "tsc -p tsconfig.json",
+    "probe": "node scripts/probe3.mjs ../your_files/uc-worldos/uc-worldos-v22-2026-12-14.html v22"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^26.1.0",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

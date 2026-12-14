@@ -1,0 +1,13 @@
+import puppeteer from 'puppeteer';
+const [,, htmlPath] = process.argv;
+const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 390, height: 844 });
+const sleep = (ms)=>new Promise(r=>setTimeout(r,ms));
+await page.goto('file://' + htmlPath, { waitUntil: 'networkidle0', timeout: 60000 });
+await sleep(3000);
+await page.evaluate(() => { const c=[...document.querySelectorAll('button')].find(e=>/人生モード/.test(e.innerText||'')); if(c){c.scrollIntoView(); c.click();} });
+await sleep(1200);
+const btns = await page.evaluate(() => [...document.querySelectorAll('button')].map(e => (e.innerText||'').replace(/\n/g,' / ').slice(0,50)).filter(Boolean));
+console.log('AFTER LIFE MODE:', JSON.stringify(btns.slice(0,30), null, 1));
+await browser.close();
