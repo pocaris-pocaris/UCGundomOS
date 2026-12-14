@@ -77,7 +77,7 @@ sf2.statements.forEach((st, i) => {
 });
 
 // ---------- エンジンTSをトランスパイル ----------
-const ENGINE_ORDER = ['core', 'factions', 'battle', 'pilots', 'events', 'works', 'life', 'audit'];
+const ENGINE_ORDER = ['core', 'factions', 'battle', 'pilots', 'events', 'works', 'life', 'life/ai', 'audit'];
 const engineJs = ENGINE_ORDER.map(mod => {
   const src = fs.readFileSync(path.join(root, `src/engine/${mod}.ts`), 'utf8');
   const out = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None }, fileName: `${mod}.ts` });

@@ -1,1 +1,26 @@
-{"author":"","dependencies":{"puppeteer":"^26.1.0","typescript":"^5.9.3"},"description":"宇宙世紀 WorldOS シミュレータ — TypeScript + データJSON分割プロジェクト（単体HTMLビルド）","keywords":[],"license":"ISC","main":"index.js","name":"uc-gundamos","private":true,"scripts":{"build":"node scripts/build2.mjs --version v23 --out dist/uc-worldos-v23-2026-12-14.html","build:check-v21":"node scripts/build.mjs --version v21 --out /tmp/rebuilt-v21.html","build:legacy":"node scripts/build.mjs --version v22 --out dist/uc-worldos-v22-2026-12-14.html","carve":"node scripts/carve-engine.mjs","equivalence":"node scripts/equivalence.mjs dist/uc-worldos-v22-2026-12-14.html dist/uc-worldos-v23-2026-12-14.html","extract":"node scripts/extract.mjs ../your_files/uc-worldos/uc-worldos-v21-2026-12-14.html && node scripts/extract-data.mjs","probe":"node scripts/probe3.mjs ../your_files/uc-worldos/uc-worldos-v23-2026-12-14.html v23","typecheck":"tsc -p tsconfig.json","typecheck:engine":"tsc -p tsconfig.engine.json","validate":"python3 tools/validate_data.py"},"version":"23.0.0"}
+{
+  "author": "",
+  "dependencies": {
+    "puppeteer": "^26.1.0",
+    "typescript": "^5.9.3"
+  },
+  "description": "宇宙世紀 WorldOS シミュレータ — TypeScript + データJSON分割プロジェクト（単体HTMLビルド）",
+  "keywords": [],
+  "license": "ISC",
+  "main": "index.js",
+  "name": "uc-gundamos",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build2.mjs --version v24 --out dist/uc-worldos-v24-2026-12-14.html",
+    "build:check-v21": "node scripts/build.mjs --version v21 --out /tmp/rebuilt-v21.html",
+    "build:legacy": "node scripts/build.mjs --version v22 --out dist/uc-worldos-v22-2026-12-14.html",
+    "carve": "node scripts/carve-engine.mjs",
+    "equivalence": "node scripts/equivalence.mjs dist/uc-worldos-v22-2026-12-14.html dist/uc-worldos-v23-2026-12-14.html",
+    "extract": "node scripts/extract.mjs ../your_files/uc-worldos/uc-worldos-v21-2026-12-14.html && node scripts/extract-data.mjs",
+    "probe": "node scripts/probe3.mjs ../your_files/uc-worldos/uc-worldos-v23-2026-12-14.html v23",
+    "typecheck": "tsc -p tsconfig.json",
+    "typecheck:engine": "tsc -p tsconfig.engine.json",
+    "validate": "python3 tools/validate_data.py"
+  },
+  "version": "24.0.0"
+}
