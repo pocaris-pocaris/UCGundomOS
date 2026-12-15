@@ -9,6 +9,7 @@
 **移行ステージ2（v23）で、エンジンTS化とデータ外部化が完了した。**
 **v24 で人生モードへのAI搭載（AI代行／AI参謀／上司・同僚NPCのAI強化）を行った。**
 **v25 で人生モード拡張（完全委任／用語の軍制化／関係性の妥当性／潜入・暗殺／スキルシステム／固有アイテム／異名）を行った。**
+**v26 で重大バグ修正（継承で主人公が実在キャラ化する問題：弟子継承の新規カスタム人物化／本人継承の分離／被害セーブ復旧／主人公同一性監査）を行った。**
 
 ## 構成
 
@@ -80,7 +81,7 @@ scripts/
 
 ```bash
 npm install
-npm run build        # dist/uc-worldos-v25-2026-12-14.html を生成（build2.mjs）
+npm run build        # dist/uc-worldos-v26-2026-12-15.html を生成（build2.mjs）
 npm run typecheck    # 境界モジュールの厳格型チェック
 npm run typecheck:engine  # エンジン本体の型チェック（緩和設定）
 npm run validate     # データ参照整合性
@@ -134,16 +135,16 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v25**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v25-2026-12-14.html`、SHA256 `4e7e95c7f1b4ac4f301d219b83803a32b17e81ff02ce6a7100be8af78fc54d5e`）。
-  スペース版も v25 に同時更新済み。
+  現在の版は **v26**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
+  `uc-worldos-v26-2026-12-15.html`、SHA256 `dedb189c21e4ada8ff92887e7a8c18da3320f235b667b04693d4fd5e1dfa5041`）。
+  スペース版も v26 に同時更新済み。
 
 ## 移行ステージ
 
