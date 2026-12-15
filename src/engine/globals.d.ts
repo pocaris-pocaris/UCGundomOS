@@ -2111,6 +2111,7 @@ declare global {
   declare var zs: any;
   declare var zu: any;
   declare var zx: any;
+  declare function v34Segments(text: string): any[];
   type Person = import("../types").Person;
   type MobileSuit = import("../types").MobileSuit;
   type Faction = import("../types").Faction;

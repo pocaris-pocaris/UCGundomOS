@@ -62,3 +62,17 @@ html.ps2mode .card-in{animation:ps2step .18s steps(3,end)}
 @keyframes ps2step{from{opacity:0}to{opacity:1}}
 html.ps2mode .v29-logo{animation-duration:1.2s}
 .anim-off.ps2mode .card-in{animation:none}
+
+/* ==== v34: 実体カード／タイムライン帯 ==== */
+.v34-ent{background:none;border:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted rgba(127,180,255,.65) 1px;text-underline-offset:3px}
+.v34-ent:hover{color:var(--accent)}
+.v34-chipbtn{background:none;border:none;cursor:pointer;font:inherit}
+.v34-chipbtn:hover{text-decoration:underline}
+.v34-band{margin-top:.75rem;border:1px solid var(--border);background:rgba(0,0,0,.25);padding:.4rem .5rem .3rem}
+.v34-band-head{font-size:10px;color:var(--dim);margin-bottom:.25rem}
+.v34-band-scroll{overflow-x:auto;overflow-y:hidden}
+.v34-band-inner{position:relative;height:52px}
+.v34-band-dens{position:absolute;bottom:14px;width:5px;background:rgba(157,177,199,.55)}
+.v34-band-year{position:absolute;bottom:0;font-size:9px;color:var(--dim)}
+.v34-band-death{position:absolute;top:0;background:none;border:none;padding:0 1px;font-size:12px;line-height:1;color:var(--red);cursor:pointer}
+.v34-band-fall{position:absolute;top:15px;background:none;border:none;padding:0 1px;font-size:9px;line-height:1;color:var(--amber);cursor:pointer}
