@@ -328,12 +328,19 @@ function v24ExecAdvice(e: any, rec: V24Advice): string {
 /**
  * AI代行が自動で判断してよい範囲を超えた「重大分岐」があれば、その理由を返す。
  * 該当すれば AI代行は自動停止し、選択をプレイヤーへ返す。
+ * 後継者選択（主人公の死去・引退・終了）は最上位のハードストップで、
+ * 完全委任・根幹分岐委任の設定にかかわらず必ず停止する（v27）。
  */
 function v24AiBlocked(e: any): string | null {
   const L = e.life;
   if (!L) return "人生モードではない。";
-  if (L.status === "dead" || L.status === "retired" || L.status === "ended")
-    return "人生が一区切りを迎えたためAI代行を自動停止した。後継者の選択はあなたに委ねられる。";
+  if (L.status === "dead" || L.status === "retired" || L.status === "ended") {
+    // v27: 後継者選択は委任設定（aiFull/aiCore）より上位のハードストップ。理由には前任の死因・日時・場所を含める。
+    const when = L.deathDate ? `${L.deathDate}` : "";
+    const where = L.deathPlace ? `、${L.deathPlace}にて` : "";
+    const what = L.status === "dead" ? `死去した（死因：${L.deathCause ?? "不明"}）` : L.status === "retired" ? `引退した（${L.deathCause ?? "引退"}）` : "人生が一区切りを迎えた";
+    return `後継者選択のため停止した。${en(e).name}は${when}${where}${what}。後継者の選択はAIの委任対象外であり、いかなる委任設定でも自動では選ばない。あなた自身に委ねられる。`;
+  }
   const core = !!L.aiCore;
   if (L.pendingFate) return core ? null : "運命の選択（重大分岐）のためAI代行を自動停止した。選択はあなた自身に委ねられる。";
   if (L.pendingReturn) return core ? null : "帰還の進路選択（重大分岐）のためAI代行を自動停止した。";
@@ -367,11 +374,14 @@ function v25PickPersonalChoice(e: any, ev: any): string {
 
 /**
  * 完全委任の解決層：委任範囲内の未決分岐をAIが1件処理する。処理したら true。
- * 個人的な出来事は aiFull、運命・帰還・歴史・後継の根幹分岐は aiCore が必要。
+ * 個人的な出来事は aiFull、運命・帰還・歴史の根幹分岐は aiCore が必要。
+ * ただし後継者選択だけは例外：主人公の死去・引退・終了後は aiFull/aiCore の
+ * 設定にかかわらず一切処理しない（v27 ハードストップ、委任対象から恒久除外）。
  */
 function v25AiResolvePending(e: any): boolean {
   const L = e.life;
   if (!L) return false;
+  if (L.status === "dead" || L.status === "retired" || L.status === "ended") return false;
   if (L.pendingPersonal && L.aiFull) {
     const ev = L.pendingPersonal;
     const choice = v25PickPersonalChoice(e, ev);
@@ -439,15 +449,21 @@ function v24AiActions(e: any): string[] {
   return thoughts;
 }
 
+/** 後継者選択による停止なら、AI思考ログにもその旨を残す（v27）。 */
+function v27LogSuccessorStop(e: any, reason: string): void {
+  if (reason.includes("後継者選択のため停止"))
+    v24Log(e, "AI代行：後継者選択のため停止した。後継者はAIが自動では選ばない——プレイヤーの選択を待つ。");
+}
+
 /** AI代行の1か月ステップ（行動フェイズ＋月送り）。重大分岐では停止して返す。 */
 function v24AiStep(e: any): { stopped: boolean; reason: string; summary: string } {
   for (let g = 0; g < 3; g++) { if (!v25AiResolvePending(e)) break; }
   const blocked = v24AiBlocked(e);
-  if (blocked) return { stopped: true, reason: blocked, summary: blocked };
+  if (blocked) { v27LogSuccessorStop(e, blocked); return { stopped: true, reason: blocked, summary: blocked }; }
   const thoughts = v24AiActions(e);
   rg(e);
   const last = thoughts[thoughts.length - 1] ?? "AI代行：世界を見守った。";
   const after = v24AiBlocked(e);
-  if (after) return { stopped: true, reason: after, summary: `${last} —— ${after}` };
+  if (after) { v27LogSuccessorStop(e, after); return { stopped: true, reason: after, summary: `${last} —— ${after}` }; }
   return { stopped: false, reason: "", summary: last };
 }
