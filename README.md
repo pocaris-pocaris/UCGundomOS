@@ -80,7 +80,7 @@ scripts/
 
 ```bash
 npm install
-npm run build        # dist/uc-worldos-v24-2026-12-14.html を生成（build2.mjs）
+npm run build        # dist/uc-worldos-v25-2026-12-14.html を生成（build2.mjs）
 npm run typecheck    # 境界モジュールの厳格型チェック
 npm run typecheck:engine  # エンジン本体の型チェック（緩和設定）
 npm run validate     # データ参照整合性
@@ -134,16 +134,16 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v24**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v24-2026-12-14.html`、SHA256 `128362d7c61a63ae03639a0859a5a5306f9f639e16d1cec98c55d2332a3f852e`）。
-  スペース版も v24 に同時更新済み。
+  現在の版は **v25**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
+  `uc-worldos-v25-2026-12-14.html`、SHA256 `4e7e95c7f1b4ac4f301d219b83803a32b17e81ff02ce6a7100be8af78fc54d5e`）。
+  スペース版も v25 に同時更新済み。
 
 ## 移行ステージ
 
