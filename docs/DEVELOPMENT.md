@@ -89,7 +89,7 @@ scripts/
 
 ```bash
 npm install
-npm run build        # dist/uc-worldos-v35-2026-12-15.html を生成（build2.mjs）
+npm run build        # dist/uc-worldos-v36-2026-12-16.html を生成（build2.mjs）
 npm run typecheck    # 境界モジュールの厳格型チェック
 npm run typecheck:engine  # エンジン本体の型チェック（緩和設定）
 npm run validate     # データ参照整合性
@@ -143,18 +143,20 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v35**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v35-2026-12-15.html`、SHA256 `8bf58820902ad74ab2fe15a793b3d333285a12eb926846caa6afeba44d6105b0`）。
-  スペース版も v35 に同時更新済み。
+  現在の版は **v36**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
+  `uc-worldos-v36-2026-12-16.html`、SHA256 `dfbe23a1d56afd506b4f1376a2846720a66eb9a8305c4c2fb48250f5c4ea22c3`）。
+  スペース版も v36 に同時更新済み。
 - v35 のバランス計測は `scripts/measure-amuro.mjs <html> <runs> <seedBase>` で再現できる
   （監査ドライバ nz と同じ月次ループで正史ランを回し、アムロのUC0093生存率と死因を集計する）。
+- v36 のUIパッチは `scripts/edit-ui-v36.mjs`（本体）＋ `scripts/edit-ui-v36b.mjs`（アイコン呼び出しと
+  カットイン props の修正）で、検証は `scripts/probe-v36.mjs <html>`（絶対パス指定）。
 
 ## 移行ステージ
 
