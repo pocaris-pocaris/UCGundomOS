@@ -46,3 +46,19 @@
 .anim-off .v29-logo{animation:none}
 .anim-off .cutin-cam-0,.anim-off .cutin-cam-1,.anim-off .cutin-cam-2,.anim-off .cutin-hitflash{animation:none}
 @media (prefers-reduced-motion:reduce){.v29-logo,.v29-grain,.cutin-cam-0,.cutin-cam-1,.cutin-cam-2,.cutin-hitflash{animation:none}}
+
+/* ==== v33: PS2 mode (retro display theme; toggled by <html class="ps2mode">) ====
+   General era styling only: no console logos or trademarks. Faction-theme accent
+   variables set inline by the app still win over these base colors. */
+html.ps2mode{--bg:#000814;--surface:#001233;--surface2:#00205c;--border:#3d6bd6}
+html.ps2mode body{font-family:"MS Gothic","MS ゴシック","Hiragino Kaku Gothic ProN",ui-monospace,Menlo,Consolas,monospace;letter-spacing:.02em}
+html.ps2mode *{border-radius:0!important}
+html.ps2mode button,html.ps2mode select,html.ps2mode input,html.ps2mode textarea{border-width:2px}
+html.ps2mode [class*="bg-[var(--surface)]"]{background-image:linear-gradient(180deg,#00297a 0%,#001233 55%,#000a24 100%)}
+html.ps2mode [class*="bg-[var(--surface2)]"]{background-image:linear-gradient(180deg,#0a3aa0 0%,#00205c 60%,#001233 100%)}
+html.ps2mode canvas{image-rendering:pixelated}
+html.ps2mode body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px);box-shadow:inset 0 0 150px rgba(0,0,12,.6)}
+html.ps2mode .card-in{animation:ps2step .18s steps(3,end)}
+@keyframes ps2step{from{opacity:0}to{opacity:1}}
+html.ps2mode .v29-logo{animation-duration:1.2s}
+.anim-off.ps2mode .card-in{animation:none}
