@@ -58,3 +58,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const r = runSim(htmlPath, seed, mode, months);
   console.log(JSON.stringify({ ...r, monthHashes: undefined, monthsRecorded: r.monthHashes.length, firstHash: r.monthHashes[0], midHash: r.monthHashes[Math.floor(r.monthHashes.length / 2)] }, null, 1));
 }
+
+// v42: bundle timers keep the event loop alive; exit explicitly when run
+// as a CLI only — this file is also imported as a library (equivalence.mjs),
+// where an unconditional exit would silently abort the importer.
+if (import.meta.url === `file://${process.argv[1]}`) process.exit(0);

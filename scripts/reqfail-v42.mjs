@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer';
+const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const page = await browser.newPage();
+const fails = [];
+page.on('requestfailed', (r) => fails.push(r.url() + ' :: ' + (r.failure() || {}).errorText));
+page.on('response', (r) => { if (r.status() >= 400) fails.push('HTTP' + r.status() + ' ' + r.url()); });
+await page.goto('file:///home/hatch/workspace/uc-gundamos/dist/uc-worldos-v41-2026-12-16.html', { waitUntil: 'networkidle0', timeout: 60000 });
+await new Promise((r) => setTimeout(r, 4000));
+console.log(JSON.stringify(fails, null, 1));
+await browser.close();
+process.exit(0);

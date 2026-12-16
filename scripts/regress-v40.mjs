@@ -14,3 +14,6 @@ console.log(JSON.stringify({
   judauTl: (g.pilotTimeline.judau ?? []).length,
   year: g.year, month: g.month,
 }));
+
+// v42: bundle timers keep the event loop alive; exit explicitly (harness-only).
+process.exit(0);

@@ -24,3 +24,7 @@ console.log(JSON.stringify({
   charTl: (g.pilotTimeline.char ?? []).length,
   year: g.year, month: g.month,
 }));
+// The bundle registers setInterval timers in the sandbox, so Node's event
+// loop never drains and the process would hang forever after printing.
+// Exit explicitly (fixed in v42 verification; harness-only, no engine change).
+process.exit(0);
