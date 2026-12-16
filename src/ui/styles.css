@@ -379,3 +379,60 @@ body.v36-photo .v37-board{grid-column:1;grid-row:1;height:100%!important}
 /* ===== v37.10 fixes (title min-height reset) ===== */
 .v37-tmain button,.v37-tmain input,.v37-tmain select{min-height:0!important}
 .v37-tmain>:nth-child(4) button{padding:.4rem!important}
+
+/* ===== v38: full-width fluid layout (user report 2026-12-16) ===== */
+/* v37 capped the shell at max-width:100rem and centred it, so wide windows
+   kept dead black margins on both sides. v38 removes the cap everywhere and,
+   from 1700px up, dissolves the map's single side window into two real
+   windows: player faction on the left, opponent on the right, board in the
+   centre, ops log full-width below. Below 1700px the v37 layout is kept
+   byte-for-byte (only the cap goes away). Engine/save/audit untouched. */
+
+/* --- kill the centre cap at every width --- */
+.v37-shell>header>div{max-width:none}
+.v37-nav>div{max-width:none}
+.v37-main{max-width:none}
+
+/* --- wide windows: use the whole width --- */
+@media (min-width:1700px){
+  /* title screen stretches too (local title grid is row-placed; wider
+     columns only shorten wrapped text, rows keep their placement) */
+  main.v37-tmain{max-width:none}
+
+  /* map: three windows across */
+  .v37-map{grid-template-columns:minmax(312px,352px) minmax(0,1fr) minmax(312px,352px);
+    grid-template-rows:auto auto auto auto auto minmax(0,1fr) minmax(92px,15%)}
+  .v37-board{grid-column:2;grid-row:6}
+  .v37-event{grid-column:2;grid-row:6}
+  .v37-basedet{grid-column:2;grid-row:6}
+  .v37-log{grid-column:1/-1;grid-row:7}
+
+  /* side window dissolved: header strip on top, factions left / right */
+  .v37-side{display:contents}
+  .v37-map .v37-side>div:first-child{grid-column:1/-1;grid-row:5;align-self:center;
+    border:1px solid var(--border);background:var(--surface);padding:.3rem .6rem}
+  .v37-side>div:first-child>div[class*="md:hidden"]{display:none!important}
+  .v37-map .v37-side>div[class*="grid"]{display:contents}
+  .v37-map .v37-side>div[class*="grid"]>div{display:flex!important;flex-direction:column;
+    grid-row:6;height:100%;min-height:0;overflow:hidden;
+    border:1px solid var(--border);background:var(--surface);padding:.5rem}
+  .v37-map .v37-side>div[class*="grid"]>div:first-child{grid-column:1}
+  .v37-map .v37-side>div[class*="grid"]>div:last-child{grid-column:3}
+  /* pilot cards breathe and fill the column height */
+  .v37-map .v37-side div[class*="space-y-1"]{flex:1 1 auto;display:flex;flex-direction:column;gap:.55rem}
+  .v37-map .v37-side div[class*="space-y-1"]>div{flex:1 1 auto;display:flex}
+  .v37-map .v37-side .v28-side-card{flex:1 1 auto;padding:.55rem .6rem!important}
+  .v37-map .v37-side .v28-side-card .ride-in{width:52px;height:52px}
+  .v37-map .v37-side .v28-side-card img{width:52px;height:52px}
+  .v37-map .v37-side .v28-side-card>span:last-child{display:flex}
+
+  /* cinematic spectator: wider resident side panels */
+  aside[aria-label^="左サイド"],aside[aria-label^="右サイド"]{width:19rem}
+
+  /* life: hero column a touch wider, content already fluid */
+  .v37-life{grid-template-columns:minmax(360px,404px) minmax(0,1fr)}
+
+  /* dex / works: one more column of cards */
+  .v37-dexgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .v37-worksgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}

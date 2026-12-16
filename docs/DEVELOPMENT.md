@@ -89,7 +89,7 @@ scripts/
 
 ```bash
 npm install
-npm run build        # dist/uc-worldos-v37-2026-12-16.html を生成（build2.mjs）
+npm run build        # dist/uc-worldos-v38-2026-12-16.html を生成（build2.mjs）
 npm run typecheck    # 境界モジュールの厳格型チェック
 npm run typecheck:engine  # エンジン本体の型チェック（緩和設定）
 npm run validate     # データ参照整合性
@@ -143,16 +143,16 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v37**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v37-2026-12-16.html`、SHA256 `51c48f7d73dc51b4811d855bc62faf73c20fc68dd125044aafa2f8af50bad9ec`）。
-  スペース版も v37 に同時更新済み。
+  現在の版は **v38**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
+  `uc-worldos-v38-2026-12-16.html`、SHA256 `a4204ae8cfaff15669582415eaabef5567d2b85327999f7c14d55c1e633ae7d2`）。
+  スペース版も v38 に同時更新済み。
 - v35 のバランス計測は `scripts/measure-amuro.mjs <html> <runs> <seedBase>` で再現できる
   （監査ドライバ nz と同じ月次ループで正史ランを回し、アムロのUC0093生存率と死因を集計する）。
 - v36 のUIパッチは `scripts/edit-ui-v36.mjs`（本体）＋ `scripts/edit-ui-v36b.mjs`（アイコン呼び出しと
@@ -162,6 +162,10 @@ v23以前のセーブもそのまま読める。
   作品ページ数）＋ `scripts/edit-ui-v37e.mjs`（サイド窓の表示人数）で、CSS は `scripts/v37-styles.css`。
   検証は `scripts/probe-v37.mjs <html>`（3サイズ全モード巡回）と `scripts/probe-v37b.mjs <html>`
   （イベント窓・図鑑・作品・ツリー・スマホ幅の重点確認）。build2.mjs の期待文数は 1578。
+- v38 のUIパッチは CSS のみ: `scripts/edit-ui-v38.mjs` が `scripts/v38-styles.css`
+  （幅上限の全廃＋1700px以上での作戦盤3窓化）を styles.css へ追記する。バンドルJSは不変。
+  検証は `scripts/probe-v38.mjs <html>`（絶対パス指定。1920／2560 の幾何判定＋全サイズ無スクロール巡回）と
+  `scripts/probe-v38-save.mjs <旧html> <新html>`（セーブ互換）。
 
 ## 移行ステージ
 
