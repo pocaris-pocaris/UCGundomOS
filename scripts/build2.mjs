@@ -65,7 +65,7 @@ let bundle = fs.readFileSync(path.join(root, 'src/legacy/bundle.js'), 'utf8');
 
 // ---------- 差し替え後のバンドルから文を再抽出 ----------
 const sf2 = ts.createSourceFile('bundle.js', bundle, ts.ScriptTarget.ES2022, false, ts.ScriptKind.JS);
-if (sf2.statements.length !== 1578) throw new Error(`文の数が変わった: ${sf2.statements.length}`);
+if (sf2.statements.length !== 1598) throw new Error(`文の数が変わった: ${sf2.statements.length}`);
 const stmtText = (i) => sf2.statements[i].getText(sf2);
 const engineSet = new Set(Object.values(manifest.engine).flat());
 const dataSet = new Set(manifest.data);
