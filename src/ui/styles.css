@@ -445,3 +445,74 @@ body.v36-photo .v37-board{grid-column:1;grid-row:1;height:100%!important}
 .v41-titlebar{position:fixed;right:.75rem;bottom:calc(4.75rem + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;gap:.35rem;align-items:flex-end}
 .v41-titlebar .v41-tbtn{font-size:12px;padding:.5rem .8rem;color:var(--accent);border-color:var(--accent)}
 .v41-ctx{display:block;font-size:11px;line-height:1.5;color:var(--amber);opacity:.9;margin-top:2px}
+
+/* ===== v43: cinematic overlays stay inside the center column =====
+   Spectator side panels (cinematic variant of the side-panel component)
+   occupy the stage edges: lg 1024-1279px: 8px + 14rem = 232px |
+   xl 1280-1699px: 8px + 15rem = 248px | >=1700px: 8px + 19rem = 312px
+   (v38 wide rule). The v36 split-angle battle telop hugged the
+   viewport's right edge (right:0) and slid BEHIND the right panel
+   (telop z-10 < panel z-20), making long battle narrations unreadable
+   — the same class of bug as the v36 event-dialog overlap. Every
+   cinematic text band is now constrained to the column between the
+   panels (+16px clearance): narration telop (all angles), the split
+   battle telop, cut-in title / result telop / silhouettes, ride-change
+   telops, the event overlay column, and the ending overlay. */
+
+/* split angle below lg: side panels are hidden (top strip instead), so
+   the battle telop falls back to the standard bottom band rather than
+   a narrow right-hand column. */
+@media (max-width:1023.5px){
+  .v36-ang-split[data-kind="battle"] .v36-telopwrap{
+    left:0;right:0;top:auto;bottom:13%;width:100%;
+    margin-left:auto;margin-right:auto;display:block;text-align:center;background:none;
+  }
+}
+
+@media (min-width:1024px){
+  /* narration telop (all angles): center column, width capped, centered */
+  .v36-cine-center .v36-telopwrap{
+    left:15.5rem;right:15.5rem;width:auto;max-width:48rem;
+    margin-left:auto;margin-right:auto;
+  }
+  /* split angle battle: right block INSIDE the center column */
+  .v36-ang-split[data-kind="battle"] .v36-telopwrap{
+    right:15.5rem;width:min(24rem,44%);max-width:24rem;
+  }
+  /* cut-in UI (fixed full-viewport layer, camera scale <=1.12):
+     text bands get extra inset at lg for the zoom headroom */
+  .cutin-telop{left:17rem;right:17rem;width:auto;max-width:42rem;margin-left:auto;margin-right:auto}
+  .v43-cutin-title{left:17rem;right:17rem;width:auto}
+  .cutin-left{left:15.5rem;width:14rem}
+  .cutin-right{right:15.5rem;width:14rem}
+  /* ride-change telops: keep the centered stack inside the column */
+  .v43-ridetelop{padding-left:15.5rem;padding-right:15.5rem}
+  /* event overlay column (v36 stack): cap to the center column */
+  .v43-evcol{max-width:min(36rem,calc(100vw - 31rem))}
+  /* ending overlay: pad the stage edges */
+  .v43-endov{padding-left:15.5rem;padding-right:15.5rem}
+}
+@media (min-width:1280px){
+  .v36-cine-center .v36-telopwrap{left:16.5rem;right:16.5rem}
+  .v36-ang-split[data-kind="battle"] .v36-telopwrap{right:16.5rem}
+  .cutin-telop{left:16.5rem;right:16.5rem}
+  /* title spans the full column width, so its box needs extra inset to
+     stay inside the panels even at the camera zoom extremes (x1.12) */
+  .v43-cutin-title{left:19rem;right:19rem}
+  .cutin-left{left:16.5rem;width:18rem}
+  .cutin-right{right:16.5rem;width:18rem}
+  .v43-ridetelop{padding-left:16.5rem;padding-right:16.5rem}
+  .v43-evcol{max-width:min(42rem,calc(100vw - 33rem))}
+  .v43-endov{padding-left:16.5rem;padding-right:16.5rem}
+}
+@media (min-width:1700px){
+  .v36-cine-center .v36-telopwrap{left:20.5rem;right:20.5rem}
+  .v36-ang-split[data-kind="battle"] .v36-telopwrap{right:20.5rem}
+  .cutin-telop{left:20.5rem;right:20.5rem}
+  .v43-cutin-title{left:24.5rem;right:24.5rem}
+  .cutin-left{left:20.5rem}
+  .cutin-right{right:20.5rem}
+  .v43-ridetelop{padding-left:20.5rem;padding-right:20.5rem}
+  .v43-evcol{max-width:min(42rem,calc(100vw - 41rem))}
+  .v43-endov{padding-left:20.5rem;padding-right:20.5rem}
+}
