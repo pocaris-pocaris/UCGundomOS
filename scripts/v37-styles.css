@@ -1,0 +1,281 @@
+/* ===== v37: fixed window layout (biim-style panes, no page scroll) ===== */
+/* Panes are framed windows; content switches inside them via tabs/pages/folds.
+   Only log-like viewers (ops log / chronicle / full history) may scroll inside
+   their window. Desktop 1280x720 / 1366x768 / 1920x1080 must fit with no
+   vertical scrollbar on any main screen. */
+
+/* --- shell / main frame --- */
+.v37-shell{height:100dvh;height:100svh}
+.v37-shell>header>div{max-width:100rem}
+.v37-nav>div{max-width:100rem}
+.v37-main{flex:1 1 auto;min-height:0;max-width:100rem;overflow:hidden;display:flex;flex-direction:column;padding-bottom:.45rem}
+.v37-main>*{flex:none}
+.v37-main .v37-hint{padding-top:.3rem;padding-bottom:.3rem;font-size:12.5px;line-height:1.45}
+.v37-main .screen-in{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.v37-main .screen-in>*{flex:none;min-height:0}
+.v37-main .screen-in>section{flex:1 1 auto;min-height:0}
+
+/* --- shared window parts --- */
+.v37-tabbar{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.v37-tabbtn{font-family:var(--font-mono,monospace);font-size:12px;font-weight:700;border:1px solid var(--border);background:var(--surface);color:var(--dim);padding:.32rem .7rem;cursor:pointer;min-height:32px}
+.v37-tabbtn-on{color:var(--accent);border-color:var(--accent);background:#0f2033}
+.v37-pager{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;padding:.3rem 0}
+.v37-pager button{min-height:32px;cursor:pointer;background:var(--surface)}
+.v37-fold{margin-top:0}
+.v37-fold>button{cursor:pointer}
+
+/* --- faction map tab: window grid --- */
+.v37-map{display:grid;height:100%;min-height:0;gap:.45rem;
+  grid-template-columns:minmax(0,1fr) minmax(328px,362px);
+  grid-template-rows:auto auto auto auto minmax(0,1fr) minmax(92px,18%)}
+.v37-map>*{min-width:0;min-height:0}
+.v37-map>:first-child{grid-column:1/-1;grid-row:1}
+.v37-map>div[aria-label="マップ切替"]{grid-column:1/-1;grid-row:2}
+.v37-map>div[aria-label="表示モード"]{grid-column:1/-1;grid-row:3}
+.v37-mchart{grid-column:1/-1;grid-row:4;margin-top:0!important;padding:.35rem .55rem!important}
+.v37-mchart svg{height:44px!important}
+.v37-board{grid-column:1;grid-row:5;height:100%!important;min-height:0!important;margin-top:0!important}
+.v37-side{grid-column:2;grid-row:5/7;margin-top:0!important;height:100%;display:flex;flex-direction:column;overflow:hidden}
+.v37-event{grid-column:1;grid-row:5;align-self:end;justify-self:stretch;z-index:6;margin:.45rem;max-height:82%;display:flex;flex-direction:column;overflow:hidden;padding:.6rem .8rem!important}
+.v37-event>div:last-child{margin-top:auto}
+.v37-basedet{grid-column:1;grid-row:5;align-self:start;justify-self:start;z-index:5;width:min(408px,57%);max-height:64%;overflow:hidden;margin:.45rem;padding:.55rem .7rem!important}
+.v37-map:has(>.v37-event) .v37-basedet{display:none}
+.v37-log{grid-column:1;grid-row:6;height:100%;display:flex;flex-direction:column;overflow:hidden;padding:.5rem .7rem!important}
+.v37-log>ul{flex:1 1 auto;min-height:0;max-height:none!important;overflow-y:auto}
+/* control strips: single line, horizontal scroll only */
+.v37-mrow{flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-bottom:2px}
+.v37-mrow::-webkit-scrollbar{display:none}
+.v37-mrow button{min-height:30px;padding-top:.14rem;padding-bottom:.14rem;white-space:nowrap;flex:none}
+.v37-mrow>span{white-space:nowrap;flex:none;align-self:center}
+/* side window (both-sides pilots): one faction at a time via its own toggle */
+.v37-side>div:last-child{flex:1 1 auto;min-height:0;grid-template-columns:minmax(0,1fr)!important;margin-top:.35rem!important}
+.v37-side>div:last-child>div.hidden{display:none!important}
+.v37-side div[class*="md:hidden"]{display:flex!important}
+.v37-side .v28-side-card{padding:.3rem .45rem!important}
+.v37-side .v28-side-card>span[class*="flex-wrap"]{flex-wrap:nowrap!important;overflow:hidden;margin-top:.2rem!important}
+.v37-side [aria-label="主要キャラ・搭乗機体パネルを開く"]{margin-left:auto}
+
+/* --- gov tab --- */
+.v37-gov{display:grid;height:100%;min-height:0;gap:.5rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+.v37-gov>*{min-width:0;min-height:0;overflow:hidden}
+.v37-gov>.v37-tabbar{grid-column:1/-1;grid-row:1;overflow:visible}
+.v37-gov>*:nth-child(2){grid-column:1;grid-row:2}
+.v37-gov>*:nth-child(3){grid-column:2;grid-row:2}
+.v37-gov>.v37-govwrap{grid-column:1/-1;grid-row:2;height:100%}
+.v37-govwrap>*{height:100%;display:flex;flex-direction:column;overflow:hidden}
+.v37-gov .v37-mslist,.v37-gov .v37-techlist{flex:1 1 auto;min-height:0;overflow:hidden}
+.v37-gov>*:nth-child(2) button{padding:.32rem .5rem}
+.v37-gov .v37-pager{padding-bottom:0}
+
+/* --- dex tab --- */
+.v37-dexgrid{flex:1 1 auto;min-height:0;align-content:start;grid-template-columns:repeat(3,minmax(0,1fr))!important;margin-top:.5rem!important}
+@media (max-width:1099px){.v37-dexgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.v37-dexgrid article{padding:.45rem .6rem!important}
+.v37-dexgrid article div[class*="h-2"]{height:5px}
+.v37-dexgrid article p{line-height:1.4}
+
+/* --- works tab --- */
+.v37-works{height:100%;display:flex;flex-direction:column;overflow:hidden}
+.v37-works>*{flex:none}
+.v37-worksgrid{flex:1 1 auto!important;min-height:0;align-content:start}
+.v37-works .v37-treegrid{flex:1 1 auto;min-height:0}
+.v37-treebox{height:100%;max-height:none!important}
+
+/* --- world tab --- */
+.v37-world{display:grid;height:100%;min-height:0;gap:.5rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.v37-world>*{min-width:0;min-height:0;overflow:hidden}
+.v37-wrep{height:100%;display:flex;flex-direction:column}
+.v37-wrep>*{flex:none}
+.v37-wrep .v37-report{flex:1 1 auto;min-height:0;overflow:hidden;column-count:2;column-gap:1.4rem;font-size:11px!important;line-height:1.5!important}
+.v37-wrep ol[class*="space-y"]{column-count:2;column-gap:1.4rem}
+.v37-wrep[data-v37wt="0"] .v37-wg1,.v37-wrep[data-v37wt="0"] .v37-wg2,
+.v37-wrep[data-v37wt="1"] .v37-wg0,.v37-wrep[data-v37wt="1"] .v37-wg2,
+.v37-wrep[data-v37wt="2"] .v37-wg0,.v37-wrep[data-v37wt="2"] .v37-wg1{display:none!important}
+.v37-wrep .v37-chron{flex:1 1 auto;min-height:0;max-height:none!important;overflow-y:auto}
+.v37-wside{display:flex!important;flex-direction:column;height:100%;gap:.5rem}
+.v37-wside>*{flex:none;margin-top:0!important}
+.v37-wside>*:last-child{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.v37-wside>*:last-child ul{flex:1 1 auto;min-height:0;max-height:none!important;overflow-y:auto}
+
+/* --- life tab --- */
+.v37-life{display:grid!important;height:100%;min-height:0;grid-template-columns:minmax(328px,372px) minmax(0,1fr);grid-auto-rows:min-content;column-gap:.6rem;row-gap:.45rem;overflow:hidden;align-content:start;margin-top:.5rem!important}
+.v37-life>*{grid-column:2;min-width:0;margin-top:0!important}
+.v37-life>.v36-hero{grid-column:1;grid-row:1/span 40;position:sticky;top:0;max-height:100%;overflow:hidden;margin-top:0!important;padding:.6rem!important}
+.v37-life .v28-radar svg{max-width:138px!important}
+.v37-cmdgrid{height:auto}
+.v37-facgrid{grid-template-columns:minmax(0,1fr)!important}
+.v37-life .v37-aipanel p{line-height:1.45}
+
+/* --- title screen --- */
+.v37-title{height:100dvh;height:100svh;overflow:hidden}
+.v37-tmain{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:1rem;align-items:start;height:100dvh;height:100svh;box-sizing:border-box;overflow:hidden;padding-bottom:.6rem}
+.v37-tmain>*{grid-column:2;min-width:0;margin-top:.45rem!important}
+.v37-tmain>:nth-child(1){grid-column:1/-1;margin-top:0!important;padding:.55rem .8rem!important}
+.v37-tmain>:nth-child(3),.v37-tmain>:nth-child(4),.v37-tmain>:nth-child(5),
+.v37-tmain>:nth-child(6),.v37-tmain>:nth-child(7),.v37-tmain>:nth-child(8),
+.v37-tmain>:nth-child(9){grid-column:1}
+.v37-tmain h2{margin-top:.2rem!important}
+.v37-tmain .grid button{padding:.45rem .6rem}
+.v37-tmain>:nth-child(6){grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* --- photo mode over v37 grid --- */
+body.v36-photo .v37-mrow,body.v36-photo .v37-mchart,body.v36-photo .v37-side,
+body.v36-photo .v37-log,body.v36-photo .v37-event,body.v36-photo .v37-basedet,
+body.v36-photo .v37-hint{display:none!important}
+body.v36-photo .v37-map{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+body.v36-photo .v37-board{grid-column:1;grid-row:1;height:100%!important}
+
+/* --- small screens: bounded stacking (mobile is secondary; panes stay in-window) --- */
+@media (max-width:899px){
+  .v37-map{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr) minmax(84px,17%) minmax(72px,14%)}
+  .v37-map>:first-child,.v37-map>div[aria-label="マップ切替"],.v37-map>div[aria-label="表示モード"],.v37-mchart{grid-column:1}
+  .v37-board{grid-column:1;grid-row:5}
+  .v37-event{grid-column:1;grid-row:5}
+  .v37-basedet{grid-column:1;grid-row:5;width:min(408px,92%)}
+  .v37-log{grid-column:1;grid-row:6}
+  .v37-side{grid-column:1;grid-row:7}
+  .v37-side>div:last-child{overflow-y:auto}
+  .v37-gov{grid-template-columns:minmax(0,1fr)}
+  .v37-gov>*:nth-child(2),.v37-gov>*:nth-child(3){grid-column:1;grid-row:auto}
+  .v37-world{grid-template-columns:minmax(0,1fr)}
+  .v37-life{display:block!important;overflow-y:auto}
+  .v37-life>.v36-hero{position:static;max-height:none}
+  .v37-tmain{grid-template-columns:minmax(0,1fr);overflow-y:auto;height:100dvh}
+  .v37-tmain>*{grid-column:1!important}
+  .v37-title{overflow:hidden}
+}
+
+/* ===== v37.1 fixes (probe round 1) ===== */
+/* msggrid must dissolve so base-detail / ops-log become real grid items */
+.v37-msggrid{display:contents}
+/* works: two-column window — left rail (intro + progress + note), right list */
+.v37-works{display:grid!important;grid-template-columns:minmax(300px,352px) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr) auto;column-gap:.6rem;row-gap:.35rem}
+.v37-works>*{margin-top:0!important;min-width:0}
+.v37-works>*:nth-child(1){grid-column:1;grid-row:1;font-size:12px;line-height:1.55}
+.v37-works>*:nth-child(2){grid-column:1;grid-row:2/5;padding:.5rem .6rem!important;font-size:11px;line-height:1.5;overflow:hidden}
+.v37-works>*:nth-child(3){grid-column:2;grid-row:1}
+.v37-works>*:nth-child(4){grid-column:2;grid-row:2}
+.v37-works>*:nth-child(5){grid-column:2;grid-row:3}
+.v37-works>.v37-worksgrid{grid-column:2;grid-row:4}
+.v37-works>*:nth-child(7){grid-column:2;grid-row:5}
+.v37-works>*:nth-child(8){grid-column:1;grid-row:5}
+.v37-works>*:nth-child(3) button,.v37-works>*:nth-child(4) button{padding:.22rem .5rem;min-height:30px}
+.v37-works>*:nth-child(4) select{padding:.15rem .3rem;font-size:11px}
+.v37-worksgrid>div{padding:.3rem .5rem!important;overflow:hidden}
+.v37-worksgrid p{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+/* works tree view: back to a column, viewer takes the remaining height */
+.v37-works:has(>.v37-treebox){display:flex!important;flex-direction:column}
+.v37-works:has(>.v37-treebox)>:nth-child(2){display:none}
+.v37-works:has(>.v37-treebox)>:nth-child(1){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v37-works>.v37-treebox{flex:1 1 auto;min-height:0}
+
+/* ===== v37.2 fixes (probe round 2) ===== */
+@media (min-width:1150px){.v37-worksgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.v37-works>*:nth-child(1){font-size:inherit;line-height:inherit}
+
+/* ===== v37.3 fixes (probe round 3) ===== */
+/* dex pilot list cards: stats live in the detail card; list keeps identity/status */
+.v37-dexgrid .v37-pilotstats{display:none}
+.v37-dexgrid article:has(.v37-pilotstats) p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* event window: taller cap + tighter text so choices are never clipped */
+.v37-event{max-height:96%;padding:.5rem .7rem!important}
+.v37-event>p~p{line-height:1.5;font-size:13px}
+.v37-event>div{margin-top:.35rem!important}
+.v37-event>div:last-child{gap:.4rem}
+.v37-event>div:last-child button{padding:.45rem .6rem}
+.v36-shell:has(.v37-event) .v36-toolbar{display:none}
+/* base detail window: may use the full board height; long garrison lists scroll inside (viewer) */
+.v37-basedet{max-height:calc(100% - .9rem);overflow-y:auto}
+/* works: one-row filter selects, no chip clamp in items */
+.v37-works>*:nth-child(4){gap:.25rem}
+.v37-works>*:nth-child(4) select{font-size:10.5px;padding:.12rem .2rem}
+.v37-works>*:nth-child(2){line-height:1.42}
+.v37-worksgrid p{display:block;-webkit-line-clamp:none}
+@media (max-width:899px){
+  .v37-event{grid-row:5/7;max-height:100%}
+  .v37-event>p~p{overflow-y:auto;min-height:0}
+}
+
+/* ===== v37.4 fixes (probe round 4) ===== */
+.v37-side{padding:.5rem!important}
+.v37-side>div:first-child p{font-size:12px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.v37-side .v28-side-card{padding:.2rem .35rem!important}
+.v37-treebox{overflow:auto}
+.v37-works:has(>.v37-treebox)>:last-child{display:none}
+.v37-works>*:nth-child(2){line-height:1.36}
+@media (max-width:899px){
+  .v37-event>div:last-child{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+/* ===== v37.5 fixes (probe round 5) ===== */
+.v37-side>div:first-child{flex-wrap:nowrap!important;align-items:center}
+.v37-side>div:first-child h3{font-size:12px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.v37-side .v28-side-card{line-height:1.3}
+.v37-side .v28-side-card>span:last-child{display:none}
+
+/* ===== v37.6 fixes (title screen explicit placement) ===== */
+.v37-tmain{grid-template-columns:minmax(0,7fr) minmax(0,5fr);row-gap:.24rem;padding-top:.4rem}
+.v37-tmain>*{margin-top:0!important}
+.v37-tmain>:nth-child(1){grid-column:1/-1;grid-row:1;padding:.55rem .8rem!important}
+.v37-tmain>:nth-child(1) h1{font-size:23px!important;line-height:1.25!important;margin-top:.2rem!important}
+.v37-tmain>:nth-child(1) p{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-top:.3rem!important}
+.v37-tmain>:nth-child(3){grid-column:1;grid-row:2}
+.v37-tmain>:nth-child(10){grid-column:2;grid-row:2}
+.v37-tmain>:nth-child(4){grid-column:1;grid-row:3}
+.v37-tmain>:nth-child(11){grid-column:2;grid-row:3}
+.v37-tmain>:nth-child(5){grid-column:1/-1;grid-row:4}
+.v37-tmain>:nth-child(6){grid-column:1/-1;grid-row:5;grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.v37-tmain>:nth-child(7){grid-column:1;grid-row:6}
+.v37-tmain>:nth-child(12){grid-column:2;grid-row:6}
+.v37-tmain>:nth-child(8){grid-column:1;grid-row:7}
+.v37-tmain>:nth-child(13){grid-column:2;grid-row:7}
+.v37-tmain>:nth-child(9){grid-column:1;grid-row:8}
+.v37-tmain>:nth-child(14){grid-column:2;grid-row:8}
+.v37-tmain>:nth-child(2){grid-column:1;grid-row:9}
+.v37-tmain>:nth-child(15){grid-column:2;grid-row:9}
+.v37-tmain>:nth-child(19){grid-column:1;grid-row:10}
+.v37-tmain>:nth-child(17){grid-column:2;grid-row:10}
+.v37-tmain>:nth-child(20){grid-column:1;grid-row:11}
+.v37-tmain>:nth-child(16){grid-column:2;grid-row:11}
+.v37-tmain>:nth-child(18){grid-column:2;grid-row:12}
+.v37-tmain>:nth-child(4) button,.v37-tmain>:nth-child(6) button,.v37-tmain>:nth-child(11) button{padding:.35rem .5rem!important}
+.v37-tmain>:nth-child(4) p,.v37-tmain>:nth-child(6) p,.v37-tmain>:nth-child(11) p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v37-tmain>:nth-child(12),.v37-tmain>:nth-child(13){padding-top:.15rem;padding-bottom:.15rem}
+.v37-tmain>:nth-child(12) button,.v37-tmain>:nth-child(13) button,.v37-tmain>:nth-child(12) select,.v37-tmain>:nth-child(13) select{padding-top:.2rem;padding-bottom:.2rem;min-height:30px}
+@media (max-width:899px){
+  .v37-tmain>*{grid-row:auto!important}
+}
+
+/* ===== v37.7 fixes (title screen density) ===== */
+.v37-tmain>:nth-child(1){height:88px;padding:.45rem .8rem!important}
+.v37-tmain>:nth-child(1) p:nth-of-type(2){display:none}
+.v37-tmain>:nth-child(5){display:none}
+.v37-tmain>:nth-child(4) span[class*="leading-5"],.v37-tmain>:nth-child(6) span[class*="leading-5"],.v37-tmain>:nth-child(11) span[class*="leading-5"]{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4!important}
+.v37-tmain>:nth-child(6) span[class*="text-[11px]"]{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.v37-tmain>:nth-child(4) button,.v37-tmain>:nth-child(6) button{padding:.5rem!important}
+.v37-tmain>:nth-child(12),.v37-tmain>:nth-child(13){flex-wrap:nowrap!important}
+.v37-tmain>:nth-child(12) input,.v37-tmain>:nth-child(12) select,.v37-tmain>:nth-child(13) select{min-width:0}
+.v37-tmain>:nth-child(14){padding-top:.55rem!important;padding-bottom:.55rem!important}
+.v37-tmain .v37-fold>button{padding:.35rem .6rem;font-size:12.5px}
+.v37-tmain>:nth-child(8) button{padding:.25rem .5rem}
+.v37-tmain>:nth-child(18){display:flex;overflow-x:auto;gap:.4rem}
+.v37-tmain>:nth-child(18)>*{flex:none}
+
+/* ===== v37.8 fixes (title screen final density) ===== */
+.v37-tmain>:nth-child(3),.v37-tmain>:nth-child(10){display:none}
+.v37-tmain>:nth-child(6) span[class*="font-bold"]{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.v37-tmain>:nth-child(13)>span:nth-of-type(2){display:none}
+.v37-tmain>:nth-child(13) button{padding:.25rem .5rem;line-height:1.25}
+.v37-tmain>:nth-child(12) input{height:34px}
+.v37-tmain>:nth-child(8) button{height:36px;padding:0 .5rem}
+.v37-tmain .v37-fold>button{height:34px;padding:0 .6rem;display:flex;align-items:center}
+
+/* ===== v37.9 fixes (title screen tail fit) ===== */
+.v37-tmain .v37-fold>button{height:30px}
+.v37-tmain>:nth-child(14){height:40px;padding-top:0!important;padding-bottom:0!important}
+.v37-tmain>:nth-child(6) button{padding:.4rem!important}
+.v37-tmain>:nth-child(17) button{padding:.2rem .5rem}
+
+/* ===== v37.10 fixes (title min-height reset) ===== */
+.v37-tmain button,.v37-tmain input,.v37-tmain select{min-height:0!important}
+.v37-tmain>:nth-child(4) button{padding:.4rem!important}
