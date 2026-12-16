@@ -2,6 +2,15 @@
 // data/ 配下のJSON（v21バンドルから機械抽出）とセーブ形式の契約を型で表す。
 
 /** 人物（パイロット/指揮官）。stats は [指揮,射撃,格闘,反応,耐久,魅力,政治,諜報,技術,NT] の10要素。 */
+export interface PersonAlias {
+  name: string;
+  from?: number;    // 名義の有効開始年（省略時は名前解決専用で時代表示には使わない）
+  to?: number;      // 名義の有効終了年
+  faction?: string; // その時代の所属（Ql初期所属とW4の時代所属ドリフトに使う）
+  role?: string;
+  suit?: string;
+}
+
 export interface Person {
   id: string;
   name: string;
@@ -9,6 +18,7 @@ export interface Person {
   from: number;    // 登場年 (UCの下2桁ではなく絶対年: 79 = UC0079)
   to: number;      // 退場/死亡年
   role: string;
+  aliases?: PersonAlias[]; // v40: 名義（時代で切り替わる表示名・所属）。旧ID統合の受け皿
   suit: string;    // 代表搭乗機の表示名チェーン（例 "ガンダム→νガンダム"）
   stats: [number, number, number, number, number, number, number, number, number, number];
   loyalty: number;

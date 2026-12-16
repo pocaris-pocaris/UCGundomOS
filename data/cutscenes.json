@@ -5231,7 +5231,8 @@
    "glemy",
    "haman",
    "ple",
-   "judau"
+   "judau",
+   "ple_two"
   ],
   "focus": "axis",
   "dialogue": [
@@ -5261,6 +5262,10 @@
      ],
      [
       "ple",
+      "glemy_axis"
+     ],
+     [
+      "ple_two",
       "glemy_axis"
      ]
     ],
@@ -7045,7 +7050,7 @@
   "pilots": [
    "kamille",
    "bright",
-   "quattro",
+   "char",
    "jerid"
   ],
   "focus": "side7",
@@ -12346,7 +12351,7 @@
   "pilots": [
    "beck_beno",
    "sanina_ilyush",
-   "weller_colonel",
+   "bosch",
    "dors_commander"
   ],
   "focus": "frontier",
@@ -12365,7 +12370,7 @@
       "fed"
      ],
      [
-      "weller_colonel",
+      "bosch",
       "olds"
      ],
      [

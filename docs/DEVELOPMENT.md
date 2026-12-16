@@ -70,7 +70,7 @@ scripts/
 
 | ファイル | 内容 | 件数 |
 |---|---|---|
-| people/people-01..08.json | 人物 | 477 |
+| people/people-01..08.json | 人物 | 498 |
 | ms/ms-01..06.json | 機体 | 304 |
 | factions.json | 勢力 | 82 |
 | events/events-*.json + order.json | イベント（年代別3分割＋本来の配列順） | 192 |
@@ -89,7 +89,7 @@ scripts/
 
 ```bash
 npm install
-npm run build        # dist/uc-worldos-v39-2026-12-16.html を生成（build2.mjs）
+npm run build        # dist/uc-worldos-v40-2026-12-16.html を生成（build2.mjs）
 npm run typecheck    # 境界モジュールの厳格型チェック
 npm run typecheck:engine  # エンジン本体の型チェック（緩和設定）
 npm run validate     # データ参照整合性
@@ -143,16 +143,16 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39⇔v40 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v39**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v39-2026-12-16.html`、SHA256 `74a0af2ff6a6e92db7aeb8ff4dff5e973bc6d276ba07abffd891fefb8083a776`）。
-  スペース版も v39 に同時更新済み。
+  現在の版は **v40**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
+  `uc-worldos-v40-2026-12-16.html`、SHA256 `5c7052f0dbd4d5d0fd9e79b19b591be1cfe5be55c422e0f6bc1da46ca11a2cea`）。
+  スペース版も v40 に同時更新済み。
 - v35 のバランス計測は `scripts/measure-amuro.mjs <html> <runs> <seedBase>` で再現できる
   （監査ドライバ nz と同じ月次ループで正史ランを回し、アムロのUC0093生存率と死因を集計する）。
 - v36 のUIパッチは `scripts/edit-ui-v36.mjs`（本体）＋ `scripts/edit-ui-v36b.mjs`（アイコン呼び出しと
@@ -172,6 +172,15 @@ v23以前のセーブもそのまま読める。
   バンドル末尾へ追加する。build2.mjs の期待文数は 1598。
   検証は `scripts/check-v39.mjs <html>`（関数レベル：各時代のパネル構成・統合年表・抑制）と
   `scripts/probe-v39.mjs <html>`（実画面：0083ペア表示・0087同一人物行・年表）。
+- v40 はデータ＋エンジン＋表示の横断変更: `scripts/edit-data-v40.py`（プル分離／ID統合の
+  データ側／人物22人追加／rides・works・cutscenes の付け替え）、`scripts/edit-engine-v40.py`
+  相当のエンジン改修（core の pSeg/dName/pNames/v40Migrate＋W4時代所属ドリフト、events の
+  Vs付け替え、life の en/RA、audit の v40IdentityAudit）、`scripts/edit-ui-v40.mjs`＋
+  `scripts/v40-module.js`（時代名義表示 V40Disp/V40Pair、名義履歴行 V40AliasRow、
+  v39表示層グループの廃止）。build2.mjs の期待文数は 1601。
+  検証は `scripts/check-v40.mjs <v40html> <v39html>`（関数レベル＋v39実セーブ移行＋監査）と
+  `scripts/probe-v40.mjs <html>`（実画面：0087クワトロ表示・名義履歴行・0079/0093シャア表示）、
+  回帰は `scripts/regress-v40.mjs`／`scripts/regress-v40b.mjs`（発火イベント集合の v39 比較）。
 
 ## 移行ステージ
 

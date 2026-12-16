@@ -66,27 +66,6 @@
    ]
   },
   {
-   "name": "サザビー",
-   "year": 93,
-   "month": 2,
-   "msId": "sazabi",
-   "factions": [
-    "axis"
-   ]
-  },
-  {
-   "name": "ナイチンゲール",
-   "year": 93,
-   "month": 3,
-   "msId": "nightingale",
-   "factions": [
-    "axis"
-   ],
-   "flag": "branchBelt"
-  }
- ],
- "quattro": [
-  {
    "name": "リック・ディアス",
    "year": 87,
    "month": 3,
@@ -112,6 +91,25 @@
     "aeug"
    ],
    "flag": "branchDefine"
+  },
+  {
+   "name": "サザビー",
+   "year": 93,
+   "month": 2,
+   "msId": "sazabi",
+   "factions": [
+    "axis"
+   ]
+  },
+  {
+   "name": "ナイチンゲール",
+   "year": 93,
+   "month": 3,
+   "msId": "nightingale",
+   "factions": [
+    "axis"
+   ],
+   "flag": "branchBelt"
   }
  ],
  "sayla": [
@@ -485,7 +483,7 @@
    "name": "キュベレイMk-II",
    "year": 88,
    "month": 8,
-   "msId": "qbeley",
+   "msId": "qubeley_mk2",
    "factions": [
     "axis"
    ]
@@ -2537,6 +2535,224 @@
     "metatron"
    ],
    "flag": "branchGaia"
+  }
+ ],
+ "ple_two": [
+  {
+   "name": "キュベレイMk-II",
+   "year": 88,
+   "month": 11,
+   "msId": "qubeley_mk2",
+   "factions": [
+    "axis"
+   ]
+  },
+  {
+   "name": "クィン・マンサ",
+   "year": 89,
+   "month": 2,
+   "factions": [
+    "axis",
+    "glemy_axis"
+   ]
+  }
+ ],
+ "hayato": [
+  {
+   "name": "ガンタンク",
+   "year": 79,
+   "month": 4,
+   "msId": "guntank",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "ガンキャノン",
+   "year": 79,
+   "month": 9,
+   "msId": "guncannon",
+   "factions": [
+    "fed"
+   ]
+  },
+  {
+   "name": "リック・ディアス",
+   "year": 87,
+   "month": 3,
+   "msId": "rick_dias",
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "ryu": [
+  {
+   "name": "コア・ファイター",
+   "year": 79,
+   "month": 4,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "katz": [
+  {
+   "name": "Gディフェンサー",
+   "year": 87,
+   "month": 8,
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "fa": [
+  {
+   "name": "メタス",
+   "year": 87,
+   "month": 5,
+   "factions": [
+    "aeug"
+   ]
+  }
+ ],
+ "reccoa": [
+  {
+   "name": "メタス",
+   "year": 87,
+   "month": 3,
+   "factions": [
+    "aeug"
+   ]
+  },
+  {
+   "name": "パラス・アテネ",
+   "year": 87,
+   "month": 9,
+   "factions": [
+    "titans",
+    "scirocco_titans"
+   ]
+  }
+ ],
+ "four": [
+  {
+   "name": "サイコガンダム",
+   "year": 87,
+   "month": 6,
+   "msId": "psyco",
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "sarah": [
+  {
+   "name": "ボリノーク・サマーン",
+   "year": 87,
+   "month": 8,
+   "factions": [
+    "titans",
+    "scirocco_titans"
+   ]
+  }
+ ],
+ "rosamia": [
+  {
+   "name": "ギャプラン",
+   "year": 87,
+   "month": 4,
+   "factions": [
+    "titans"
+   ]
+  },
+  {
+   "name": "サイコガンダムMk-II",
+   "year": 87,
+   "month": 9,
+   "factions": [
+    "titans"
+   ]
+  }
+ ],
+ "doan": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 6,
+   "msId": "zaku2",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "gyunei": [
+  {
+   "name": "ヤクト・ドーガ",
+   "year": 93,
+   "month": 1,
+   "factions": [
+    "axis"
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "name": "リ・ガズィ",
+   "year": 93,
+   "month": 1,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "kayra": [
+  {
+   "name": "リ・ガズィ",
+   "year": 93,
+   "month": 1,
+   "factions": [
+    "fed"
+   ]
+  }
+ ],
+ "angelo": [
+  {
+   "name": "ギラ・ズール（親衛隊仕様）",
+   "year": 96,
+   "month": 4,
+   "factions": [
+    "sleeves"
+   ]
+  },
+  {
+   "name": "ローゼン・ズール",
+   "year": 96,
+   "month": 8,
+   "factions": [
+    "sleeves"
+   ]
+  }
+ ],
+ "iria": [
+  {
+   "name": "ザクII",
+   "year": 79,
+   "month": 10,
+   "msId": "zaku2",
+   "factions": [
+    "zeon"
+   ]
+  }
+ ],
+ "mark": [
+  {
+   "name": "Gセイバー",
+   "year": 223,
+   "month": 1,
+   "factions": [
+    "fed"
+   ]
   }
  ]
 }
