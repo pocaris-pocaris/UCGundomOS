@@ -1,0 +1,8 @@
+/* ===== v41: relationship graph / compare / achievements / digest / custom start ===== */
+.v41-toolbar{position:fixed;right:.5rem;top:34%;z-index:29;display:flex;flex-direction:column;gap:.35rem;align-items:flex-end}
+.v41-tbtn{font-family:var(--font-mono,monospace);font-size:11px;border:1px solid var(--border);background:rgba(5,10,18,.88);color:var(--dim);padding:.35rem .6rem;cursor:pointer}
+.v41-tbtn:hover{color:var(--accent);border-color:var(--accent)}
+.v41-note{font-family:var(--font-mono,monospace);font-size:11px;color:var(--amber);background:rgba(5,10,18,.9);border:1px solid var(--amber);padding:.3rem .55rem;max-width:46vw;text-align:left}
+.v41-titlebar{position:fixed;right:.75rem;bottom:calc(4.75rem + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;gap:.35rem;align-items:flex-end}
+.v41-titlebar .v41-tbtn{font-size:12px;padding:.5rem .8rem;color:var(--accent);border-color:var(--accent)}
+.v41-ctx{display:block;font-size:11px;line-height:1.5;color:var(--amber);opacity:.9;margin-top:2px}

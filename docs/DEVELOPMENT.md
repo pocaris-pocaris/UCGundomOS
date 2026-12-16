@@ -143,7 +143,7 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39⇔v40 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39⇔v40⇔v41 で相互に読み込める。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
 v23以前のセーブもそのまま読める。
 
