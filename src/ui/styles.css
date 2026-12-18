@@ -516,3 +516,34 @@ body.v36-photo .v37-board{grid-column:1;grid-row:1;height:100%!important}
   .v43-evcol{max-width:min(42rem,calc(100vw - 41rem))}
   .v43-endov{padding-left:20.5rem;padding-right:20.5rem}
 }
+
+/* ===== v45: bug-fix batch (BRUSHUP-v43 items 2 + 5a) =====
+   Item 5a: the v41 auxiliary toolbar was fixed at the right edge
+   (right:.5rem; top:34%), on top of the character side panel
+   (measured overlap 12,255px^2 at 1280x720). It now lives at the
+   LEFT edge over the 3D board (map surface, not a text panel),
+   collapsed behind a single 「その他」 toggle (see V41Host), and
+   hides itself while an event or a cinematic beat is up — the same
+   treatment the v36 toolbar already had. */
+.v41-toolbar{right:auto;left:.5rem;top:44%;align-items:flex-start}
+.v36-shell:has(.v37-event) .v41-toolbar{display:none}
+.v36-shell:has([aria-label="AI観戦シネマティック画面"]) .v41-toolbar{display:none}
+
+/* Item 2: narrow screens. The title screen's later unconditional
+   .v37-tmain rule (v37.6) silently overrode the <=899px single-column
+   rule, so at 390px the title stayed two-column and the scenario
+   cards were squeezed to ~34px wide. These rules come last and use
+   the same specificity boosters as the v43 block. */
+@media (max-width:899px){
+  .v37-tmain{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;overflow-y:auto}
+  .v37-tmain>*{grid-column:1!important;grid-row:auto!important}
+  .v37-tmain div.grid{grid-template-columns:minmax(0,1fr)!important}
+  /* Event window becomes a bottom sheet spanning the board, log and
+     side rows: description scrolls inside, every choice is a
+     full-width row of at least 44px, so the 3rd choice can no
+     longer be clipped to 0px by the board-height cap. */
+  .v37-event{position:fixed;left:.35rem;right:.35rem;bottom:calc(3.4rem + env(safe-area-inset-bottom));top:auto;width:auto;max-height:min(74dvh,660px);margin:0;overflow-y:auto;z-index:40}
+  .v37-event>*{flex:none}
+  .v37-event>div:last-child{grid-template-columns:minmax(0,1fr)!important;margin-top:.5rem!important}
+  .v37-event>div:last-child button{min-height:44px}
+}

@@ -7,6 +7,11 @@ import { loadBundle } from './eval-bundle.mjs';
 import { runSim, stableStringify, sha } from './sim-hash.mjs';
 
 const [oldHtml, newHtml] = process.argv.slice(2);
+if (!oldHtml || !newHtml) {
+  console.error('使い方: node scripts/equivalence.mjs <oldHtml> <newHtml>');
+  console.error('例: npm run equivalence -- dist/uc-worldos-v43-2026-12-16.html dist/uc-worldos-v44-2026-12-17.html');
+  process.exit(2);
+}
 const norm = (v) => {
   if (v === undefined) return undefined;
   if (v === null || typeof v !== 'object') return v;

@@ -29,6 +29,8 @@ works    = load("works.json")
 techs    = load("techs.json")
 scenarios= load("scenarios.json")
 cutscenes= load("cutscenes.json")
+cutparts = load("cutscenes-parts.json")
+ev_order = load("events/order.json")
 tree     = load("worldline-tree.json")
 rides    = load("rides.json")
 era_f    = load("era-factions.json")
@@ -70,7 +72,28 @@ for n in tree:
 for e in era_f:
     check(e["id"] in fids, f"era-factions: 勢力 {e['id']} が存在しない")
 
-print(f"people={len(people)} ms={len(ms)} factions={len(factions)} events={len(events)} bases={len(bases)} works-index={len(works_i)} works={len(works)} techs={len(techs)} scenarios={len(scenarios)} cutscenes={len(cutscenes)}")
+# (i) events/order.json の重複・欠落（v45追加）: ビルドは order の順で Di を組み立てる
+#     （scripts/build2.mjs）。order 外イベントの意図的除外は現行仕様では無し
+#     （ORDER_EXEMPT がその明示集合。除外を作る場合はここへIDを列挙して理由を書く）。
+ORDER_EXEMPT = set()
+check(len(set(ev_order))==len(ev_order), "events/order: ID重複あり")
+check(set(ev_order) <= evids, f"events/order: 実在しないイベントID {sorted(set(ev_order)-evids)}")
+check(evids - set(ev_order) == ORDER_EXEMPT, f"events/order: order未収録のイベント {sorted(evids-set(ev_order)-ORDER_EXEMPT)}（意図的除外なら ORDER_EXEMPT へ）")
+check(not (ORDER_EXEMPT & set(ev_order)), f"events/order: ORDER_EXEMPT と order の両方にあるID {sorted(ORDER_EXEMPT & set(ev_order))}")
+
+# (ii) cutscenes-parts.json と cutscenes.json の整合（v45追加）: ビルドは parts の
+#      Uu/zu/Ou/Fu をそのまま個別変数へ注入し（build2.mjs）、本体側で連結して使う。
+#      連結結果が cutscenes.json と完全一致すること、件数と参照先イベントIDを照合する。
+PART_KEYS = ["Uu", "zu", "Ou", "Fu"]
+check(set(cutparts.keys())==set(PART_KEYS), f"cutscenes-parts: キー {sorted(cutparts.keys())} != 期待 {PART_KEYS}")
+concat_parts = [c for k in PART_KEYS for c in cutparts.get(k, [])]
+check(len(concat_parts)==len(cutscenes), f"cutscenes-parts: 連結件数 {len(concat_parts)} != cutscenes {len(cutscenes)}")
+check(concat_parts==cutscenes, "cutscenes-parts: Uu+zu+Ou+Fu の連結が cutscenes.json と一致しない")
+for k in PART_KEYS:
+    for c in cutparts.get(k, []):
+        check(c["ev"]["id"] in evids, f"cutscenes-parts {k}: イベント {c['ev'].get('id')} が存在しない")
+
+print(f"people={len(people)} ms={len(ms)} factions={len(factions)} events={len(events)} bases={len(bases)} works-index={len(works_i)} works={len(works)} techs={len(techs)} scenarios={len(scenarios)} cutscenes={len(cutscenes)} cutparts(Uu/zu/Ou/Fu)={[len(cutparts.get(k,[])) for k in PART_KEYS]} order={len(ev_order)}")
 if errors:
     print("NG:"); [print(" -", e) for e in errors]; sys.exit(1)
 print("OK: 参照整合性チェック合格")

@@ -11,16 +11,16 @@
   "name": "uc-gundamos",
   "private": true,
   "scripts": {
-    "build": "node scripts/build2.mjs --version v44 --out dist/uc-worldos-v44-2026-12-17.html",
+    "build": "node scripts/build2.mjs --version v45",
     "build:check-v21": "node scripts/build.mjs --version v21 --out /tmp/rebuilt-v21.html",
     "build:legacy": "node scripts/build.mjs --version v22 --out dist/uc-worldos-v22-2026-12-14.html",
     "carve": "node scripts/carve-engine.mjs",
-    "equivalence": "node scripts/equivalence.mjs dist/uc-worldos-v22-2026-12-14.html dist/uc-worldos-v23-2026-12-14.html",
+    "equivalence": "node scripts/equivalence.mjs",
     "extract": "node scripts/extract.mjs ../your_files/uc-worldos/uc-worldos-v21-2026-12-14.html && node scripts/extract-data.mjs",
     "probe": "node scripts/probe3.mjs ../your_files/uc-worldos/uc-worldos-v23-2026-12-14.html v23",
     "typecheck": "tsc -p tsconfig.json",
     "typecheck:engine": "tsc -p tsconfig.engine.json",
-    "validate": "python3 tools/validate_data.py"
+    "validate": "node scripts/run-validate.mjs"
   },
-  "version": "44.0.0"
+  "version": "45.0.0"
 }

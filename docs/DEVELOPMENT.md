@@ -127,6 +127,16 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
   代理フォールバックが不発）を修正し、監査ドライバ 1,000ラン（a6 と同一シード列・
   高速モード）＋人生モード系監査一式で全種別違反0件を確認した。v44 での 10,000 ラン
   完走はユーザー環境での再確認待ち。
+  v45 では分岐監査の素通りが判明した（nz が存在しない選択肢ID `stolen` を使用し、
+  gq ランが正史のまま合格していた）。`steal` へ修正し、choice-unknown／
+  worldline-mismatch／branch-event-none の3検査とネガティブテスト
+  （`scripts/audit-branch-v45.mjs`）、監査内リテラルIDの横断照合
+  （`scripts/audit-id-crosscheck-v45.mjs`、116件全て分類済み）を追加。
+  修正版の gq ランは分岐専用イベント10件が発火し違反0件。dist 版の監査ドライバ
+  6ケース（canon／manual／gq、240か月）でも違反0件を確認した。
+  あわせて UC0176.01「長期キャンペーン到達」の回帰検査
+  （`scripts/regress-long-campaign-v45.mjs`）を追加し合格
+  （UC0153.01開始・276か月で到達）。
   v24 では監査のソフトロック検査にAI代行ケース（3方針×240か月）を追加した。
 
 ## 等価性検証（ステージ2）
@@ -147,7 +157,9 @@ TypeScriptトランスパイルして連結する。バージョン定数（バ�
 
 セーブJSONの形式は `{app:"uc-worldos", version, exportedAt, label, state}`。
 インポートは version を検査せず、`state.year`（数値）と `state.pilots` / `state.factions`
-の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39⇔v40⇔v41⇔v42⇔v43⇔v44 で相互に読み込める。
+の存在だけを確認するため、v21⇔v22⇔v23⇔v24⇔v25⇔v26⇔v27⇔v28⇔v29⇔v30⇔v31⇔v32⇔v33⇔v34⇔v35⇔v36⇔v37⇔v38⇔v39⇔v40⇔v41⇔v42⇔v43⇔v44⇔v45 で相互に読み込める。
+  v45 でもセーブ形式は不変（保存先がブラウザ内保存に広がっただけ）。v44 の実セーブ
+  （UC0079.02・連邦・正史・ターン2）を v45 へインポートし、状態一致を確認済み。
   v44 では v40Migrate の統合ペアに gerrat_schmeiser→garrett を追加（v43以前のセーブに
   残る重複IDの状態・搭乗・年表は読み込み時に garrett へ合算される）。
 人生モードのAI関連フィールド（aiLog/aiPolicy/peers/peerRank/rivalId）は遅延初期化されるため、
@@ -156,9 +168,10 @@ v23以前のセーブもそのまま読める。
 ## バージョン運用
 
 - v23 から、スペース版とローカル版は同一バージョンで同時生成する原則に復帰。
-  現在の版は **v40**。ローカル版は本リポジトリのビルド成果物（`build2.mjs`、
-  `uc-worldos-v40-2026-12-16.html`、SHA256 `5c7052f0dbd4d5d0fd9e79b19b591be1cfe5be55c422e0f6bc1da46ca11a2cea`）。
-  スペース版も v40 に同時更新済み。
+  現在の版は **v45**。リポジトリ系ビルドは `build2.mjs` の成果物
+  （`dist/uc-worldos-v45-2026-12-18.html`、SHA256 `9d3b895b5dd31b5b3655df3ada9172901e48a24e6755377ddc011d3efc64fcfc`）。
+  スペース版・ローカル版（スペースと同一ソース、SHA256 `9050873a69c13df5cdcae85250d57f50e7d43aeacce4da06bf3746447b5b0ba0`）
+  も v45 に同時更新済み。版数の単一ソースはスペース側 `client/src/version.ts` と package.json。
 - v35 のバランス計測は `scripts/measure-amuro.mjs <html> <runs> <seedBase>` で再現できる
   （監査ドライバ nz と同じ月次ループで正史ランを回し、アムロのUC0093生存率と死因を集計する）。
 - v36 のUIパッチは `scripts/edit-ui-v36.mjs`（本体）＋ `scripts/edit-ui-v36b.mjs`（アイコン呼び出しと

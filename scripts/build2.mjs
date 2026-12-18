@@ -7,12 +7,21 @@
 import ts from 'typescript';
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 
 const args = process.argv.slice(2);
-const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
+// 後勝ち: npm run build -- --version v45 のように後から渡した指定で上書きできるようにする。
+const opt = (k, d) => { const i = args.lastIndexOf(k); return i >= 0 ? args[i + 1] : d; };
 const version = opt('--version', 'v23');
-const outPath = opt('--out', `dist/uc-worldos-${version}-2026-12-14.html`);
-const root = new URL('..', import.meta.url).pathname;
+// ビルド日付はタイトルと既定の出力ファイル名で共通に使う（--date YYYY-MM-DD で固定指定可）。
+const pad2 = (n) => String(n).padStart(2, '0');
+const now = new Date();
+const today = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
+const buildDate = opt('--date', today);
+if (!/^\d{4}-\d{2}-\d{2}$/.test(buildDate)) throw new Error(`--date は YYYY-MM-DD 形式で指定すること: ${buildDate}`);
+const outPath = opt('--out', `dist/uc-worldos-${version}-${buildDate}.html`);
+// Windows では URL.pathname が "/J:/..." になり path.join で "J:\\J:\\..." と二重化するため fileURLToPath を使う。
+const root = fileURLToPath(new URL('..', import.meta.url));
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'scripts/manifest.json'), 'utf8'));
 
 // ---------- __UC_DATA__ を data/ JSONから組み立てる ----------
@@ -65,7 +74,7 @@ let bundle = fs.readFileSync(path.join(root, 'src/legacy/bundle.js'), 'utf8');
 
 // ---------- 差し替え後のバンドルから文を再抽出 ----------
 const sf2 = ts.createSourceFile('bundle.js', bundle, ts.ScriptTarget.ES2022, false, ts.ScriptKind.JS);
-if (sf2.statements.length !== 1644) throw new Error(`文の数が変わった: ${sf2.statements.length}`);
+if (sf2.statements.length !== 1645) throw new Error(`文の数が変わった: ${sf2.statements.length}`); // v45: +1 = storage-facade IIFE appended to bundle.js
 const stmtText = (i) => sf2.statements[i].getText(sf2);
 const engineSet = new Set(Object.values(manifest.engine).flat());
 const dataSet = new Set(manifest.data);
@@ -95,6 +104,11 @@ let js = [
 ].join('\n');
 if (!js.includes('var Na="v21"')) throw new Error('バージョン定数 Na="v21" が見つからない');
 js = js.replace('var Na="v21"', `var Na="${version}"`);
+// v45: build date Es comes from the same build info as the title / file name
+// (single source: --date or today), so the in-game version line and the
+// HTML-save file name can no longer drift from the actual build.
+if (!js.includes('Es="2026-12-14"')) throw new Error('ビルド日付定数 Es="2026-12-14" が見つからない');
+js = js.replace('Es="2026-12-14"', `Es="${buildDate}"`);
 
 const css = fs.readFileSync(path.join(root, 'src/ui/styles.css'), 'utf8');
 const head = `<!doctype html>
@@ -102,7 +116,7 @@ const head = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<title>宇宙世紀 WorldOS シミュレータ ${version} (2026-12-14) ローカル版</title>
+<title>宇宙世紀 WorldOS シミュレータ ${version} (${buildDate}) ローカル版</title>
 <style>`;
 const html = head + css + `</style></head>\n<body><div data-generated-space-root=""></div>\n<script>` + js + `</script>\n</body></html>`;
 fs.mkdirSync(path.dirname(path.resolve(root, outPath)), { recursive: true });
