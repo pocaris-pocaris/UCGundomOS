@@ -1550,6 +1550,15 @@
    "year": 79,
    "month": 9,
    "msId": "zaku1"
+  },
+  {
+   "name": "ザクI（音響センサー増設）",
+   "year": 79,
+   "month": 12,
+   "msId": "zaku1_acoustic",
+   "factions": [
+    "fenrir"
+   ]
   }
  ],
  "alma": [
@@ -2384,17 +2393,6 @@
    "msId": "tristan_ms",
    "factions": [
     "mastema"
-   ]
-  }
- ],
- "gerrat_schmeiser": [
-  {
-   "name": "ザクI（音響センサー増設）",
-   "year": 79,
-   "month": 12,
-   "msId": "zaku1_acoustic",
-   "factions": [
-    "fenrir"
    ]
   }
  ],

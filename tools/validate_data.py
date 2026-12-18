@@ -33,8 +33,8 @@ tree     = load("worldline-tree.json")
 rides    = load("rides.json")
 era_f    = load("era-factions.json")
 
-EXPECTED = {"people":498, "ms":304, "factions":82, "events":192, "bases":50, "works-index":411}
-for name, arr, exp in [("people",people,498),("ms",ms,304),("factions",factions,82),
+EXPECTED = {"people":497, "ms":304, "factions":82, "events":192, "bases":50, "works-index":411}  # people は v44 でゲラート重複登録を統合し 498→497
+for name, arr, exp in [("people",people,497),("ms",ms,304),("factions",factions,82),
                        ("events",events,192),("bases",bases,50),("works-index",works_i,411)]:
     check(len(arr)==exp, f"{name}: 件数 {len(arr)} != 期待 {exp}")
 

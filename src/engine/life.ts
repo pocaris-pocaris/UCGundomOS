@@ -20,7 +20,7 @@ function ff(e){let t=e.life,n=e.pilotRides?.[t.pilotId];return Math.max(0,(n?.ki
 function Nn(e){let t=e.life;return e.pilots[t.pilotId]?.faction??"neutral"}
 
 // --- bundle stmt #1381 ---
-function Jr(e,t){let n=V0(t,e).persona;return at.find((i)=>n===i.name||n.startsWith(i.name)||i.name.startsWith(n))??null}
+function Jr(e,t){let n=V0(t,e).persona;return at.find((i)=>pNames(i).some((nm)=>n===nm||n.startsWith(nm)||nm.startsWith(n)))??null}
 
 // --- bundle stmt #1382 ---
 function Y0(e){let t=e.life,n=Nn(e);if(t.ronin||n==="neutral")return 0;let i=Jr(e,n);if(!i||i.id===t.pilotId)return 100;return Math.round(t.relations[i.id]??35)}
